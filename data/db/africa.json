@@ -1,8 +1,8 @@
 {
   "category": "africa",
   "label": "非洲宣教与见证",
-  "count": 88,
-  "updated_at": "2026-12-03T00:02:21.268774+08:00",
+  "count": 89,
+  "updated_at": "2026-12-04T04:31:15.479424+08:00",
   "articles": [
     {
       "title": "IMB missionaries in place, prepared to encourage Senegal’s churches toward Youth Olympics outreach",
@@ -10,7 +10,7 @@
       "category": "africa",
       "source": "IMB Stories · 国际宣教部",
       "source_url": "https://www.imb.org/feed/",
-      "published": "2026-12-02",
+      "published": "2026-12-03",
       "summary": "As athletes and spectators from around the world fill the streets of Senegal for the Dakar 2026 Youth Olympic Games, missionaries and local believers are praying the event will leave behind more than medals and memories. For Carson West, an International Mission Board missionary serving in Senegal, the Games represent a unique opportunity not only to engage visitors with the gospel but also to mobilize local churches to take a more active role in evangelism long after the Olympic flame is exting",
       "summary_zh": "当来自世界各地的运动员和观众为2026年达喀尔青年奥林匹克运动会而填满了塞内加尔的街道时,传教士和当地信徒正在祈祷这次活动将留下比奖牌和记忆更多的东西.\n\n对在塞内加尔服务的国际传教委员会传教士卡森·韦斯特来说,奥运会是一个独特的机会,不仅可以让游客接受福音,还可以动员当地教会在奥运会火焰熄灭很久后,在福音仪式中发挥更积极的作用。",
       "title_zh": "IMB传教士到位，准备鼓励塞内加尔教会开展青年奥运会外展活动",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-02T15:57:23.984951",
+      "fetched_at": "2026-12-03T20:26:43.283987",
       "extra": {
         "feed_type": "rss20",
         "story_score": 7,
@@ -47,13 +47,13 @@
       "category": "africa",
       "source": "Doxa · Grace Record 见证库",
       "source_url": "https://doxa.app/grace/all",
-      "published": "2026-12-02",
+      "published": "2026-12-03",
       "summary": "🇸🇩El Hasahisa· 2022",
       "summary_zh": "🇸🇩哈萨希萨·2022年",
       "title_zh": "他为母亲感染的腿祈祷。然后，他的穆斯林邻居开始前来",
       "content": "Pastor Abdalla Haron Sulieman gathered his small church in El Hasahisa, Sudan, to pray for his mother. Aisha Adam was sixty, and a leg infection had worn her down. They prayed, and she recovered. What looked like a private family mercy did not stay private for long. Word of the healing moved through the town, which is mostly Muslim. And people started showing up at the church. Not to argue. To ask if the God who healed Aisha might heal them too. When a healing becomes a door That is exactly the kind of thing that makes some people afraid. Local extremists pressed the police to arrest Sulieman, and they did, charging him under an old law with claiming to be a witch doctor, as if the love of Jesus were a kind of sorcery. Believers across Sudan shared his name and called for his release. \"This is a serious violation against Christians in Sudan,\" said one, an evangelist named Francis Ismail. But notice what the fear could not undo. A mother was well. A Muslim town had seen the name of Jesus do something real, and neighbours who had never entered a church walked in looking for Him. God still heals, and He still uses one ordinary answered prayer to open a door no one can shut. He can open one where you are too.",
       "content_zh": "Abdalla Haron Sulieman牧师在苏丹El Hasahisa聚集了他的小教堂,为其母亲祈祷。 艾莎·亚当六十岁 腿部感染使她疲惫不堪 他们祈祷,她恢复了。 看起来像一个私人家庭的怜悯 并没有长期保持私人。 关于治愈的传言传遍了大部分是穆斯林的城镇。 人们开始出现在教堂。 不为辩才.\n\n问治愈艾莎的神能否治愈他们 当治愈变成一扇门 这正是那种让人害怕的东西。 当地的极端分子逼迫警察逮捕苏利曼,他们确实如此,根据旧法指控他自称巫医,仿佛对耶稣的爱是一种巫术.\n\n苏丹各地的信徒都认同他的名字,要求释放他。 \"这是对苏丹基督徒的严重侵犯\",一位名叫弗朗西斯·伊斯梅尔的福音者说. 但请注意恐惧无法消除 一个母亲很好 一个穆斯林城镇看到了耶稣的名字做一些真实的事情,从未进入教堂的邻居走进教堂寻找他.\n\n上帝仍然痊愈,他仍然使用一个普通的应答祷告来打开一个没人能关闭的门. 他可以打开一个你的地方。",
-      "image": "https://doxa.app/api/og?title=He+prayed+for+his+mother%27s+infected+leg.+Then+his+Muslim+neighbours+started+coming&tag=Body+Healed&type=grace&v=8b3b7b7da9",
+      "image": "https://doxa.app/api/og?title=He+prayed+for+his+mother%27s+infected+leg.+Then+his+Muslim+neighbours+started+coming&tag=Body+Healed&type=grace&v=4c89246306",
       "author": "",
       "tags": [
         "非洲",
@@ -67,12 +67,81 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-02T15:57:29.180851",
+      "fetched_at": "2026-12-03T20:26:48.562170",
       "extra": {
         "story_score": 6,
         "domain": "doxa.app"
       },
       "id": "d5c7835e63ca815e"
+    },
+    {
+      "title": "9 Christians Remain Captive After Kaduna Church Abduction",
+      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
+      "category": "africa",
+      "source": "Persecution.org · 受逼迫教会见证",
+      "source_url": "https://www.persecution.org/feed/",
+      "published": "2026-12-03",
+      "summary": "Nine Christians remain in captivity after gunmen abducted 12 worshippers during a Sunday church service in Kurmin Wali community, Chikun Local Government Area of Kaduna state, according to church leaders. The Christian Association of Nigeria (CAN), Kaduna state chapter, disclosed the abduction on Tuesday, Nov. 17, two days after the attack on Nov. 15. CAN…   The post  9 Christians Remain Captive After Kaduna Church Abduction  first appeared on  International Christian Concern .",
+      "summary_zh": "据教会领袖说,在卡杜纳州Chikun地方政府区的Kurmin Wali社区,有12名礼拜者在礼拜日礼拜期间遭到枪手绑架,9名基督徒仍被关押。 尼日利亚基督教协会(CAN)卡杜纳州分会披露了11月15日袭击两天后的11月17日星期二发生的绑架事件.\n\n可以吗? 卡杜纳教堂拐骗事件后, 9名基督徒仍逍遥法外。",
+      "title_zh": "卡杜纳教堂绑架事件后，仍有9名基督徒被劫持",
+      "content": "Nine Christians remain in captivity after gunmen abducted 12 worshippers during a Sunday church service in Kurmin Wali community, Chikun Local Government Area of Kaduna state, according to church leaders. The Christian Association of Nigeria (CAN), Kaduna state chapter, disclosed the abduction on Tuesday, Nov. 17, two days after the attack on Nov. 15. CAN State Chairman Rev. Caleb Bawa Ma’aji said armed men invaded the community while residents were attending a church service and took 12 worshippers. Three of the victims later escaped and returned to the community, while nine remain with their captors. Ma’aji also reported that five residents were abducted during another attack on Oct. 5. According to him, all five remain in captivity. The latest abduction brings the number of people reportedly still held by kidnappers from the two attacks to 14. Ma’aji criticized the Kaduna State Government’s response to security concerns in the community, saying commitments made by Governor Uba Sani after the October attack had not been fulfilled. He said the governor had promised to establish a security base, construct roads, build a school and provide medical facilities for residents. The CAN chairman called on the state government to take urgent action to secure the release of the 14 captives. He also urged security agencies to intensify rescue operations and ensure the victims return safely to their families. He said repeated attacks and kidnappings had created fear among residents who previously lived peacefully in the community. Kaduna State Police Command Spokesperson DSP Mansir Hassan could not be reached for comment. He did not respond to telephone calls seeking confirmation of the Nov. 15 attack or information about measures being taken to rescue the abducted worshippers. The two abductions occurred in Kurmin Wali within six weeks, according to CAN’s account. The association has called on the state government and security agencies to address the situation and secure the release of those still being held. To read more news stories, visit the ICC Newsroom . For interviews, please email us . To support ICC’s work around the world, please give to our Where Most Needed Fund . The post 9 Christians Remain Captive After Kaduna Church Abduction first appeared on International Christian Concern .",
+      "content_zh": "据教会领袖说,在卡杜纳州Chikun地方政府区的Kurmin Wali社区,有12名礼拜者在礼拜日礼拜期间遭到枪手绑架,9名基督徒仍被关押。 尼日利亚基督教协会(CAN)卡杜纳州分会披露了11月15日袭击两天后的11月17日星期二发生的绑架事件. CAN 国家主席Rev.\n\nCaleb Bawa Ma ' ji说,武装人员在居民参加教堂礼拜时入侵社区,带走了12名礼拜者。 3名受害者后来逃脱并返回社区,9名仍与绑架者在一起。 马吉还报告说,在10月的另一次袭击中,有5名居民被劫持。 5. 据他称,这5人仍然在押。\n\n最近的绑架事件使据称仍被绑架者关押的人数从两次袭击增至14人。 马吉批评了卡杜纳州政府对社区安全关切的反应,说总督乌巴·萨尼在10月袭击后作出的承诺没有兑现。\n\n他说,州长已承诺建立一个安全基地,修建道路,建造学校,并为居民提供医疗设施. CAN主席呼吁州政府采取紧急行动,确保释放14名被俘者。 他还敦促安全机构加强救援行动,确保受害者安全地返回家园。\n\n他说,一再的袭击和绑架在以前和平地生活在社区的居民中造成了恐惧。 卡杜纳州警察司令部发言人DSP Mansir Hassan无法提出意见。 他没有答复要求确认11月15日袭击的电话,也没有答复关于正在采取措施营救被绑架的礼拜者的信息。\n\n根据CAN的叙述,这两起绑架事件在六个星期内发生在Kurmin Wali。 协会呼吁州政府和安全机构处理这一情况,确保释放仍然被关押的人。 更多新闻报导, 采访,请通过电子邮件。\n\n支持电算中心在世界各地的工作, 卡杜纳教堂拐骗事件后, 9名基督徒仍逍遥法外。",
+      "image": "https://persecution.org/wp-content/uploads/2018/01/Con-Nigeria07.jpg",
+      "author": "commsmanager",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "ICC News",
+        "News & Reports",
+        "Newsroom & Reports"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-03T20:26:40.766670",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "persecution.org"
+      },
+      "id": "a917eb4631a767a0"
+    },
+    {
+      "title": "아프리카 10여 개국 교회 지도자들, 에티오피아서 성경 번역 포럼",
+      "url": "https://www.christiantoday.co.kr/news/379031",
+      "category": "africa",
+      "source": "크리스천투데이 · 간증（韩）",
+      "source_url": "https://www.christiantoday.co.kr/rss",
+      "published": "2026-12-03",
+      "summary": "아프리카 10여 개국의 교회 지도자 및 성경 번역 사역자들이 에티오피아에 모여 현지 교회가 주도하는 성경 번역 방안을 논의하고 있다. 성경 번역 선교단체 언폴딩워드(unfoldingWord)가 주최하는 ‘2026 아프리카 지역 교회 중심 성경 번역 포럼’은 지난달 30일부터 오는 4일까지 진행된다. 미국 미션네트워크뉴스(Mission Network News, 이하 MNN)는 이번 포럼에 10개국이 넘는 국가에서 약 40명의 기독교인이 참석했다고 전했다. 참석자들은 교회 개척과 제자훈련, 성경 번역 사역을 이끄는 지도자와 성경 번역에 관심을 가진 사역자들로 구성됐다. 이번 포럼의 핵심 주제는 ‘교회 중심 성경 번역’(Church-Centric Bible Translation, CCBT)이다. 이는 성경 번역을 외부 선교단체나 전문 번역가가 주도하는 방식에서 벗어나, 현지 교회가 주체가 되도록 역량을 갖추게 하는 접근법이다. 언폴딩워드는 현지 교회에 필요한 교육과 도구를 제공해 각 공동",
+      "summary_zh": "来自非洲十多个国家的教会领袖和圣经翻译工作者齐聚埃塞俄比亚，讨论由当地教会主导的圣经翻译方案。由圣经翻译宣教机构unfoldingWord主办的“2026年非洲地区以教会为中心的圣经翻译论坛”将于上月30日至本月4日举行。美国“宣教网络新闻”（Mission Network News，以下简称MNN）报道称，来自10多个国家的约40名基督徒参加了此次论坛。与会者包括带领教会开荒、门徒训练和圣经翻译事工的领袖，以及对圣经翻译感兴趣的传道人。本次论坛的核心主题是“教会主导的圣经翻译”（Church-Centric Bible Translation，简称CCBT）。这意味着要摆脱由外部宣教机构或专业译者主导圣经翻译的方式，而是要培养当地教会的能力，使其成为圣经翻译的主体。",
+      "title_zh": "来自十余个非洲国家的教会领袖在埃塞俄比亚举行圣经翻译论坛",
+      "content": "아프리카 10여 개국의 교회 지도자 및 성경 번역 사역자들이 에티오피아에 모여 현지 교회가 주도하는 성경 번역 방안을 논의하고 있다. 성경 번역 선교단체 언폴딩워드(unfoldingWord)가 주최하는 ‘2026 아프리카 지역 교회 중심 성경 번역 포럼’은 지난달 30일부터 오는 4일까지 진행된다.\n\n미국 미션네트워크뉴스(Mission Network News, 이하 MNN)는 이번 포럼에 10개국이 넘는 국가에서 약 40명의 기독교인이 참석했다고 전했다. 참석자들은 교회 개척과 제자훈련, 성경 번역 사역을 이끄는 지도자와 성경 번역에 관심을 가진 사역자들로 구성됐다.\n\n이번 포럼의 핵심 주제는 ‘교회 중심 성경 번역’(Church-Centric Bible Translation, CCBT)이다. 이는 성경 번역을 외부 선교단체나 전문 번역가가 주도하는 방식에서 벗어나, 현지 교회가 주체가 되도록 역량을 갖추게 하는 접근법이다. 언폴딩워드는 현지 교회에 필요한 교육과 도구를 제공해 각 공동체가 자신들의 언어로 성경을 번역할 수 있도록 지원하고 있다.\n\n언폴딩워드 관계자 데인은 MNN과의 인터뷰에서 “성경 번역 사역이 직면하는 주요 장벽에는 역량과 시간, 번역 결과물에 대한 공동체의 수용 문제 등이 있다”며 “초문화권 선교사와 전문 인력이 부족해 번역 사역이 지연되는 상황에서, 현지 교회가 자체적으로 번역을 수행할 수 있도록 훈련하는 것이 대안이 될 수 있다”고 설명했다.\n\n데인은 “교회 중심 성경 번역은 현지 교회가 자체적으로 성경 번역의 필요를 충족할 역량을 갖추고 있다는 사실을 현지인들에게 가르친다”며 “우리는 그들이 그렇게 할 수 있도록 훈련하고 지원할 수 있다”고 말했다.\n\n번역에 소요되는 시간을 단축하는 것도 이번 접근법의 중요한 목표다. 언폴딩워드는 ‘BT Servant’와 ‘FoundationsBT’ 등 공개 라이선스 기반의 도구를 제공하고 있다. 단체 측은 이러한 도구를 활용하면 성경 이야기와 성경 일부를 번역하는 데 걸리는 시간을 기존 수십 년에서 수개월로 단축할 수 있다고 설명했다.\n\n또한 다른 문화권이나 민족 출신의 번역자가 작업할 경우 해당 공동체가 번역 결과물을 낯설게 받아들일 수 있지만, 현지 교회가 직접 참여하면 언어와 문화적 맥락을 반영하고 공동체의 참여와 신뢰를 높일 수 있다고 전했다.\n\n데인은 “우리의 경험에 따르면 현지 교회가 진행한 성경 번역은 즉시 받아들여지고 신뢰를 얻는다”며 “공동체가 이미 그 번역을 자신들의 것으로 여기고 있기 때문”이라고 말했다.\n\n이번 포럼에서는 아프리카 각국에서 진행된 교회 중심 성경 번역 사례도 공유된다. 참석자들은 인접 국가 교회들의 실제 사역 경험을 살펴보고 각자의 사역 현장에 적용할 수 있는 방법을 모색할 예정이다.\n\n언폴딩워드는 이번 모임이 아직 모국어 성경을 갖지 못한 종족 공동체를 위한 새로운 번역 프로젝트로 이어지도록 기도를 요청했다. 또한 참석자들이 서로의 경험을 나누고 협력 관계를 형성해 각국으로 돌아간 뒤 현지 교회 중심의 성경 번역 사역을 확대하기를 기대하고 있다.",
+      "content_zh": "来自非洲10多个国家的教会领袖和圣经翻译工作者齐聚埃塞俄比亚，讨论当地教会主导的圣经翻译计划。由圣经翻译宣教组织unfoldingWord主办的“2026年非洲地区教会为中心的圣经翻译论坛”将于上月30日至4日举行。据美国宣教网新闻（MNN）报道，来自10多个国家的约40名基督徒参加了此次论坛。与会者包括领导植堂、门徒培训和圣经翻译事工的领袖，以及对圣经翻译感兴趣的牧师。本次论坛的核心主题是“以教会为中心的圣经翻译（CCBT）”。\n\n这种方法摆脱了由外部宣教组织或专业翻译人员主导的圣经翻译方法，并授权地方教会带头。 Unfolding Word 为当地教会提供必要的培训和工具，帮助每个社区将圣经翻译成自己的语言。 Unfolding Word官员戴恩在接受MNN采访时解释道：“圣经翻译事工面临的主要障碍包括能力、时间和社区对翻译结果的接受程度。在翻译工作因缺乏跨文化宣教士和专业人员而被延误的情况下，培训当地教会自行进行翻译可能是一种选择。”\n\n“以教会为中心的圣经翻译告诉当地人，地方教会有能力满足他们自己的圣经翻译需求，”戴恩说。 “我们可以培训和支持他们这样做。”缩短翻译所需的时间也是这种方法的一个重要目标。 Unfolding Word 提供基于开放许可证的工具，例如“BT Servant”和“FoundationsBT”。该组织解释说，通过使用这些工具，翻译圣经故事和部分圣经的时间可以从几十年缩短到几个月。\n\n他还表示，当来自不同文化或种族的译者工作时，翻译结果可能对社区来说是陌生的，但如果当地教会直接参与，则可以反映语言和文化背景，增加社区的参与和信任。 “根据我们的经验，当地教会所做的圣经翻译会立即被接受和信任，因为社区已经将翻译视为自己的翻译，”戴恩说。本次论坛还将分享非洲各国以教会为中心的圣经翻译实例。与会者将了解邻国教会的实际事工经验，并寻求将其应用到自己事工地点的方法。\n\nUnfolding Word 请求大家祈祷，希望这次会议能够为那些还没有母语圣经的族群带来新的翻译项目。我们也希望与会者回国后能够分享经验，建立合作关系，拓展以地方教会为中心的圣经翻译工作。",
+      "image": "",
+      "author": "",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "非洲宣教",
+        "译经"
+      ],
+      "language": "ko",
+      "country": "KR",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-03T20:27:53.873776",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 15,
+        "domain": "christiantoday.co.kr"
+      },
+      "id": "4dd10b75d4ff0d8f"
     },
     {
       "title": "19-Year-Old Christian Farmer in Nigeria Loses Hand in Attack",
@@ -109,75 +178,6 @@
         "domain": "persecution.org"
       },
       "id": "8ef613f92e49ec47"
-    },
-    {
-      "title": "9 Christians Remain Captive After Kaduna Church Abduction",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "category": "africa",
-      "source": "Persecution.org · 受逼迫教会见证",
-      "source_url": "https://www.persecution.org/feed/",
-      "published": "2026-12-02",
-      "summary": "Nine Christians remain in captivity after gunmen abducted 12 worshippers during a Sunday church service in Kurmin Wali community, Chikun Local Government Area of Kaduna state, according to church leaders. The Christian Association of Nigeria (CAN), Kaduna state chapter, disclosed the abduction on Tuesday, Nov. 17, two days after the attack on Nov. 15. CAN…   The post  9 Christians Remain Captive After Kaduna Church Abduction  first appeared on  International Christian Concern .",
-      "summary_zh": "据教会领袖说,在卡杜纳州Chikun地方政府区的Kurmin Wali社区,有12名礼拜者在礼拜日礼拜期间遭到枪手绑架,9名基督徒仍被关押。 尼日利亚基督教协会(CAN)卡杜纳州分会披露了11月15日袭击两天后的11月17日星期二发生的绑架事件.\n\n可以吗? 卡杜纳教堂拐骗事件后, 9名基督徒仍逍遥法外。",
-      "title_zh": "卡杜纳教堂绑架事件后，仍有9名基督徒被劫持",
-      "content": "Nine Christians remain in captivity after gunmen abducted 12 worshippers during a Sunday church service in Kurmin Wali community, Chikun Local Government Area of Kaduna state, according to church leaders. The Christian Association of Nigeria (CAN), Kaduna state chapter, disclosed the abduction on Tuesday, Nov. 17, two days after the attack on Nov. 15. CAN State Chairman Rev. Caleb Bawa Ma’aji said armed men invaded the community while residents were attending a church service and took 12 worshippers. Three of the victims later escaped and returned to the community, while nine remain with their captors. Ma’aji also reported that five residents were abducted during another attack on Oct. 5. According to him, all five remain in captivity. The latest abduction brings the number of people reportedly still held by kidnappers from the two attacks to 14. Ma’aji criticized the Kaduna State Government’s response to security concerns in the community, saying commitments made by Governor Uba Sani after the October attack had not been fulfilled. He said the governor had promised to establish a security base, construct roads, build a school and provide medical facilities for residents. The CAN chairman called on the state government to take urgent action to secure the release of the 14 captives. He also urged security agencies to intensify rescue operations and ensure the victims return safely to their families. He said repeated attacks and kidnappings had created fear among residents who previously lived peacefully in the community. Kaduna State Police Command Spokesperson DSP Mansir Hassan could not be reached for comment. He did not respond to telephone calls seeking confirmation of the Nov. 15 attack or information about measures being taken to rescue the abducted worshippers. The two abductions occurred in Kurmin Wali within six weeks, according to CAN’s account. The association has called on the state government and security agencies to address the situation and secure the release of those still being held. To read more news stories, visit the ICC Newsroom . For interviews, please email us . To support ICC’s work around the world, please give to our Where Most Needed Fund . The post 9 Christians Remain Captive After Kaduna Church Abduction first appeared on International Christian Concern .",
-      "content_zh": "据教会领袖说,在卡杜纳州Chikun地方政府区的Kurmin Wali社区,有12名礼拜者在礼拜日礼拜期间遭到枪手绑架,9名基督徒仍被关押。 尼日利亚基督教协会(CAN)卡杜纳州分会披露了11月15日袭击两天后的11月17日星期二发生的绑架事件. CAN 国家主席Rev.\n\nCaleb Bawa Ma ' ji说,武装人员在居民参加教堂礼拜时入侵社区,带走了12名礼拜者。 3名受害者后来逃脱并返回社区,9名仍与绑架者在一起。 马吉还报告说,在10月的另一次袭击中,有5名居民被劫持。 5. 据他称,这5人仍然在押。\n\n最近的绑架事件使据称仍被绑架者关押的人数从两次袭击增至14人。 马吉批评了卡杜纳州政府对社区安全关切的反应,说总督乌巴·萨尼在10月袭击后作出的承诺没有兑现。\n\n他说,州长已承诺建立一个安全基地,修建道路,建造学校,并为居民提供医疗设施. CAN主席呼吁州政府采取紧急行动,确保释放14名被俘者。 他还敦促安全机构加强救援行动,确保受害者安全地返回家园。\n\n他说,一再的袭击和绑架在以前和平地生活在社区的居民中造成了恐惧。 卡杜纳州警察司令部发言人DSP Mansir Hassan无法提出意见。 他没有答复要求确认11月15日袭击的电话,也没有答复关于正在采取措施营救被绑架的礼拜者的信息。\n\n根据CAN的叙述,这两起绑架事件在六个星期内发生在Kurmin Wali。 协会呼吁州政府和安全机构处理这一情况,确保释放仍然被关押的人。 更多新闻报导, 采访,请通过电子邮件。\n\n支持电算中心在世界各地的工作, 卡杜纳教堂拐骗事件后, 9名基督徒仍逍遥法外。",
-      "image": "https://persecution.org/wp-content/uploads/2018/01/Con-Nigeria07.jpg",
-      "author": "commsmanager",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "ICC News",
-        "News & Reports",
-        "Newsroom & Reports"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-02T15:57:20.516133",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 4,
-        "domain": "persecution.org"
-      },
-      "id": "a917eb4631a767a0"
-    },
-    {
-      "title": "아프리카 10여 개국 교회 지도자들, 에티오피아서 성경 번역 포럼",
-      "url": "https://www.christiantoday.co.kr/news/379031",
-      "category": "africa",
-      "source": "크리스천투데이 · 간증（韩）",
-      "source_url": "https://www.christiantoday.co.kr/rss",
-      "published": "2026-12-02",
-      "summary": "아프리카 10여 개국의 교회 지도자 및 성경 번역 사역자들이 에티오피아에 모여 현지 교회가 주도하는 성경 번역 방안을 논의하고 있다. 성경 번역 선교단체 언폴딩워드(unfoldingWord)가 주최하는 ‘2026 아프리카 지역 교회 중심 성경 번역 포럼’은 지난달 30일부터 오는 4일까지 진행된다. 미국 미션네트워크뉴스(Mission Network News, 이하 MNN)는 이번 포럼에 10개국이 넘는 국가에서 약 40명의 기독교인이 참석했다고 전했다. 참석자들은 교회 개척과 제자훈련, 성경 번역 사역을 이끄는 지도자와 성경 번역에 관심을 가진 사역자들로 구성됐다. 이번 포럼의 핵심 주제는 ‘교회 중심 성경 번역’(Church-Centric Bible Translation, CCBT)이다. 이는 성경 번역을 외부 선교단체나 전문 번역가가 주도하는 방식에서 벗어나, 현지 교회가 주체가 되도록 역량을 갖추게 하는 접근법이다. 언폴딩워드는 현지 교회에 필요한 교육과 도구를 제공해 각 공동",
-      "summary_zh": "来自非洲十多个国家的教会领袖和圣经翻译工作者齐聚埃塞俄比亚，讨论由当地教会主导的圣经翻译方案。由圣经翻译宣教机构unfoldingWord主办的“2026年非洲地区以教会为中心的圣经翻译论坛”将于上月30日至本月4日举行。美国“宣教网络新闻”（Mission Network News，以下简称MNN）报道称，来自10多个国家的约40名基督徒参加了此次论坛。与会者包括带领教会开荒、门徒训练和圣经翻译事工的领袖，以及对圣经翻译感兴趣的传道人。本次论坛的核心主题是“教会主导的圣经翻译”（Church-Centric Bible Translation，简称CCBT）。这意味着要摆脱由外部宣教机构或专业译者主导圣经翻译的方式，而是要培养当地教会的能力，使其成为圣经翻译的主体。",
-      "title_zh": "来自十余个非洲国家的教会领袖在埃塞俄比亚举行圣经翻译论坛",
-      "content": "아프리카 10여 개국의 교회 지도자 및 성경 번역 사역자들이 에티오피아에 모여 현지 교회가 주도하는 성경 번역 방안을 논의하고 있다. 성경 번역 선교단체 언폴딩워드(unfoldingWord)가 주최하는 ‘2026 아프리카 지역 교회 중심 성경 번역 포럼’은 지난달 30일부터 오는 4일까지 진행된다.\n\n미국 미션네트워크뉴스(Mission Network News, 이하 MNN)는 이번 포럼에 10개국이 넘는 국가에서 약 40명의 기독교인이 참석했다고 전했다. 참석자들은 교회 개척과 제자훈련, 성경 번역 사역을 이끄는 지도자와 성경 번역에 관심을 가진 사역자들로 구성됐다.\n\n이번 포럼의 핵심 주제는 ‘교회 중심 성경 번역’(Church-Centric Bible Translation, CCBT)이다. 이는 성경 번역을 외부 선교단체나 전문 번역가가 주도하는 방식에서 벗어나, 현지 교회가 주체가 되도록 역량을 갖추게 하는 접근법이다. 언폴딩워드는 현지 교회에 필요한 교육과 도구를 제공해 각 공동체가 자신들의 언어로 성경을 번역할 수 있도록 지원하고 있다.\n\n언폴딩워드 관계자 데인은 MNN과의 인터뷰에서 “성경 번역 사역이 직면하는 주요 장벽에는 역량과 시간, 번역 결과물에 대한 공동체의 수용 문제 등이 있다”며 “초문화권 선교사와 전문 인력이 부족해 번역 사역이 지연되는 상황에서, 현지 교회가 자체적으로 번역을 수행할 수 있도록 훈련하는 것이 대안이 될 수 있다”고 설명했다.\n\n데인은 “교회 중심 성경 번역은 현지 교회가 자체적으로 성경 번역의 필요를 충족할 역량을 갖추고 있다는 사실을 현지인들에게 가르친다”며 “우리는 그들이 그렇게 할 수 있도록 훈련하고 지원할 수 있다”고 말했다.\n\n번역에 소요되는 시간을 단축하는 것도 이번 접근법의 중요한 목표다. 언폴딩워드는 ‘BT Servant’와 ‘FoundationsBT’ 등 공개 라이선스 기반의 도구를 제공하고 있다. 단체 측은 이러한 도구를 활용하면 성경 이야기와 성경 일부를 번역하는 데 걸리는 시간을 기존 수십 년에서 수개월로 단축할 수 있다고 설명했다.\n\n또한 다른 문화권이나 민족 출신의 번역자가 작업할 경우 해당 공동체가 번역 결과물을 낯설게 받아들일 수 있지만, 현지 교회가 직접 참여하면 언어와 문화적 맥락을 반영하고 공동체의 참여와 신뢰를 높일 수 있다고 전했다.\n\n데인은 “우리의 경험에 따르면 현지 교회가 진행한 성경 번역은 즉시 받아들여지고 신뢰를 얻는다”며 “공동체가 이미 그 번역을 자신들의 것으로 여기고 있기 때문”이라고 말했다.\n\n이번 포럼에서는 아프리카 각국에서 진행된 교회 중심 성경 번역 사례도 공유된다. 참석자들은 인접 국가 교회들의 실제 사역 경험을 살펴보고 각자의 사역 현장에 적용할 수 있는 방법을 모색할 예정이다.\n\n언폴딩워드는 이번 모임이 아직 모국어 성경을 갖지 못한 종족 공동체를 위한 새로운 번역 프로젝트로 이어지도록 기도를 요청했다. 또한 참석자들이 서로의 경험을 나누고 협력 관계를 형성해 각국으로 돌아간 뒤 현지 교회 중심의 성경 번역 사역을 확대하기를 기대하고 있다.",
-      "content_zh": "来自非洲10多个国家的教会领袖和圣经翻译工作者齐聚埃塞俄比亚，讨论当地教会主导的圣经翻译计划。由圣经翻译宣教组织unfoldingWord主办的“2026年非洲地区教会为中心的圣经翻译论坛”将于上月30日至4日举行。据美国宣教网新闻（MNN）报道，来自10多个国家的约40名基督徒参加了此次论坛。与会者包括领导植堂、门徒培训和圣经翻译事工的领袖，以及对圣经翻译感兴趣的牧师。本次论坛的核心主题是“以教会为中心的圣经翻译（CCBT）”。\n\n这种方法摆脱了由外部宣教组织或专业翻译人员主导的圣经翻译方法，并授权地方教会带头。 Unfolding Word 为当地教会提供必要的培训和工具，帮助每个社区将圣经翻译成自己的语言。 Unfolding Word官员戴恩在接受MNN采访时解释道：“圣经翻译事工面临的主要障碍包括能力、时间和社区对翻译结果的接受程度。在翻译工作因缺乏跨文化宣教士和专业人员而被延误的情况下，培训当地教会自行进行翻译可能是一种选择。”\n\n“以教会为中心的圣经翻译告诉当地人，地方教会有能力满足他们自己的圣经翻译需求，”戴恩说。 “我们可以培训和支持他们这样做。”缩短翻译所需的时间也是这种方法的一个重要目标。 Unfolding Word 提供基于开放许可证的工具，例如“BT Servant”和“FoundationsBT”。该组织解释说，通过使用这些工具，翻译圣经故事和部分圣经的时间可以从几十年缩短到几个月。\n\n他还表示，当来自不同文化或种族的译者工作时，翻译结果可能对社区来说是陌生的，但如果当地教会直接参与，则可以反映语言和文化背景，增加社区的参与和信任。 “根据我们的经验，当地教会所做的圣经翻译会立即被接受和信任，因为社区已经将翻译视为自己的翻译，”戴恩说。本次论坛还将分享非洲各国以教会为中心的圣经翻译实例。与会者将了解邻国教会的实际事工经验，并寻求将其应用到自己事工地点的方法。\n\nUnfolding Word 请求大家祈祷，希望这次会议能够为那些还没有母语圣经的族群带来新的翻译项目。我们也希望与会者回国后能够分享经验，建立合作关系，拓展以地方教会为中心的圣经翻译工作。",
-      "image": "https://images.christiantoday.co.kr/data/images/full/393161/image.jpg",
-      "author": "",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "非洲宣教",
-        "译经"
-      ],
-      "language": "ko",
-      "country": "KR",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:57:40.174392",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 15,
-        "domain": "christiantoday.co.kr"
-      },
-      "id": "4dd10b75d4ff0d8f"
     },
     {
       "title": "A witch doctor got a solar radio. It was tuned to the truth",
@@ -324,17 +324,17 @@
       "source": "GDELT · 非洲宣教",
       "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
       "published": "2026-11-24",
-      "summary": "You are being redirected to The Christian Post If your browser does not redirect you there, please click here. More from Crossmap News - The pope said sports draw young people away from screens and to",
-      "summary_zh": "您正被重定向至《基督教邮报》。如果您的浏览器未将您重定向至该网站，请点击此处。更多来自Crossmap News的消息 - 教皇表示，体育运动能让年轻人远离屏幕，并……",
+      "summary": "Disciples \"Big James,\" Thomas, \"Little James,\" Andrew, and Peter at the Last Supper, as portrayed by The Chosen. Courtesy of Prime Video. Loading the Aud... You are being redirected to The Christian P",
+      "summary_zh": "《应许之地》中描绘的门徒“大雅各”、多马、“小雅各”、安得烈和彼得在最后的晚餐上。由 Prime Video 提供。正在加载音频……您将被重定向至 The Christian P",
       "title_zh": "美国长老会（PCUSA）——一位被按立的牧师声称上帝是非二元性别和跨性别者，错误地引用了希腊语词汇",
-      "content": "You are being redirected to The Christian Post If your browser does not redirect you there, please click here. More from Crossmap News - The pope said sports draw young people away from screens and toward face-to-face relationships, physical effort and teamwork. - During Mass at a Rome parish, the pontiff urged the community to serve people who are often overlooked, including the poor, the elderly and foreign workers. - Nearly 40 of adults in a recent survey said they have considered a faith-based leadership role such as ministry, seminary or chaplaincy, but most have never taken a step toward pursuing it - A Marian apparition and a life-changing conversion took place in the Church of Sant’Andrea delle Fratte in Rome, which Pope Leo will visit on Friday.",
-      "content_zh": "您正在被重定向到《基督教邮报》, 如果您的浏览器没有重定向到那里, 请点击这里 。 更多来自 Crossmap 新闻 - 教皇说,体育吸引年轻人远离屏幕,走向面对面的关系、体力和团队精神。\n\n- 在罗马一个教区举行弥撒期间,庞蒂夫敦促社区为经常被忽视的人服务,包括穷人、老人和外国工人。\n\n- 近40名成年人在最近的一次调查中说,他们曾考虑过一个基于信仰的领导作用,如牧师、神学院或牧师,但大多数人从未为追求这一作用迈出过一步 — — 罗马圣安德烈·德勒弗雷特教堂(Sant - Andrea delle Fratte)发生了一次Marian 假象和改变生命的转变,教宗利奥星期五将访问该教堂。",
+      "content": "Disciples \"Big James,\" Thomas, \"Little James,\" Andrew, and Peter at the Last Supper, as portrayed by The Chosen. Courtesy of Prime Video. Loading the Aud... You are being redirected to The Christian Post If your browser does not redirect you there, please click here. More from Crossmap News - They came to walk the ancient streets of Jerusalem, to pray at the Western Wall, to trace the path of Jesus along the St - Churches and nonprofits accredited by the Evangelical Council for Financial Accountability reported a modest growth in inflation-adjusted cash giving in 2025 after years of falling behind inflation, - A new New England Journal of Medicine column warns of long-term physical damage, infertility and a failure to resolve psychiatric problems - Loading the Audio Player... The court of the Anglican Church in North America on Tuesday found the denomination’s former archbishop guilty of violating his ordination vows. The ...",
+      "content_zh": "论文有\"大詹姆斯\",\"托马斯\",\"小詹姆斯\",\"安德鲁\",\"最后的晚餐\"(The Chosen)所描绘的彼得. Prime Video的\"礼遇\". 正在装入奥德... 如果您的浏览器没有将您重定向到那里, 请点击这里 。\n\n更多来自 Crossmap 新闻 - 他们来到耶路撒冷的古老街道上, 在西墙上祈祷,\n\n长期身体损伤、不孕和精神问题得不到解决——装入音频播放器... 北美圣公会法院星期二裁定该教派前大主教违反其授教誓言有罪. 那个...",
       "image": "https://d1fn2c2m2gnvoh.cloudfront.net/img/us/fd/fdbcad82ed3dd16e50529ed96615b0caf7d49073039f79d1f3bb81e169485714_w1200.webp",
       "author": "news.crossmap.com",
       "tags": [
         "非洲",
         "非洲宣教与见证",
-        "见证"
+        "祷告"
       ],
       "language": "en",
       "country": "US",
@@ -342,12 +342,12 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:30:13.169626",
+      "fetched_at": "2026-12-03T20:27:13.891768",
       "extra": {
         "provider": "gdelt",
         "query": "missionary Africa testimony",
         "domain": "news.crossmap.com",
-        "story_score": 7
+        "story_score": 9
       },
       "id": "febb8ca2e535d2b5"
     },
@@ -1838,7 +1838,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:29:55.236474",
+      "fetched_at": "2026-12-03T20:26:42.509704",
       "extra": {
         "provider": "google_news",
         "query": "Christian testimony South Africa story",
@@ -1950,7 +1950,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:09.391358",
+      "fetched_at": "2026-12-03T20:26:43.572180",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2136,7 +2136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:10.293183",
+      "fetched_at": "2026-12-03T20:26:45.023657",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2173,7 +2173,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:10.463865",
+      "fetched_at": "2026-12-03T20:26:45.418750",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2210,7 +2210,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:57:25.750866",
+      "fetched_at": "2026-12-03T20:26:45.234709",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2320,7 +2320,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:57:24.950214",
+      "fetched_at": "2026-12-03T20:26:43.767867",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2357,7 +2357,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:10.051368",
+      "fetched_at": "2026-12-03T20:26:44.670257",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2505,7 +2505,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:57:21.063794",
+      "fetched_at": "2026-12-03T20:26:39.455348",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2542,7 +2542,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:57:24.220599",
+      "fetched_at": "2026-12-03T20:26:43.265673",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2580,7 +2580,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:09.136070",
+      "fetched_at": "2026-12-03T20:26:43.166386",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2618,7 +2618,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:08.573287",
+      "fetched_at": "2026-12-03T20:26:42.042763",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2693,7 +2693,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:09.473845",
+      "fetched_at": "2026-12-03T20:26:43.542502",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2806,7 +2806,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:08.864518",
+      "fetched_at": "2026-12-03T20:26:42.671398",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2930,6 +2930,43 @@
       "id": "ebc6994c8258ecc9"
     },
     {
+      "title": "The story of the enigmatic man who founded southern Africa’s largest church",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEwtVzN4ZXhYaHZVckFWWDcyWEZCVC14SXBZcGxVRFliZ1BPY0pqTUttcjlQczFzbjBoemgtMG1DWFUyemdNeEU4bXZnbDJmaGJaSE10bllhU2JockNUUldtSEU2MFNMcWZnVHRlelkyTnN6WjdPVWppVUI4OGd6NFF3UThxMG94Mzg1MGlXSjk1YVFlNy1jc2FJWFpJZTlkU0VzUENHSmlDQjY4N2c?oc=5",
+      "category": "africa",
+      "source": "非洲宣教故事（南非／南部非洲）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2019-01-30",
+      "summary": "The story of the enigmatic man who founded southern Africa’s largest church The Conversation",
+      "summary_zh": "关于创立南部非洲最大教会的神秘男子的故事《对话》",
+      "title_zh": "这位创立了南部非洲最大教会的神秘男子的故事",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "The Conversation",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "非洲宣教"
+      ],
+      "language": "en",
+      "country": "ZA",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-03T20:26:44.088892",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian testimony South Africa story",
+        "publisher": "The Conversation",
+        "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEwtVzN4ZXhYaHZVckFWWDcyWEZCVC14SXBZcGxVRFliZ1BPY0pqTUttcjlQczFzbjBoemgtMG1DWFUyemdNeEU4bXZnbDJmaGJaSE10bllhU2JockNUUldtSEU2MFNMcWZnVHRlelkyTnN6WjdPVWppVUI4OGd6NFF3UThxMG94Mzg1MGlXSjk1YVFlNy1jc2FJWFpJZTlkU0VzUENHSmlDQjY4N2c?oc=5",
+        "resolved": false,
+        "story_score": 4,
+        "domain": "news.google.com"
+      },
+      "id": "c6d6c9992c39347e"
+    },
+    {
       "title": "AFRIQUE/CAMEROUN - Témoignage des missionnaires clarétains libérés après leur enlèvement",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZUxDTURhSnRVbmhxZUZKemlPM0g5SHktM242RWlNVnZWcXp4OFhzMmlybVh4WEt2OXUyNXJ4b3BkdXBaSlEwa2lQMFI5aXI0X2g4VVBRd3V0MnIxUWplRkllbFlQQTZKMTZLOTBraEZ3Z3VrZDhRSHc2alJiV3JpNGU3OWJuV1ZWUUtqcDY4U2YxNmdFT0N2eHZZQkV5U3pQaVltN3c0bVF2d04zRXdpb19ma0hGUjR1YkZtZW52MA?oc=5",
       "category": "africa",
@@ -2955,7 +2992,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:10.068138",
+      "fetched_at": "2026-12-03T20:26:44.440479",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2992,7 +3029,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:10.168077",
+      "fetched_at": "2026-12-03T20:26:44.360238",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3030,7 +3067,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:09.632386",
+      "fetched_at": "2026-12-03T20:26:44.060590",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3068,7 +3105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:08.996924",
+      "fetched_at": "2026-12-03T20:26:42.861227",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3144,7 +3181,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:29:56.040204",
+      "fetched_at": "2026-12-03T20:26:43.363280",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3182,7 +3219,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:16:08.718424",
+      "fetched_at": "2026-12-03T20:26:42.341527",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
