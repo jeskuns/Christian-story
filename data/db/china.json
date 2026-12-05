@@ -1,9 +1,42 @@
 {
   "category": "china",
   "label": "中国故事",
-  "count": 23,
-  "updated_at": "2026-12-04T04:31:15.498195+08:00",
+  "count": 25,
+  "updated_at": "2026-12-05T10:24:29.169029+08:00",
   "articles": [
+    {
+      "title": "The year in review : Influential people who have died in 2026 – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/04/the-year-in-review-influential-people-who-have-died-in-2026-10",
+      "category": "china",
+      "source": "GDELT · 中国与华人见证",
+      "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "published": "2026-12-04",
+      "summary": "To continue reading, please subscribe: Digital Subscription One year of digital access for only $1.44 a week* - Enjoy unlimited reading on winnipegfreepress.com - Read the E-Edition, our digital repli",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "To continue reading, please subscribe: Digital Subscription One year of digital access for only $1.44 a week* - Enjoy unlimited reading on winnipegfreepress.com - Read the E-Edition, our digital replica newspaper - Access News Break, our award-winning app - Play interactive puzzles *Billed as $5.77 plus GST every four weeks. After 52 weeks, price increases to the regular rate of $19.95 plus GST every four weeks. Offer available to new and qualified returning subscribers only. Cancel any time. To continue reading, please subscribe: Add Free Press access to your Brandon Sun subscription for only an additional $1 for the first 4 weeks* *Your next Brandon Sun subscription payment will increase by $1.00 and you will be charged $17.95 plus GST for four weeks. After four weeks, your payment will increase to $24.95 plus GST every four weeks. Country music icon Dolly Parton rose to stardom through her soaring vocals, songwriting and costumes. But she was also remembered for her generosity and transcendent popularity that crossed generational, political and geographic lines. From a log cabin in the Tennessee mountains, Parton, who died in August, would go on to write hundreds of songs, including classics like “Jolene,” “Coat of Many Colors” and “I Will Always Love You,” totaling more than 100 million worldwide sales and more than 1 billion online streams. She was just one of many noteworthy and influential people who died in 2026. Among the political figures who died this year was Iranian leader Ayatollah Ali Khamenei, who ruled the country through theocratic power and fiercely opposed the United States and Israel. He was killed in February amid U.S. and Israeli military strikes that opened the Iran war. U.S. Sen. Lindsey Graham, who became prominent on the world stage as an advocate of American military might, also died this year in July. The Republican left behind an open Senate seat initially filled by his sister, Darline Graham, but she was defeated by Democrat Annie Andrews in the midterm elections that became a stunning rout for the GOP. Parton wasn’t the only big name in the music industry who died this year. Record mogul Clive Davis, who died in June, was one of the industry’s most powerful figures, launching or resurrecting the careers of superstars including Whitney Houston, Carlos Santana and Janis Joplin. The world also lost two voices for equality with women’s rights activist Gloria Steinem, who died in September, and civil rights leader the Rev. Jesse L. Jackson, who died in February. And in sports, the year saw the death of football Hall of Fame member Mike Ditka. Known as “Iron Mike” and “Da Coach,” Ditka led the 1985 Bears, one of the most dominant Super Bowl-winning teams in NFL history. Here is a roll call of some influential figures who have died this year: JANUARY Diane Crump, 77. In 1969, she became the first woman to ride professionally in a horse race and a year later became the first female jockey in the Kentucky Derby. Jan. 1. Ahn Sung-ki, 74. He was one of South Korean cinema’s biggest stars whose prolific 60-year career and positive, gentle public image earned him the nickname “The Nation’s Actor.” Jan. 5. Aldrich Ames, 84. The CIA turncoat who betrayed Western intelligence assets to the Soviet Union and Russia in one of the most damaging intelligence breaches in U.S. history died in prison. Jan. 5. Béla Tarr, 70. The celebrated Hungarian filmmaker directed such works as “Sátántangó” and “The Turin Horse” and was the recipient of numerous awards for his long and often darkly comic films. Jan. 6. Glenn Hall, 94. Nicknamed “Mr. Goalie,” he was a Hockey Hall of Famer whose ironman streak of 502 starts as a goalkeeper remains an NHL record. Jan. 7. Bob Weir, 78. The guitarist and singer was an essential member of the Grateful Dead who helped found the sound of the San Francisco counterculture of the 1960s and kept it alive through decades of endless tours and marathon jams. Jan. 10. John Forté, 50. The Grammy-nom",
+      "content_zh": "",
+      "image": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b124984601a541489d71c49jpeg.jpg?w=1600",
+      "author": "winnipegfreepress.com",
+      "tags": [
+        "中国",
+        "中国故事"
+      ],
+      "language": "zh",
+      "country": "CN",
+      "region": "中国",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-05T02:17:36.043160",
+      "extra": {
+        "provider": "gdelt",
+        "query": "Christian testimony China",
+        "domain": "winnipegfreepress.com",
+        "story_score": 10
+      },
+      "id": "3fb6043b80ca53a6"
+    },
     {
       "title": "Let the Chinese Church Strengthen Your Prayer Life",
       "url": "https://www.thegospelcoalition.org/article/chinese-church-strengthen-prayer/",
@@ -39,6 +72,40 @@
         "domain": "thegospelcoalition.org"
       },
       "id": "addd839f9256cad1"
+    },
+    {
+      "title": "Santoral del 2 de diciembre : santos , beatos y mártires que celebra la Iglesia católica hoy",
+      "url": "https://acento.com.do/actualidad/santoral-del-2-de-diciembre-santos-beatos-y-martires-que-celebra-la-iglesia-catolica-hoy-9800376.html",
+      "category": "china",
+      "source": "GDELT · 受逼迫教会",
+      "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "published": "2026-12-02",
+      "summary": "El santoral catÃ³lico del 2 de diciembre recuerda a religiosos, obispos, mÃ¡rtires y figuras que dedicaron su vida a la fe y al servicio de los demÃ¡s. Entre las celebraciones de este dÃa destaca Sant",
+      "summary_zh": "12 月 2 日的天主教圣人纪念日缅怀那些将一生奉献于信仰和为他人服务的神职人员、主教、殉道者和知名人士。在这一天的庆祝活动中，最引人注目的是圣",
+      "title_zh": "12月2日圣人录：天主教会今日纪念的圣人、真福和殉道者",
+      "content": "El santoral catÃ³lico del 2 de diciembre recuerda a religiosos, obispos, mÃ¡rtires y figuras que dedicaron su vida a la fe y al servicio de los demÃ¡s. Entre las celebraciones de este dÃa destaca Santa Bibiana, mÃ¡rtir de los primeros siglos del cristianismo, junto con otros beatos y santos de distintas Ã©pocas de la historia de la Iglesia. Santos principales Santa Bibiana Santa Bibiana fue una mÃ¡rtir cristiana venerada en Roma, cuya historia se sitÃºa tradicionalmente en el siglo III, durante las persecuciones contra los cristianos. SegÃºn la tradiciÃ³n, pertenecÃa a una familia cristiana y sufriÃ³ la persecuciÃ³n junto con sus padres y su hermana. Su martirio se representa en la tradiciÃ³n religiosa mediante la flagelaciÃ³n, atada a una columna. Su culto adquiriÃ³ reconocimiento en Roma, donde el papa San Simplicio ordenÃ³ dedicarle una basÃlica entre los aÃ±os 468 y 483. Es considerada un sÃmbolo de fidelidad a la fe cristiana frente a las persecuciones. Beata MarÃa Ãngela Astorch MarÃa Ãngela Astorch naciÃ³ el 1 de septiembre de 1592 en Barcelona, EspaÃ±a. QuedÃ³ huÃ©rfana durante su infancia e ingresÃ³ en el monasterio de las Clarisas Capuchinas de su ciudad natal. En 1609 profesÃ³ como religiosa y posteriormente fue enviada a Zaragoza para desempeÃ±arse como maestra de novicias. En 1645 fundÃ³ un monasterio de Clarisas Capuchinas en Murcia, donde ejerciÃ³ como abadesa. Se distinguiÃ³ por su dedicaciÃ³n a la oraciÃ³n, la formaciÃ³n religiosa y la atenciÃ³n a sus hermanas de comunidad. MuriÃ³ el 2 de diciembre de 1665 y fue beatificada por el papa Juan Pablo II el 23 de mayo de 1982. Otros santos y beatos del 2 de diciembre – Beato IvÃ¡n Slezyuk: obispo ucraniano del siglo XX que continuÃ³ ejerciendo su ministerio religioso de manera clandestina durante el rÃ©gimen soviÃ©tico. Fue perseguido por su labor pastoral y muriÃ³ en 1973, despuÃ©s de sufrir encarcelamiento y hostigamiento por su fe. – Beato Juan Ruysbroeck: sacerdote y escritor mÃstico belga del siglo XIV. Fue autor de obras sobre la vida espiritual y la contemplaciÃ³n, entre ellas El ornamento de las bodas espirituales. FundÃ³ una comunidad de canÃ³nigos agustinos y fue beatificado por el papa PÃo X en 1908. – Beato Oderisio: religioso italiano del siglo XII vinculado a la vida monÃ¡stica de la regiÃ³n de los Abruzos. Es recordado por su dedicaciÃ³n a la vida religiosa y su pertenencia a la tradiciÃ³n benedictina. – Beato Rafael (Melchor) ChyliÅski: sacerdote franciscano polaco nacido en 1694. Durante una epidemia de peste en Cracovia atendiÃ³ a personas enfermas y necesitadas, prestÃ¡ndoles asistencia espiritual y material. MuriÃ³ en 1741 y fue beatificado por Juan Pablo II en 1991. – San Adria: mÃ¡rtir cristiano cuya memoria aparece en antiguos calendarios hagiogrÃ¡ficos. La tradiciÃ³n lo vincula con las persecuciones contra los cristianos durante el siglo III. – San Habacuc: profeta del Antiguo Testamento, reconocido por sus mensajes sobre la justicia divina y la responsabilidad de los pueblos ante la violencia. Su libro bÃblico contiene la expresiÃ³n \"el justo vivirÃ¡ por su fe\". – San Nono: obispo de la tradiciÃ³n cristiana del siglo V, recordado en los calendarios hagiogrÃ¡ficos por su labor religiosa. – San Pimenio: sacerdote y mÃ¡rtir cristiano de los siglos III o IV. Su conmemoraciÃ³n estÃ¡ vinculada con el cementerio de Ponciano, en la vÃa Portuense de Roma. – San Seguro: figura venerada en algunos calendarios tradicionales de santos. Los datos histÃ³ricos disponibles sobre su vida son limitados. – San Silverio, papa: ocupÃ³ el pontificado entre los aÃ±os 536 y 537. Fue desterrado por orden de la emperatriz Teodora despuÃ©s de negarse a restituir en su cargo a Antimo, obispo de Constantinopla depuesto por su antecesor. MuriÃ³ en el exilio, en la isla de Palmaria, debido a los sufrimientos que padeciÃ³. – Santa Aurelia: mÃ¡rtir cristiana del siglo III, cuyo nombre aparece en antiguos registros de las persecuciones romanas contra los seguidores del crist",
+      "content_zh": "桑托斯校长Santa Bibiana Santa Bibiana fue una mÃ¡rtir cristiana venerada en Roma, concya historia se sit en el siglo III, durante las pursecuciones en los cristianos. (原始内容存档于2017-09-26). SegÃon la tradiciÃ3n, pertenecÃa a una familia cristiana y sufriÃ3 la persecuciÃ3n junto con sus padres y su hermana.\n\n马尔蒂里奥代表作有: tradici 3n religiosa minitle la gladelaci 3n, a ada a una 专栏. 3 罗姆人重建组织,圣辛普利西奥教父,3 dedicarle una basÃlica conten los aÃ±os 468 y 483。 忠贞的爱思索。\n\n贝娅塔·玛利亚·安赫拉·阿斯托奇·马利亚·安赫拉·阿斯托奇·纳西奇3 于1592年在巴塞罗那,埃斯帕萨。 3 o o rfana durante su infancia e ingres 3 en el monasterio de las Capuchinas de su ciudad 分娩。 En 1609 profes 3, commo religiosa y aftermente envimente fue enviada a Zaragoza para desempeÃ±arse commo maestra de novicias. 中国植物物种信息数据库.\n\n(原始内容存档于2019-06-25). En 1645 fund Ã3 un monsterio de Clarisas Capuchinas en Murcia, dode ejerciÃ3 como abadesa. (原始内容存档于2018-09-31) (英语). Se detingui 3 por su dicaci 3n a la oraci 3n, la formaci 3n religiosa y la encici 3n a hermanas de commuidad. 1665年和1982年2月23日选举,\n\nOtros santos y batos del 2 de diciembre – Beato IvÃ¡n Slezyuk: obispo ucraniano del siglo XX que continuÃ3 ejerciendo su ministerio religioso de manera clandestina durante el rÃ©gimen soviÃ©tico. 中国植物物种信息数据库. 1973年的Fue perseguido por su labour drivers y muriÃ3, despuÃ©s de sufrir encarcelamiento en hostigamiento por su fe. – Beato Juan Ruysbroeck: sacerdote y escritor mÃstico belga del siglo XIV.\n\n(原始内容存档于2018-09-25). Fue autor de obras sobre la vida espirital y la contemplaci 3n, Enteles ella de las bodas espiritales. 1908年设立 \" 3nigos agustinos y fue bestificado por el Papa PÃo X \" 基金。 - Beato Oderisio: religioso Italiano del siglo XII vinculado a la vida monÃ¡stica de la regiÃ3n de los Abruzos. 中国植物物种信息数据库.\n\n(原始内容存档于2018-12-05). Es recordo por su decicaci 3n a la vida religiosa y su pertenencia a la tradici 3n benedictina. – 贝亚托·拉斐尔(英语:Beato Rafael (Melchor)) 切利奥斯基: Sacerdote franciscano polaco nacido en 1694. Durante una epidemia de pete en Cracovia atendi 3 a personas enfermas y nessitadas, prestÃ¡ndoles asistencia espirital y material. 中国植物物种信息数据库. MuriÃ3 en 1741 y fue bestificado por Juan Pablo II en 1991. 互联网档案馆的存檔,存档日期2014-04-02.\n\n– 圣亚得里亚语:mÃ¡rtir cristiano cuya rememberia aparace en antiguos calioos hagiogrÃ¡ficos. 中国植物物种信息数据库. (原始内容存档于2018-06-29) (英语). La tradiciÃn lo vincula con las pursecuciones los cristianos durante el siglo III. - San Habacuc: Profeta del Antiguo Testamento, recocido por sus mensajes sobre la justicia divina y la responsabilid de los pueblos ante la violencia.\n\n(原始内容存档于2018-09-21). Su libro bÃblico contiene la exprensiÃ3n \"el justo vivirÃ¡ por su fe\". – 圣诺诺: obispo de la tradiciÃ3n cristiana del siglo V, recordado en los calioioos hagiogrÃ¡ficos por su la la labour religiosa. – 圣皮梅尼奥: sacerdote y mÃ¡rtir cristiano de los siglos III o IV. 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮米洛斯三四世; 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥: 圣皮梅尼奥三世, 圣皮奥- 圣皮梅尼奥三世; 圣皮米奥: 圣皮米奥: 圣皮奥诺: 圣皮米奥: 圣皮奥诺- 圣皮奥诺- 圣皮奥诺: 圣- 圣皮奥诺 罗马港区,2006年。\n\n- 圣塞古罗(San Seguro):位于阿尔古诺斯岛(algunos calticionales de santos)的佛罗纳(venerada). {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}Los datos hist {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}他的儿子有极限 - San Silverio,爸爸: occupÃ3 el pontificado entre los aÃ±os 536 y 537. 互联网档案馆的存檔,存档日期2014-03-07. Teodora despuÃ©s de negarse a restituir en cargo a Antimo, obispo de Constantinopla depuesto por su antecesor. [永久失效連結] (原始内容存档于2018-09-06).\n\n帕尔马里亚岛的MuriÃ3, padeciÃ3。 - 圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚:圣奥雷利亚圣奥雷利亚:圣奥雷利亚:圣奥雷利亚圣奥雷利亚:圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚:圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚:圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥雷利亚:圣奥雷利亚-圣奥雷利亚圣奥雷利亚:圣奥雷利亚圣奥雷利亚圣奥雷利亚圣奥里亚圣圣圣圣圣圣圣圣圣圣圣圣圣圣圣圣",
+      "image": "https://media.acento.com.do/media/storage02/uploads/2026/12/Retrato-de-monja-con-halo-y-libro-OG.jpg",
+      "author": "acento.com.do",
+      "tags": [
+        "全球",
+        "中国故事",
+        "家庭"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "全球",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-05T02:17:22.391799",
+      "extra": {
+        "provider": "gdelt",
+        "query": "persecuted Christian",
+        "domain": "acento.com.do",
+        "story_score": 10
+      },
+      "id": "22045bfc64f6f1b1"
     },
     {
       "title": "Kazakh Christian flees to Norway",
