@@ -2,7 +2,7 @@
   "category": "africa",
   "label": "非洲宣教与见证",
   "count": 91,
-  "updated_at": "2026-12-07T09:48:52.113551+08:00",
+  "updated_at": "2026-12-08T14:46:29.190857+08:00",
   "articles": [
     {
       "title": "IMB missionaries in place, prepared to encourage Senegal’s churches toward Youth Olympics outreach",
@@ -10,7 +10,7 @@
       "category": "africa",
       "source": "IMB Stories · 国际宣教部",
       "source_url": "https://www.imb.org/feed/",
-      "published": "2026-12-07",
+      "published": "2026-12-08",
       "summary": "As athletes and spectators from around the world fill the streets of Senegal for the Dakar 2026 Youth Olympic Games, missionaries and local believers are praying the event will leave behind more than medals and memories. For Carson West, an International Mission Board missionary serving in Senegal, the Games represent a unique opportunity not only to engage visitors with the gospel but also to mobilize local churches to take a more active role in evangelism long after the Olympic flame is exting",
       "summary_zh": "当来自世界各地的运动员和观众为2026年达喀尔青年奥林匹克运动会而填满了塞内加尔的街道时,传教士和当地信徒正在祈祷这次活动将留下比奖牌和记忆更多的东西.\n\n对在塞内加尔服务的国际传教委员会传教士卡森·韦斯特来说,奥运会是一个独特的机会,不仅可以让游客接受福音,还可以动员当地教会在奥运会火焰熄灭很久后,在福音仪式中发挥更积极的作用。",
       "title_zh": "IMB传教士到位，准备鼓励塞内加尔教会开展青年奥运会外展活动",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-07T01:45:16.233433",
+      "fetched_at": "2026-12-08T06:40:12.193998",
       "extra": {
         "feed_type": "rss20",
         "story_score": 7,
@@ -47,7 +47,7 @@
       "category": "africa",
       "source": "Doxa · Grace Record 见证库",
       "source_url": "https://doxa.app/grace/all",
-      "published": "2026-12-07",
+      "published": "2026-12-08",
       "summary": "🇸🇩El Hasahisa· 2022",
       "summary_zh": "🇸🇩哈萨希萨·2022年",
       "title_zh": "他为母亲感染的腿祈祷。然后，他的穆斯林邻居开始前来",
@@ -67,12 +67,47 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-07T01:45:16.503315",
+      "fetched_at": "2026-12-08T06:40:14.190021",
       "extra": {
         "story_score": 6,
         "domain": "doxa.app"
       },
       "id": "d5c7835e63ca815e"
+    },
+    {
+      "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
+      "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
+      "category": "africa",
+      "source": "Christianity Today",
+      "source_url": "https://www.christianitytoday.com/feed/",
+      "published": "2026-12-08",
+      "summary": "In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sleep. But a few minutes later, a loud noise woke them up. The sound came from a group of men with guns and knives who had descended on the farming village where the  Read more...   The post  Ethiopian Christians Grapple with Persistent Attacks and Displacement  appeared first on  Christianity Today .",
+      "summary_zh": "2023年初，Yegezu Mebratu的父母吃完晚饭，锁上了他们在埃塞俄比亚奥罗莫地区的农舍大门。他们上床睡觉了。但几分钟后，一声巨响将他们吵醒。声音来自一群手持枪械和刀具的男子，他们闯进了这个农业村庄，……阅读更多……这篇文章《埃塞俄比亚基督徒饱受持续袭击和流离失所之苦》最初发表在《今日基督教》上。",
+      "title_zh": "埃塞俄比亚基督徒饱受持续袭击和流离失所之苦",
+      "content": "In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sleep. But a few minutes later, a loud noise woke them up. The sound came from a group of men with guns and knives who had descended on the farming village where the Read more... The post Ethiopian Christians Grapple with Persistent Attacks and Displacement appeared first on Christianity Today .",
+      "content_zh": "2023年初，Yegezu Mebratu的父母吃完晚饭，锁上了他们在埃塞俄比亚奥罗莫地区的农舍大门。他们上床睡觉了。但几分钟后，一声巨响将他们惊醒。声音来自一群手持枪支和刀具的男子，他们闯进了这个农业村庄，……阅读更多……这篇题为《埃塞俄比亚基督徒面临持续的袭击和流离失所》的文章最初发表在《今日基督教》上。",
+      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/11/orthodox-attacks.png?resize=1200,628",
+      "author": "Emmanuel Nwachukwu",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "News",
+        "Africa",
+        "Community Life"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-08T06:40:03.222479",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 6,
+        "domain": "christianitytoday.com"
+      },
+      "id": "e0f452938db2cc45"
     },
     {
       "title": "9 Christians Remain Captive After Kaduna Church Abduction",
@@ -108,41 +143,6 @@
         "domain": "persecution.org"
       },
       "id": "a917eb4631a767a0"
-    },
-    {
-      "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
-      "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
-      "category": "africa",
-      "source": "Christianity Today",
-      "source_url": "https://www.christianitytoday.com/feed/",
-      "published": "2026-12-07",
-      "summary": "In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sleep. But a few minutes later, a loud noise woke them up. The sound came from a group of men with guns and knives who had descended on the farming village where the  Read more...   The post  Ethiopian Christians Grapple with Persistent Attacks and Displacement  appeared first on  Christianity Today .",
-      "summary_zh": "2023年初，Yegezu Mebratu的父母吃完晚饭，锁上了他们在埃塞俄比亚奥罗莫地区的农舍大门。他们上床睡觉了。但几分钟后，一声巨响将他们吵醒。声音来自一群手持枪械和刀具的男子，他们闯进了这个农业村庄，……阅读更多……这篇文章《埃塞俄比亚基督徒饱受持续袭击和流离失所之苦》最初发表在《今日基督教》上。",
-      "title_zh": "埃塞俄比亚基督徒饱受持续袭击和流离失所之苦",
-      "content": "In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sleep. But a few minutes later, a loud noise woke them up. The sound came from a group of men with guns and knives who had descended on the farming village where the Read more... The post Ethiopian Christians Grapple with Persistent Attacks and Displacement appeared first on Christianity Today .",
-      "content_zh": "2023年初，Yegezu Mebratu的父母吃完晚饭，锁上了他们在埃塞俄比亚奥罗莫地区的农舍大门。他们上床睡觉了。但几分钟后，一声巨响将他们惊醒。声音来自一群手持枪支和刀具的男子，他们闯进了这个农业村庄，……阅读更多……这篇题为《埃塞俄比亚基督徒面临持续的袭击和流离失所》的文章最初发表在《今日基督教》上。",
-      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/11/orthodox-attacks.png?resize=1200,628",
-      "author": "Emmanuel Nwachukwu",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "News",
-        "Africa",
-        "Community Life"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-07T01:45:06.520073",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 6,
-        "domain": "christianitytoday.com"
-      },
-      "id": "e0f452938db2cc45"
     },
     {
       "title": "아프리카 10여 개국 교회 지도자들, 에티오피아서 성경 번역 포럼",
@@ -394,17 +394,16 @@
       "source": "GDELT · 非洲宣教",
       "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
       "published": "2026-11-24",
-      "summary": "Disciples \"Big James,\" Thomas, \"Little James,\" Andrew, and Peter at the Last Supper, as portrayed by The Chosen. Courtesy of Prime Video. Loading the Aud... You are being redirected to The Christian P",
-      "summary_zh": "《应许之地》中描绘的门徒“大雅各”、多马、“小雅各”、安得烈和彼得在最后的晚餐上。由 Prime Video 提供。正在加载音频……您将被重定向至 The Christian P",
+      "summary": "Pastor Michael Todd s Transformation Church in Tulsa, Oklahoma, has pledged 250,000 to the Los Angeles Dream Center, which its co-founder warned could close by year s end without 2 million in support ",
+      "summary_zh": "俄克拉荷马州塔尔萨市的牧师Michael Todd的Transformation Church承诺向洛杉矶梦想中心（Los Angeles Dream Center）捐款25万美元，该中心的联合创始人曾警告称，如果没有200万美元的资助，该中心可能在今年年底前关闭。",
       "title_zh": "美国长老会（PCUSA）——一位被按立的牧师声称上帝是非二元性别和跨性别者，错误地引用了希腊语词汇",
-      "content": "Disciples \"Big James,\" Thomas, \"Little James,\" Andrew, and Peter at the Last Supper, as portrayed by The Chosen. Courtesy of Prime Video. Loading the Aud... You are being redirected to The Christian Post If your browser does not redirect you there, please click here. More from Crossmap News - They came to walk the ancient streets of Jerusalem, to pray at the Western Wall, to trace the path of Jesus along the St - Churches and nonprofits accredited by the Evangelical Council for Financial Accountability reported a modest growth in inflation-adjusted cash giving in 2025 after years of falling behind inflation, - A new New England Journal of Medicine column warns of long-term physical damage, infertility and a failure to resolve psychiatric problems - Loading the Audio Player... The court of the Anglican Church in North America on Tuesday found the denomination’s former archbishop guilty of violating his ordination vows. The ...",
-      "content_zh": "论文有\"大詹姆斯\",\"托马斯\",\"小詹姆斯\",\"安德鲁\",\"最后的晚餐\"(The Chosen)所描绘的彼得. Prime Video的\"礼遇\". 正在装入奥德... 如果您的浏览器没有将您重定向到那里, 请点击这里 。\n\n更多来自 Crossmap 新闻 - 他们来到耶路撒冷的古老街道上, 在西墙上祈祷,\n\n长期身体损伤、不孕和精神问题得不到解决——装入音频播放器... 北美圣公会法院星期二裁定该教派前大主教违反其授教誓言有罪. 那个...",
+      "content": "Pastor Michael Todd s Transformation Church in Tulsa, Oklahoma, has pledged 250,000 to the Los Angeles Dream Center, which its co-founder warned could close by year s end without 2 million in support You are being redirected to The Christian Post If your browser does not redirect you there, please click here. More from Crossmap News - Pope Leo XIV met with the event organizers on Monday, ahead of the lighting and blessing of the Nativity scene the same day. - Loading the Audio Player... A British appeals tribunal will hear another round of arguments on Tuesday about a Christian college that fired a Bible professor for tweeting about ho... - Evangelist Shane Winnings announced he has stepped down as CEO of the national Christian men s ministry Promise Keepers after publicly admitting he struggled with a pornography addiction and was - Loading the Audio Player... The men’s ministry leader and Turning Point USA speaker said he was stepping down after becoming addicted to pornography and engaging in further unfa... - Speakers at an evangelical gathering in Spain stressed the need for humility and mutual accountability, warning that Christian leaders can be undone by their own failings.",
+      "content_zh": "俄克拉何马州图尔萨的 Michael Todd牧师 转变教会 已经承诺 25万 洛杉矶梦中心, 您正在被重定向到《基督教邮报》, 如果您的浏览器没有重定向到那里, 请点击这里 。\n\n更多来自Crossmap News - 教宗利奥十四星期一与活动组织者会面,在当天圣诞现场的照明和祝福之前. - 正在装入音频播放器... 一个英国的上诉法庭将在星期二再听取一轮关于一个基督教学院的争论,该学院因推特上提到Ho...\n\n- 伊凡杰利斯特·谢恩·温宁斯宣布他辞去全国基督教男子部守约员的首席执行官职务,他公开承认自己在色情上瘾,并正在装弹音频播放器... 男部领导和Talk Point USA演讲人表示,\n\n- 西班牙福音派集会的发言者强调必须谦逊和相互问责,并警告基督教领袖可以因自己的失败而被推翻。",
       "image": "https://d1fn2c2m2gnvoh.cloudfront.net/img/us/fd/fdbcad82ed3dd16e50529ed96615b0caf7d49073039f79d1f3bb81e169485714_w1200.webp",
       "author": "news.crossmap.com",
       "tags": [
         "非洲",
-        "非洲宣教与见证",
-        "祷告"
+        "非洲宣教与见证"
       ],
       "language": "en",
       "country": "US",
@@ -412,12 +411,12 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:27:13.891768",
+      "fetched_at": "2026-12-08T06:40:26.096158",
       "extra": {
         "provider": "gdelt",
         "query": "missionary Africa testimony",
         "domain": "news.crossmap.com",
-        "story_score": 9
+        "story_score": 12
       },
       "id": "febb8ca2e535d2b5"
     },
@@ -1496,7 +1495,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.015520",
+      "fetched_at": "2026-12-08T06:40:08.555022",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -1571,7 +1570,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:11.478970",
+      "fetched_at": "2026-12-08T06:40:07.106701",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -1609,7 +1608,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.229057",
+      "fetched_at": "2026-12-08T06:40:08.209236",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -1646,7 +1645,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:11.821323",
+      "fetched_at": "2026-12-08T06:40:07.736348",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -1757,7 +1756,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.664796",
+      "fetched_at": "2026-12-08T06:40:09.056110",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -1981,7 +1980,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.137414",
+      "fetched_at": "2026-12-08T06:40:08.761662",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2057,7 +2056,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:13.064849",
+      "fetched_at": "2026-12-08T06:40:10.386727",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2095,7 +2094,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:09.663839",
+      "fetched_at": "2026-12-08T06:40:05.776353",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2131,7 +2130,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.711524",
+      "fetched_at": "2026-12-08T06:40:09.262353",
       "extra": {
         "provider": "google_news",
         "query": "Christian testimony South Africa story",
@@ -2280,7 +2279,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:13.293836",
+      "fetched_at": "2026-12-08T06:40:10.386879",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2354,7 +2353,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:10.479781",
+      "fetched_at": "2026-12-08T06:40:07.165906",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2390,7 +2389,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:28:51.262191",
+      "fetched_at": "2026-12-08T06:40:10.386985",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2575,7 +2574,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:09.485271",
+      "fetched_at": "2026-12-08T06:40:05.171929",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2612,7 +2611,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:45:12.396357",
+      "fetched_at": "2026-12-08T06:40:09.029757",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2913,7 +2912,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:16:19.440711",
+      "fetched_at": "2026-12-08T06:40:09.806684",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
