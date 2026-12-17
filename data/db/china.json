@@ -2,7 +2,7 @@
   "category": "china",
   "label": "中国故事",
   "count": 33,
-  "updated_at": "2026-12-17T09:22:25.777884+08:00",
+  "updated_at": "2026-12-18T07:26:29.379200+08:00",
   "articles": [
     {
       "title": "China Begins Annual ‘Christmas Trials’ With Long Sentence for Pastor",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:23.053045",
+      "fetched_at": "2026-12-17T23:22:26.060626",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -68,7 +68,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:28.970637",
+      "fetched_at": "2026-12-17T23:22:26.979242",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -103,7 +103,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:20.305189",
+      "fetched_at": "2026-12-17T23:22:22.058797",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -135,7 +135,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.622741",
+      "fetched_at": "2026-12-17T23:22:30.230935",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",

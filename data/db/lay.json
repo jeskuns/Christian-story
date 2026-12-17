@@ -1,8 +1,8 @@
 {
   "category": "lay",
   "label": "平凡人的见证",
-  "count": 167,
-  "updated_at": "2026-12-17T09:22:25.770104+08:00",
+  "count": 173,
+  "updated_at": "2026-12-18T07:26:29.369322+08:00",
   "articles": [
     {
       "title": "He was taught Christians do not pray. Then he watched his uncle pray before a meal",
@@ -30,7 +30,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383462",
+      "fetched_at": "2026-12-17T23:22:32.558820",
       "extra": {
         "story_score": 8,
         "domain": "doxa.app"
@@ -61,7 +61,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383613",
+      "fetched_at": "2026-12-17T23:22:32.559022",
       "extra": {
         "story_score": 17,
         "domain": "doxa.app"
@@ -94,7 +94,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383764",
+      "fetched_at": "2026-12-17T23:22:32.559226",
       "extra": {
         "story_score": 18,
         "domain": "doxa.app"
@@ -126,7 +126,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383909",
+      "fetched_at": "2026-12-17T23:22:32.559431",
       "extra": {
         "story_score": 13,
         "domain": "doxa.app"
@@ -158,7 +158,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.382881",
+      "fetched_at": "2026-12-17T23:22:32.558071",
       "extra": {
         "story_score": 11,
         "domain": "doxa.app"
@@ -190,7 +190,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383058",
+      "fetched_at": "2026-12-17T23:22:32.558298",
       "extra": {
         "story_score": 22,
         "domain": "doxa.app"
@@ -222,7 +222,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.382974",
+      "fetched_at": "2026-12-17T23:22:32.558187",
       "extra": {
         "story_score": 18,
         "domain": "doxa.app"
@@ -254,7 +254,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.907591",
+      "fetched_at": "2026-12-17T23:22:33.473893",
       "extra": {
         "story_score": 5,
         "domain": "kesaksian.sabda.org"
@@ -286,7 +286,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.907541",
+      "fetched_at": "2026-12-17T23:22:33.473834",
       "extra": {
         "story_score": 4,
         "domain": "kesaksian.sabda.org"
@@ -354,7 +354,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:21.061902",
+      "fetched_at": "2026-12-17T23:22:24.408512",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -389,7 +389,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:20.938772",
+      "fetched_at": "2026-12-17T23:22:24.112516",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -423,7 +423,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383540",
+      "fetched_at": "2026-12-17T23:22:32.558924",
       "extra": {
         "story_score": 12,
         "domain": "doxa.app"
@@ -458,7 +458,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:20.471467",
+      "fetched_at": "2026-12-17T23:22:23.297523",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -493,7 +493,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:20.202072",
+      "fetched_at": "2026-12-17T23:22:22.485140",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -528,7 +528,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:49.846871",
+      "fetched_at": "2026-12-17T23:22:57.852095",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -603,6 +603,220 @@
         "domain": "christiantoday.co.kr"
       },
       "id": "49b53dbbc905b58d"
+    },
+    {
+      "title": "The Gospel Is Bigger Than Conversions and Culture Wars",
+      "url": "https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/",
+      "category": "lay",
+      "source": "Christianity Today",
+      "source_url": "https://www.christianitytoday.com/feed/",
+      "published": "2026-12-17",
+      "summary": "During my junior year of high school, I remember turning on the local news and seeing a story that is burned into my memory. Bay Area Fellowship, now rebranded as Church Unlimited, was giving away a car at their Easter service. At least, that was the initial headline. That Easter, they ended up giving away  Read more...   The post  The Gospel Is Bigger Than Conversions and Culture Wars  appeared first on  Christianity Today .",
+      "summary_zh": "我记得高二那年，我打开了当地新闻，看到一个让我记忆犹新的报道。湾区团契（现已更名为“无限教会”）在复活节礼拜上赠送了一辆汽车。至少，这是最初的头条新闻。那年复活节，他们最终送出……阅读更多……这篇文章《福音远胜于归信和文化战争》最初发表在《今日基督教》上。",
+      "title_zh": "福音远胜于归信和文化战争",
+      "content": "During my junior year of high school, I remember turning on the local news and seeing a story that is burned into my memory. Bay Area Fellowship, now rebranded as Church Unlimited, was giving away a car at their Easter service. At least, that was the initial headline. That Easter, they ended up giving away Read more... The post The Gospel Is Bigger Than Conversions and Culture Wars appeared first on Christianity Today .",
+      "content_zh": "我记得高三那年，我打开了当地新闻，看到一个令我记忆深刻的故事。湾区团契（现已更名为“无限教会”）在复活节礼拜上送出了一辆汽车。至少，这是最初的头条新闻。那年复活节，他们最终送出……阅读更多……这篇题为《福音比归信和文化战争更重要》的文章最初发表在《今日基督教》上。",
+      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/Klinglesmith-Evangelism5.png?resize=1200,628",
+      "author": "Kenny Klinglesmith",
+      "tags": [
+        "北美",
+        "平凡人的见证",
+        "见证",
+        "Ideas",
+        "Conversion",
+        "Culture"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "北美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-17T23:22:21.695092",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "christianitytoday.com"
+      },
+      "id": "369bfb6bf382453f"
+    },
+    {
+      "title": "« Je ne suis qu’un instrument de Dieu » : Belén porte la cause de béatification de sa sœur Elena Calero",
+      "url": "https://fr.aleteia.org/2026/12/17/je-ne-suis-quun-instrument-de-dieu-belen-porte-la-cause-de-beatification-de-sa-soeur-elena-calero/",
+      "category": "lay",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "Elena Calero Bahamonde était une jeune Espagnole au parcours ordinaire marqué par la joie, la prière, l’Eucharistie et un profond amour du Christ, qui se traduisait aussi par une attention particulière qu’elle portait aux plus fragiles. Cette attention aux autres s’est également traduite jusque dans l’épreuve de sa maladie. Lorsqu’en juin 2013, cette étudiante en économie a appris qu’elle était atteinte d’une leucémie, elle ne s’est pas laissé abattre. La Madrilène a choisi progressivement de fa",
+      "summary_zh": "埃莱娜·卡莱罗·巴阿蒙德（Elena Calero Bahamonde）是一位年轻的西班牙女孩，她的生活轨迹平凡而普通，但却充满了喜乐、祈祷、感恩圣事和对基督的深切热爱，这同样体现在她对最弱势群体的特别关怀上。这种对他人的关怀也体现在她患病期间的考验中。2013年6月，这位经济学专业的学生得知自己患上了白血病，但她并没有因此而气馁。",
+      "title_zh": "“我只是上帝的工具”：贝伦推动妹妹埃莱娜·卡莱罗的真福品案",
+      "content": "Elena Calero Bahamonde était une jeune Espagnole au parcours ordinaire marqué par la joie, la prière, l’Eucharistie et un profond amour du Christ, qui se traduisait aussi par une attention particulière qu’elle portait aux plus fragiles. Cette attention aux autres s’est également traduite jusque dans l’épreuve de sa maladie. Lorsqu’en juin 2013, cette étudiante en économie a appris qu’elle était atteinte d’une leucémie, elle ne s’est pas laissé abattre. La Madrilène a choisi progressivement de faire de son épreuve une offrande, notamment pour les prêtres et les vocations sacerdotales. Elle est décédée le 20 novembre 2014, à l’âge de 23 ans. En octobre 2022, l’Église a ouvert la cause de béatification de cette servante de Dieu et ce n’est autre que sa sœur cadette, Belén Calero, qui est devenue la postulatrice de sa cause de béatification. La jeune femme de 28 ans revient pour Aleteia sur le parcours spirituel de sa sœur et sur les fruits que sa courte vie Tout lire… The post « Je ne suis qu’un instrument de Dieu » : Belén porte la cause de béatification de sa sœur Elena Calero appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Fje-ne-suis-quun-instrument-de-dieu-belen-porte-la-cause-de-beatification-de-sa-soeur-elena-calero",
+      "author": "Patricia Navas González",
+      "tags": [
+        "欧洲",
+        "平凡人的见证",
+        "Spiritualité",
+        "Vatican",
+        "Béatification et canonisation"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:48.420418",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "1347640a4addec8c"
+    },
+    {
+      "title": "Budget 2027 : le coup de rabot fiscal qui menace les familles",
+      "url": "https://fr.aleteia.org/2026/12/17/familles-cet-avantage-fiscal-qui-pourrait-etre-supprime-des-2027/",
+      "category": "lay",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "C’est peut-être le coup de rabot fiscal le plus emblématique car il touche toutes les familles contribuables, quel que soit le montant de leurs revenus. Si le budget 2027 est adopté ce 18 décembre, la réduction d’impôt sur les frais de scolarité pour des enfants au collège, au lycée et dans l’enseignement supérieur sera tout bonnement supprimée. Elle avait déjà failli passer à la trappe dans le budget 2026, mais avait été maintenue grâce à des amendements. Cette fois, c’est un amendement de la s",
+      "summary_zh": "这可能是最具代表性的减税措施，因为它影响到所有纳税家庭，无论其收入水平如何。如果 2027 年预算案于 12 月 18 日获得通过，针对初中、高中和高等教育子女的学费减税政策将直接被取消。该项减免措施在 2026 年预算中险些被取消，但最终因修正案而得以保留。",
+      "title_zh": "2027 年预算：威胁家庭的财政削减",
+      "content": "C’est peut-être le coup de rabot fiscal le plus emblématique car il touche toutes les familles contribuables, quel que soit le montant de leurs revenus. Si le budget 2027 est adopté ce 18 décembre, la réduction d’impôt sur les frais de scolarité pour des enfants au collège, au lycée et dans l’enseignement supérieur sera tout bonnement supprimée. Elle avait déjà failli passer à la trappe dans le budget 2026, mais avait été maintenue grâce à des amendements. Cette fois, c’est un amendement de la sénatrice LR Christine Lavarde, visant à supprimer plusieurs niches fiscales, qui a torpillé cet avantage fiscal qui existe depuis 1993 et dont bénéficient actuellement plus de 2,5 millions de familles. La réduction d’impôt sur les frais de scolarité s’adresse à tous les parents dont les enfants sont scolarisés au collège, au lycée et dans l’enseignement supérieur, et n’est soumise à aucune condition de ressources. « Le montant de la réduction d’impôt est fixé à 61 euros par enfant Tout lire… The post Budget 2027 : le coup de rabot fiscal qui menace les familles appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Ffamilles-cet-avantage-fiscal-qui-pourrait-etre-supprime-des-2027",
+      "author": "Mathilde de Robien",
+      "tags": [
+        "欧洲",
+        "平凡人的见证",
+        "家庭",
+        "Actualités",
+        "Société",
+        "Famille"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:50.708133",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 6,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "812f3d349d7c5af6"
+    },
+    {
+      "title": "Enfin une revue d’éveil à la foi pour les 3-6 ans !",
+      "url": "https://fr.aleteia.org/2026/12/17/enfin-une-revue-deveil-a-la-foi-pour-les-3-6-ans/",
+      "category": "lay",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "Un enfant n’est jamais trop jeune pour découvrir les trésors de la foi ! Et à partir de janvier 2027, un nouveau magazine, Magnificat éveil, entend faire découvrir aux 3-6 ans l’Évangile, les saints et la beauté de la liturgie à travers des histoires, des illustrations et des activités ludiques. Une initiative portée par les éditions Mame et Magnificat, qui allient leur savoir-faire pour parler de Dieu aux plus jeunes. « Le cœur des petits est fait pour Dieu », assure Sophie Cluzel, rédactrice e",
+      "summary_zh": "孩子永远不会太小，无法探索信仰的宝藏！从 2027 年 1 月起，一本名为《Magnificat éveil》（《颂主曲·启蒙》）的新杂志将通过故事、插图和趣味活动，让 3 至 6 岁的儿童了解福音、圣人和礼仪之美。这项举措由 Mame 出版社和 Magnificat 出版社共同发起，他们将各自的专业知识相结合，向孩子们传达有关上帝的信息。“孩子们的心灵是……",
+      "title_zh": "终于有一本适合 3-6 岁儿童的信仰启蒙杂志了！",
+      "content": "Un enfant n’est jamais trop jeune pour découvrir les trésors de la foi ! Et à partir de janvier 2027, un nouveau magazine, Magnificat éveil, entend faire découvrir aux 3-6 ans l’Évangile, les saints et la beauté de la liturgie à travers des histoires, des illustrations et des activités ludiques. Une initiative portée par les éditions Mame et Magnificat, qui allient leur savoir-faire pour parler de Dieu aux plus jeunes. « Le cœur des petits est fait pour Dieu », assure Sophie Cluzel, rédactrice en chef de Magnificat éveil et directrice éditoriale des éditions Mame. « Parfois, nous, adultes, les empêchons d’aller vers Jésus, pensant que c’est trop compliqué ou qu’aucune image ne sera jamais assez fidèle. Avec cette revue, nous voulons rendre possible ce chemin naturel, inscrit dans le cœur de chaque enfant. Pour le premier numéro, j’ai choisi une parole qui m’accompagne dans tous mes choix de rédactrice en chef et d’éditrice : « Laissez venir à moi les petits enfants ! » ». Tout lire… The post Enfin une revue d’éveil à la foi pour les 3-6 ans ! appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Fenfin-une-revue-deveil-a-la-foi-pour-les-3-6-ans",
+      "author": "Mathilde de Robien",
+      "tags": [
+        "欧洲",
+        "平凡人的见证",
+        "孤儿",
+        "Famille",
+        "Lifestyle",
+        "Société"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:52.248370",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 9,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "ab1d804929188c59"
+    },
+    {
+      "title": "Attentat de la basilique de Nice : les aveux de dernière minute de l’assaillant",
+      "url": "https://fr.aleteia.org/2026/12/17/attentat-de-la-basilique-de-nice-les-aveux-de-derniere-minute-de-lassaillant/",
+      "category": "lay",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "Il aura fallu six ans à Brahim Aouissaoui, accusé de l’assassinat au couteau de Nadine Devillers, Vincent Loquès et Simone Barreto-Silva en la basilique Notre-Dame de Nice, pour reconnaître les faits. Alors que le procès en appel de l’attentat de la basilique de Noce doit s’achever ce vendredi 18 décembre, l’assaillant est sorti de son amnésie pour la première fois le 17 décembre. Il avait lors de la première instance en 2025, déjà reconnu les faits reprochés mais prétendu ne pas se souvenir per",
+      "summary_zh": "布拉希姆·奥伊萨维被控在尼斯圣母大教堂用刀刺杀纳丁·德维莱尔、文森特·洛克斯和西蒙娜·巴雷托-席尔瓦，他花了六年时间才承认事实。尼斯圣母圣殿袭击案的上诉审理将于本周五（12月18日）结束，而袭击者于12月17日首次从失忆状态中清醒过来。在 2025 年的一审中，他已经承认了……",
+      "title_zh": "尼斯圣母圣殿袭击案：袭击者临终前供认不讳",
+      "content": "Il aura fallu six ans à Brahim Aouissaoui, accusé de l’assassinat au couteau de Nadine Devillers, Vincent Loquès et Simone Barreto-Silva en la basilique Notre-Dame de Nice, pour reconnaître les faits. Alors que le procès en appel de l’attentat de la basilique de Noce doit s’achever ce vendredi 18 décembre, l’assaillant est sorti de son amnésie pour la première fois le 17 décembre. Il avait lors de la première instance en 2025, déjà reconnu les faits reprochés mais prétendu ne pas se souvenir personnellement des événements. La surprise a donc été encore plus forte en appel.  Sa défense tournait autour de la thèse de l’amnésie des faits, se raccrochant à un potentiel effet des produits anesthésiants utilisés pour le soigner suite à sa neutralisation. Mais lors des questions posées par le président de la cour d’assises spécialement composée, l’accusé a subitement abandonné le prétexte de la perte de mémoire. Son récit est capital : il est le seul témoin de Tout lire… The post Attentat de la basilique de Nice : les aveux de dernière minute de l’assaillant appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Fattentat-de-la-basilique-de-nice-les-aveux-de-derniere-minute-de-lassaillant",
+      "author": "Cécile Thévenin",
+      "tags": [
+        "欧洲",
+        "平凡人的见证",
+        "Actualités",
+        "Vertus chrétiennes",
+        "Procès"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:52.759326",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 5,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "d89e7cbb37bacc39"
+    },
+    {
+      "title": "Les enfants gâtés de Noël ont parfois 75 ans",
+      "url": "https://fr.aleteia.org/2026/12/17/les-enfants-gates-de-noel-ont-parfois-75-ans/",
+      "category": "lay",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "On croyait les caprices de Noël réservés aux enfants. C’était compter sans les réseaux sociaux, où fleurissent ces jours-ci les doléances de retraités déçus par le colis de leur municipalité. Ici, on déplore la maigreur du panier garni ; là, la disparition de la bouteille de vin. À Arzon, dans le Morbihan, une trentaine de seniors privés de leur colis, faute souvent d’avoir renvoyé un formulaire, ont si bien invectivé les agents du centre communal d’action sociale que celui-ci a dû fermer son ac",
+      "summary_zh": "我们曾以为圣诞节的任性只属于孩子们。但我们没有考虑到社交媒体，如今，社交媒体上充斥着对市政礼包感到失望的退休人士的抱怨。有人抱怨礼品篮里的东西太少；有人抱怨礼品篮里没有葡萄酒。在莫尔比昂省的阿尔宗，大约三十位老年人因为没有及时寄回表格而没有收到礼包，他们对市政中心的办事人员大发雷霆。",
+      "title_zh": "圣诞节的“宠儿”有时也可能是75岁的老人。",
+      "content": "On croyait les caprices de Noël réservés aux enfants. C’était compter sans les réseaux sociaux, où fleurissent ces jours-ci les doléances de retraités déçus par le colis de leur municipalité. Ici, on déplore la maigreur du panier garni ; là, la disparition de la bouteille de vin. À Arzon, dans le Morbihan, une trentaine de seniors privés de leur colis, faute souvent d’avoir renvoyé un formulaire, ont si bien invectivé les agents du centre communal d’action sociale que celui-ci a dû fermer son accueil pendant deux jours. La magie de Noël a désormais besoin d’un service après-vente. La chose prête à sourire, surtout au sortir d’un automne agité par les mobilisations, parfois violentes, de la jeunesse. On avait alors beaucoup glosé sur cette génération d’enfants gâtés, rétive à la frustration, intarissable sur ses droits et distraite sur ses devoirs. Quelques grands-parents viennent de lui apporter un renfort inattendu, et de démontrer que la maturité affective n’est pas indexée sur les Tout lire… The post Les enfants gâtés de Noël ont parfois 75 ans appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Fles-enfants-gates-de-noel-ont-parfois-75-ans",
+      "author": "Clément Barré",
+      "tags": [
+        "欧洲",
+        "平凡人的见证",
+        "孤儿",
+        "Actualités",
+        "Société",
+        "Temps liturgiques"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:53.922856",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 5,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "25e7785d408ff938"
     },
     {
       "title": "로스쿨기독인연합회 ‘2027 겨울캠프’ 개최",
@@ -2147,7 +2361,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.015180",
+      "fetched_at": "2026-12-17T23:22:30.895741",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -2323,7 +2537,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.423906",
+      "fetched_at": "2026-12-17T23:22:30.388914",
       "extra": {
         "provider": "google_news",
         "query": "India Christian conversion testimony story",
@@ -2360,7 +2574,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.016678",
+      "fetched_at": "2026-12-17T23:22:30.897495",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -2788,11 +3002,11 @@
       "source": "GDELT · 全球信主见证",
       "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
       "published": "2026-11-25",
-      "summary": "Texto oficial de las palabras del Papa León XIV, el 8 de noviembre de 2026, en Buenos Aires por Papa León XIV 2 semanas atrás lectura ENCUENTRO CON LAS AUTORIDADES, CON LA SOCIEDAD CIVIL Y CON EL CUER",
-      "summary_zh": "教宗利奥十四世于2026年11月8日在布宜诺斯艾利斯发表的讲话的正式文本，作者：教宗利奥十四世，2周前阅读，与政府当局、民间社会和外交使团的会晤",
+      "summary": "Texto oficial de las palabras del Papa León XIV, el 8 de noviembre de 2026, en Buenos Aires por Papa León XIV 3 semanas atrás lectura ENCUENTRO CON LAS AUTORIDADES, CON LA SOCIEDAD CIVIL Y CON EL CUER",
+      "summary_zh": "教宗利奥十四世于2026年11月8日在布宜诺斯艾利斯发表的讲话的正式文本，作者：教宗利奥十四世，3周前阅读，与政府当局、民间社会和外交使团的会晤",
       "title_zh": "教宗利奥十四世于2026年11月8日在布宜诺斯艾利斯发表的讲话的正式文本",
-      "content": "Texto oficial de las palabras del Papa León XIV, el 8 de noviembre de 2026, en Buenos Aires por Papa León XIV 2 semanas atrás lectura ENCUENTRO CON LAS AUTORIDADES, CON LA SOCIEDAD CIVIL Y CON EL CUERPO DIPLOMÁTICO DISCURSO DEL SANTO PADRE LEÓN XIV Palacio Libertad, Centro Cultural Domingo Faustino Sarmiento (Buenos Aires) Domingo, 8 de noviembre de 2026 Señor Presidente de la República, distinguidas Autoridades y miembros del Cuerpo diplomático, señoras y señores: Me alegra profundamente encontrarme hoy en esta querida tierra argentina. Agradezco, Señor Presidente, las cordiales palabras que ha tenido a bien dirigirme y la acogida que, por medio de usted, me brinda su pueblo. Saludo también a los miembros del Cuerpo diplomático y a las demás Autoridades aquí presentes y extiendo con afecto mi saludo a todos los argentinos. He venido como Sucesor del apóstol Pedro y, por ello, como pastor. Deseo encontrarme con la Iglesia que peregrina en esta tierra y dirigirme asimismo a toda la nación y a quienes han recibido la tarea de servirla. La Iglesia acompaña la vida de los pueblos desde la misión que le ha sido confiada. Por eso, también ante quienes ejercen responsabilidades públicas, desea ofrecer una palabra inspirada en el Evangelio y orientada a custodiar la dignidad de cada persona, la concordia y el bien común. Mi llegada a esta tierra tiene, para mí, un significado particular. Durante doce años, la Iglesia universal escuchó la voz de un Pontífice argentino que llevó consigo, en la memoria y en el corazón, los lugares, las personas y la fe que aquí recibió. Hoy, al sucederle en el ministerio petrino, recorro en cierto modo el camino inverso y vengo a la patria donde el Papa Francisco comenzó una historia que después habría de entrelazarse con la de toda la Iglesia. Acercarme a la tierra en la que él creció es también acercarme a una historia mucho más amplia, hecha de generaciones de hombres y mujeres que, antes y después de él, han recibido esta patria y han dejado en ella algo de sí mismos. Algunos nacieron aquí; otros llegaron desde lejos y encontraron un hogar; otros pertenecen a pueblos originarios cuya presencia precede al nacimiento de la nación. De ese encuentro entre procedencias y experiencias diversas fue tomando forma, con el paso del tiempo, un pueblo que ha sabido abrir sus puertas, hacer espacio a quien llegaba y conservar, aun en medio de momentos difíciles, una notable capacidad para levantarse y seguir hacia adelante. Todos han contribuido a la Argentina que hoy tengo la alegría de visitar. Ninguna generación comienza la patria desde cero. La recibe. La recibe en una lengua y en unos vínculos que la preceden; en instituciones que otros fundaron y en bienes que fueron creciendo gracias al trabajo de muchos. La historia guarda motivos de gratitud y también recuerdos dolorosos. A cada generación corresponde discernir aquello que merece ser conservado, afrontar las consecuencias injustas del pasado y acrecentar el patrimonio material y espiritual común. La patria que hoy está en manos de ustedes será mañana la herencia de otros. La cultura ofrece algunas de las manifestaciones más características de esa herencia. Argentina ha sabido expresarse con una voz reconocible mucho más allá de sus fronteras: en el Martín Fierro de José Hernández; en las páginas de Jorge Luis Borges y de tantos escritores que han enriquecido la lengua española con acentos rioplatenses; en el tango, nacido del encuentro de barrios, puertos y procedencias diversas. De igual forma lo ha hecho en la música y las tradiciones del interior, en el teatro y también en gestos cotidianos tan sencillos como el mate compartido, que convierte una pausa en ocasión de conversación y cercanía. Son expresiones distintas de una misma memoria colectiva, recibida de generaciones anteriores y confiada también a la creatividad de quienes vienen después. En esa herencia se encuentra profundamente arraigada la fe cristiana. Su huella atraviesa la memoria de la n",
-      "content_zh": "Papa León XIV, el 8 de noviembre de 2026, en Buenos por Papa León XIV 2 semanas atrás lectura ENCUENTRO CON LAS AUTORIDADES, CON LA SOCIED CON Y CON EL CUERPO DEL SANTTICO PADRE PATION XIV Palacio Libertad, 文化中心 多明戈·法斯蒂诺·萨米恩托(布宜诺斯艾利斯) 多明戈, 2026年诺尔共和国总统, 迪吉\n\ndas Autoridades y miembros del Cuerpo diplomático, señoras y señores: Me alegra profundamente en confontrarme hoy en esta querida levelra argentina. 中国植物物种信息数据库. 总统先生 阿格莱兹科 热情的帕拉布拉斯\n\n国家妇女委员会 人民代表大会,《人民代表大会宣言》和《人民代表大会宣言》。 i llegada a esta levelra zine, para mí, un significado special. 维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 - 谚语 - 谚语\n\nDurante doce años, la Iglesia universion escuchó la voz de un Pontífice argentino que llevó consigo, en la memoria y en el corazón, los lugares, las personas y la fe que aquí revibió. 中国植物物种信息数据库. (原始内容存档于2019-09-28). Hoy, al suederle en el ministerio petrino, recorro en cierto modo el camino inverso y vengo a la papa a donde el Papa Francisco comenzó una Historia que después habría de Entrazarese con la de toda la Iglesia.\n\nacercarme a la levelra en la que él creció es ambién acercarme a una historia mucho más amplia, hecha de generaciones de hombles y mujeres que, antes y después de él, han redibido esta epa y han dejado en ella algo de sí mismos. Algunos nacieron aquí; otros legaron desde lejos y encontraron un hogar; otros pertenecencen a pueblos ouriganios cuya presencia serve al nacimiento de la nación. 中国植物物种信息数据库.\n\n(原始内容存档于2018-10-29). Ninguna genración comienza la patroa des cero. 拉里贝 e. 以下列方式完成: (原始内容存档于2017-03-26) (英语). La Historia guarda motivos de gratitud y también recuers dolorosos.\n\ncada genración 对应的辨识出aquello que ser ser ser ser ser ser ser ser ser sercencias injustas del pasado y acreentar el patrodual material ser ser ser ser ser ser ser ser. (原始内容存档于2012-10-12). La patroa que hoy está en manos de ustedes será mañana la inencia de otros. (原始内容存档于2018-03-26) (英语). La cutura ofrece algunas de las proportaciones más características de esa inncia.\n\n阿根廷共和国:阿根廷 共和国:何塞·埃尔南德斯共和国;豪尔赫·路易斯·博尔热斯和坦托斯·克·恩克西多·伦古瓦·埃斯帕尼奥拉·康克多·里奥普朗塞斯共和国;丹戈、巴里奥斯河流域国家、巴里奥斯河流域、普罗克多斯河流域。\n\n(原始内容存档于2013-10-12). En esa sencia se encuentra profundamente arraigada la fe cristiana. 回忆录",
+      "content": "Texto oficial de las palabras del Papa León XIV, el 8 de noviembre de 2026, en Buenos Aires por Papa León XIV 3 semanas atrás lectura ENCUENTRO CON LAS AUTORIDADES, CON LA SOCIEDAD CIVIL Y CON EL CUERPO DIPLOMÁTICO DISCURSO DEL SANTO PADRE LEÓN XIV Palacio Libertad, Centro Cultural Domingo Faustino Sarmiento (Buenos Aires) Domingo, 8 de noviembre de 2026 Señor Presidente de la República, distinguidas Autoridades y miembros del Cuerpo diplomático, señoras y señores: Me alegra profundamente encontrarme hoy en esta querida tierra argentina. Agradezco, Señor Presidente, las cordiales palabras que ha tenido a bien dirigirme y la acogida que, por medio de usted, me brinda su pueblo. Saludo también a los miembros del Cuerpo diplomático y a las demás Autoridades aquí presentes y extiendo con afecto mi saludo a todos los argentinos. He venido como Sucesor del apóstol Pedro y, por ello, como pastor. Deseo encontrarme con la Iglesia que peregrina en esta tierra y dirigirme asimismo a toda la nación y a quienes han recibido la tarea de servirla. La Iglesia acompaña la vida de los pueblos desde la misión que le ha sido confiada. Por eso, también ante quienes ejercen responsabilidades públicas, desea ofrecer una palabra inspirada en el Evangelio y orientada a custodiar la dignidad de cada persona, la concordia y el bien común. Mi llegada a esta tierra tiene, para mí, un significado particular. Durante doce años, la Iglesia universal escuchó la voz de un Pontífice argentino que llevó consigo, en la memoria y en el corazón, los lugares, las personas y la fe que aquí recibió. Hoy, al sucederle en el ministerio petrino, recorro en cierto modo el camino inverso y vengo a la patria donde el Papa Francisco comenzó una historia que después habría de entrelazarse con la de toda la Iglesia. Acercarme a la tierra en la que él creció es también acercarme a una historia mucho más amplia, hecha de generaciones de hombres y mujeres que, antes y después de él, han recibido esta patria y han dejado en ella algo de sí mismos. Algunos nacieron aquí; otros llegaron desde lejos y encontraron un hogar; otros pertenecen a pueblos originarios cuya presencia precede al nacimiento de la nación. De ese encuentro entre procedencias y experiencias diversas fue tomando forma, con el paso del tiempo, un pueblo que ha sabido abrir sus puertas, hacer espacio a quien llegaba y conservar, aun en medio de momentos difíciles, una notable capacidad para levantarse y seguir hacia adelante. Todos han contribuido a la Argentina que hoy tengo la alegría de visitar. Ninguna generación comienza la patria desde cero. La recibe. La recibe en una lengua y en unos vínculos que la preceden; en instituciones que otros fundaron y en bienes que fueron creciendo gracias al trabajo de muchos. La historia guarda motivos de gratitud y también recuerdos dolorosos. A cada generación corresponde discernir aquello que merece ser conservado, afrontar las consecuencias injustas del pasado y acrecentar el patrimonio material y espiritual común. La patria que hoy está en manos de ustedes será mañana la herencia de otros. La cultura ofrece algunas de las manifestaciones más características de esa herencia. Argentina ha sabido expresarse con una voz reconocible mucho más allá de sus fronteras: en el Martín Fierro de José Hernández; en las páginas de Jorge Luis Borges y de tantos escritores que han enriquecido la lengua española con acentos rioplatenses; en el tango, nacido del encuentro de barrios, puertos y procedencias diversas. De igual forma lo ha hecho en la música y las tradiciones del interior, en el teatro y también en gestos cotidianos tan sencillos como el mate compartido, que convierte una pausa en ocasión de conversación y cercanía. Son expresiones distintas de una misma memoria colectiva, recibida de generaciones anteriores y confiada también a la creatividad de quienes vienen después. En esa herencia se encuentra profundamente arraigada la fe cristiana. Su huella atraviesa la memoria de la n",
+      "content_zh": "",
       "image": "https://piensachile.com/wp-content/uploads/2026/11/Leon-XIV.png",
       "author": "piensachile.com",
       "tags": [
@@ -2805,7 +3019,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:00:10.340380",
+      "fetched_at": "2026-12-17T23:22:56.435646",
       "extra": {
         "provider": "gdelt",
         "query": "Christian testimony conversion story",
@@ -3113,7 +3327,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.787269",
+      "fetched_at": "2026-12-17T23:22:31.147184",
       "extra": {
         "provider": "google_news",
         "query": "Christian conversion testimony story",
@@ -4026,7 +4240,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.016353",
+      "fetched_at": "2026-12-17T23:22:30.896707",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4131,7 +4345,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:07:17.625283",
+      "fetched_at": "2026-12-17T23:22:30.897668",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4168,7 +4382,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.787412",
+      "fetched_at": "2026-12-17T23:22:31.147365",
       "extra": {
         "provider": "google_news",
         "query": "Christian conversion testimony story",
@@ -4315,7 +4529,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.016229",
+      "fetched_at": "2026-12-17T23:22:30.896567",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4353,7 +4567,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.015465",
+      "fetched_at": "2026-12-17T23:22:30.896092",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4499,7 +4713,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:07:17.682194",
+      "fetched_at": "2026-12-17T23:22:31.200180",
       "extra": {
         "provider": "google_news",
         "query": "témoignage chrétien histoire de vie",
@@ -4680,7 +4894,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:55:02.945335",
+      "fetched_at": "2026-12-17T23:22:30.897109",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4937,7 +5151,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:55:02.623545",
+      "fetched_at": "2026-12-17T23:22:30.232113",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -4974,7 +5188,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.788040",
+      "fetched_at": "2026-12-17T23:22:31.148669",
       "extra": {
         "provider": "google_news",
         "query": "Christian conversion testimony story",
@@ -5233,7 +5447,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.619915",
+      "fetched_at": "2026-12-17T23:22:31.200639",
       "extra": {
         "provider": "google_news",
         "query": "témoignage chrétien histoire de vie",
@@ -5381,7 +5595,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.456702",
+      "fetched_at": "2026-12-17T23:22:30.209962",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -5418,7 +5632,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.456841",
+      "fetched_at": "2026-12-17T23:22:30.211121",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -5528,7 +5742,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.623560",
+      "fetched_at": "2026-12-17T23:22:30.231717",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -5747,7 +5961,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:28:51.973006",
+      "fetched_at": "2026-12-17T23:22:30.232244",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",

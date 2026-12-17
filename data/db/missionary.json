@@ -1,8 +1,8 @@
 {
   "category": "missionary",
   "label": "宣教士故事",
-  "count": 239,
-  "updated_at": "2026-12-17T09:22:25.745195+08:00",
+  "count": 245,
+  "updated_at": "2026-12-18T07:26:29.319624+08:00",
   "articles": [
     {
       "title": "Living Out a Legacy of Stewardship and Faith",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:27.695584",
+      "fetched_at": "2026-12-17T23:22:27.617245",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -69,7 +69,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.428294",
+      "fetched_at": "2026-12-17T23:22:30.754258",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -105,7 +105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.986429",
+      "fetched_at": "2026-12-17T23:22:30.992662",
       "extra": {
         "feed_type": "rss20",
         "story_score": 10,
@@ -174,7 +174,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383309",
+      "fetched_at": "2026-12-17T23:22:32.558619",
       "extra": {
         "story_score": 13,
         "domain": "doxa.app"
@@ -207,7 +207,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:31.383385",
+      "fetched_at": "2026-12-17T23:22:32.558719",
       "extra": {
         "story_score": 13,
         "domain": "doxa.app"
@@ -242,7 +242,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:27.116734",
+      "fetched_at": "2026-12-17T23:22:42.820289",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -279,7 +279,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:26.317420",
+      "fetched_at": "2026-12-17T23:22:40.931256",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -317,7 +317,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:24.206869",
+      "fetched_at": "2026-12-17T23:22:23.726014",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -353,7 +353,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:25.651489",
+      "fetched_at": "2026-12-17T23:22:39.431677",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -389,7 +389,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:24.968726",
+      "fetched_at": "2026-12-17T23:22:37.000960",
       "extra": {
         "feed_type": "rss20",
         "story_score": 14,
@@ -425,7 +425,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:24.086166",
+      "fetched_at": "2026-12-17T23:22:35.350995",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -461,7 +461,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:23.181721",
+      "fetched_at": "2026-12-17T23:22:33.981638",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -495,7 +495,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:30.579751",
+      "fetched_at": "2026-12-17T23:22:28.146243",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -565,7 +565,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:17.658233",
+      "fetched_at": "2026-12-17T23:23:19.094636",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -601,7 +601,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:13.215381",
+      "fetched_at": "2026-12-17T23:23:14.460115",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -635,7 +635,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:14.942814",
+      "fetched_at": "2026-12-17T23:23:16.045966",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -670,7 +670,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:09.027528",
+      "fetched_at": "2026-12-17T23:23:09.690142",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -706,7 +706,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:04.306849",
+      "fetched_at": "2026-12-17T23:23:05.024267",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -741,7 +741,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:19:01.174416",
+      "fetched_at": "2026-12-17T23:23:01.364501",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -778,7 +778,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:21.951940",
+      "fetched_at": "2026-12-17T23:22:31.399862",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -813,7 +813,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:59.529388",
+      "fetched_at": "2026-12-17T23:22:59.493615",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -848,7 +848,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:19.842912",
+      "fetched_at": "2026-12-17T23:22:21.435672",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -884,7 +884,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-17T01:18:21.081427",
+      "fetched_at": "2026-12-17T23:22:23.865721",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -925,6 +925,148 @@
         "domain": "christiantoday.co.kr"
       },
       "id": "4dc8742c2502115d"
+    },
+    {
+      "title": "Congregation celebrates first baptism, new church building in Ukraine",
+      "url": "https://www.imb.org/2026/12/17/congregation-celebrates-first-baptism-new-church-building-in-ukraine/",
+      "category": "missionary",
+      "source": "IMB Stories · 国际宣教部",
+      "source_url": "https://www.imb.org/feed/",
+      "published": "2026-12-17",
+      "summary": "On a snowy Sunday last week, 74 men, women and children gathered in Ukraine to celebrate two firsts: the first worship service in one community’s newly renovated church building and the congregation’s first baptism. Mykola committed his life to the Lord and wanted to step forward in believer’s baptism. Three sermons were planned for the service. Halfway through the first sermon, a woman stood and made a beeline for the exit. Person after person walked out until only a handful of people remained.",
+      "summary_zh": "上周一个下雪的星期天，74名男女老少齐聚乌克兰，庆祝两件破天荒的大事：一个社区的教堂翻新后首次举行崇拜聚会，以及该会众的首次洗礼。米科拉将自己的生命献给主，并希望接受信徒的洗礼。这次聚会计划有三场讲道。\n\n第一篇讲道进行到一半时，一位女士站起身来，径直朝出口走去。接着又陆续有人走出礼堂，直到只剩下寥寥数人。",
+      "title_zh": "乌克兰教会庆祝首场洗礼，新教堂落成",
+      "content": "On a snowy Sunday last week, 74 men, women and children gathered in Ukraine to celebrate two firsts: the first worship service in one community’s newly renovated church building and the congregation’s first baptism. Mykola committed his life to the Lord and wanted to step forward in believer’s baptism. Three sermons were planned for the service. Halfway through the first sermon, a woman stood and made a beeline for the exit. Person after person walked out until only a handful of people remained. International Mission Board missionary Michael Domke wondered whether something in the sermon had angered them. The church attendees were speaking in the Roma language, so it took a few minutes for Domke to learn what happened. During the service, attendees learned Mykola’s mother died. Domke and Ukrainian church planters Sasha and Vlad paused to pray. Sasha asked Mykola whether he wanted to leave or move forward with his baptism. Mykola wanted to be baptized. Around 20 people remained for the service. More returned to witness the baptism. Vlad baptized Mykola — his first time baptizing someone. Before the service, Sasha and Vlad asked Domke to preach the third sermon, which would be directed toward Mykola. Last-minute sermon requests aren’t new for Domke, but he said he needed the Holy Spirit’s guidance. He decided to speak on the Great Commission, but that changed with the news of Mykola’s mother’s death. Ukrainian church planter Sasha, right, prepares to baptize Mykola. He is the first believer among his community. Mykola’s commitment to being baptized did not waver, even after tragedy struck. IMB Photo After the baptism, Domke adjusted his sermon and expressed his grief over the loss of Mykola’s mother. “In my final challenge, I used the story of Nicodemus and being born again and related that to his salvation. His earthly mother had just passed away, the one who gave him his natural birth, and I then talked about the spiritual birth,” Domke said. Domke read from John 17, emphasizing when Jesus prayed for those who would become followers. “I wanted him to understand that Jesus was praying for him, and he was a result of this prayer,” Domke said. “I challenged him to continue doing the same to try to advance the gospel.” After the service, Mykola shared he chose to be baptized because he believes in Jesus, recognizes the need for and importance of baptism and wants to give God glory. He said he felt joy when he was baptized and grateful he had been able to do so. “We celebrate new life in Mykola and remember how fragile life is,” Domke said. The church made the funeral arrangements and supported Mykola while he grieved, which Domke believes was a testimony to the village. A church reborn Two years ago, Sasha and Vlad attended a church-planting school led by Domke. The Lord placed the Roma people on their hearts. Both Sasha and Vlad live in other towns and travel to the town to serve after first ministering to the churches where they live. Sasha is planning to transfer leadership in his church so he can move to Mykola’s village. When Sasha began visiting the area, he rented a room. It was an unusual building for a residence, and when he inquired about the building’s history, he learned it was the former dormitory built with the wood from an old church that had been destroyed. On the same property stood a tent provided by Southern Baptists for the Roma to worship in before the church moved into their church building. IMB missionary Michael Domke poses with Mykola, center, and other members of the church in the tent they met in before moving into their new church building. Money given to the IMB was used to purchase the tent. IMB Photo Domke said the tent was nicer than many of the community’s homes. Most Roma homes in the town have dirt floors. Across Europe, many Roma communities live in poverty. Five Roma families, representing approximately 50 people, attend the church. The Roma community found a dilapidated building with dirt floo",
+      "content_zh": "",
+      "image": "https://www.imb.org/wp-content/uploads/2026/12/IMG_3222web.jpg",
+      "author": "Tessa Sanchez",
+      "tags": [
+        "欧洲",
+        "宣教士故事",
+        "非洲宣教",
+        "祷告",
+        "From the Field",
+        "News",
+        "baptism"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-17T23:22:26.549942",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 7,
+        "domain": "imb.org"
+      },
+      "id": "bd7baae231869de9"
+    },
+    {
+      "title": "À Gaza, la visite d’espérance du cardinal Pizzaballa",
+      "url": "https://fr.aleteia.org/2026/12/17/a-gaza-la-visite-porteuse-desperance-du-cardinal-pizzaballa/",
+      "category": "missionary",
+      "source": "Aleteia · témoignages（法）",
+      "source_url": "https://fr.aleteia.org/feed/",
+      "published": "2026-12-17",
+      "summary": "Après les violentes intempéries dont Gaza a été victime ces derniers jours, la guerre et la violence de ces derniers mois, l’arrivée ce 17 décembre matin du patriarche latin de Jérusalem, le cardinal Pierbattista Pizzaballa, apporte un rayon d’espérance. Plus encore, elle symbolise pour la communauté chrétienne locale les premiers murmures des célébrations de Noël. À quelques jours des fêtes de fin d’année, cette rencontre est devenue une tradition de Noël chérie des fidèles. C’est accompagné de",
+      "summary_zh": "在加沙近日遭受恶劣天气袭击以及过去数月饱受战争与暴力蹂躏之后，耶路撒冷拉丁礼宗主教皮耶巴蒂斯塔·皮扎巴拉枢机主教于 12 月 17 日上午的到来为人们带来了一线希望。更重要的是，对于当地的基督徒社区而言，这象征着圣诞庆祝活动的最初序曲。距离岁末佳节仅有数日之遥，此次会面已成为一项传统。",
+      "title_zh": "皮扎巴拉枢机主教对加沙的希望之行",
+      "content": "Après les violentes intempéries dont Gaza a été victime ces derniers jours, la guerre et la violence de ces derniers mois, l’arrivée ce 17 décembre matin du patriarche latin de Jérusalem, le cardinal Pierbattista Pizzaballa, apporte un rayon d’espérance. Plus encore, elle symbolise pour la communauté chrétienne locale les premiers murmures des célébrations de Noël. À quelques jours des fêtes de fin d’année, cette rencontre est devenue une tradition de Noël chérie des fidèles.  C’est accompagné de sœur Mary Joseph, supérieure générale des Missionnaires de la Charité, la congrégation de Mère Térésa ainsi qu’une petite délégation de religieuses appartenant aux deux congrégations présentes auprès à Gaza que le cardinal a donc rejoint Gaza dans la matinée. Sur place jusqu’au 20 décembre, il souhaite profiter de ces quelques jours, aussi rares que précieux, pour échanger avec la communauté paroissiale qui lui est familière. Dimanche, il doit célébrer la messe de Noël dans l’église de la Sainte-Famille au cours de laquelle les Tout lire… The post À Gaza, la visite d’espérance du cardinal Pizzaballa appeared first on Aleteia .",
+      "content_zh": "",
+      "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F17%2Fa-gaza-la-visite-porteuse-desperance-du-cardinal-pizzaballa",
+      "author": "Candice Roussy",
+      "tags": [
+        "欧洲",
+        "宣教士故事",
+        "非洲宣教",
+        "家庭",
+        "Actualités",
+        "Monde",
+        "Rites"
+      ],
+      "language": "fr",
+      "country": "FR",
+      "region": "欧洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:47.750686",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 7,
+        "domain": "fr.aleteia.org"
+      },
+      "id": "552d1d6e11ab4626"
+    },
+    {
+      "title": "Discovering Design: 2027 Discovery Institute Summer Session",
+      "url": "https://www.godreports.com/2026/12/discovering-design-2027-discovery-institute-summer-session/",
+      "category": "missionary",
+      "source": "GodReports · 宣教故事（国际）",
+      "source_url": "https://godreports.com/feed/",
+      "published": "2026-12-17",
+      "summary": "When I started teaching science at a Christian school in 1995, I was confronted with something I hadn’t anticipated: young Earth or old Earth? The school where I taught didn’t take an official position, but the superintendent encouraged me to introduce the various positions (old-Earth creationism, young-Earth creationism, theistic evolution, and the gap theory). I […]  The post  Discovering Design: 2027 Discovery Institute Summer Session  first appeared on  God Reports .",
+      "summary_zh": "1995年，当我开始在一所基督教学校教授科学时，我遇到了一个意想不到的问题：是年轻地球还是古老地球？我任教的学校没有正式立场，但校长鼓励我介绍各种立场（老地创世论、新地创世论、神导进化论和间隙论）。\n\n我[…]  这篇文章  探索设计：2027年探索研究所夏季课程  最初发表在  《上帝报道》上。",
+      "title_zh": "探索设计：2027年探索研究所夏季课程",
+      "content": "When I started teaching science at a Christian school in 1995, I was confronted with something I hadn’t anticipated: young Earth or old Earth? The school where I taught didn’t take an official position, but the superintendent encouraged me to introduce the various positions (old-Earth creationism, young-Earth creationism, theistic evolution, and the gap theory). I was aware of young-Earth groups, and coming from a broadly progressive church background, I was aware of theistic evolution. I thought to myself: Is there something else, a position that takes science seriously while offering original research? It was then that I was introduced to the textbook Of Pandas and People: The Central Question of Biological Origins . The authors were Percival Davis and Dean H. Kenyon. In the work, I was introduced to the term “intelligent design.” The phrase sent me on a quest, introducing me to an organization I hadn’t heard of: Discovery Institute . Fast-forward a few decades, and I can say—without a doubt—that Discovery Institute has become one of the great (pun intended) discoveries of my life. As an organization that emphasizes the importance of mind rather than matter alone, it champions human dignity and explores deep questions, providing fascinating answers while emphasizing purpose, creativity, and innovation. So, when Veritas International University (VIU) received information from Dr. Casey Luskin announcing the 2027 Seminar on Intelligent Design in the Natural Sciences, my ears perked up. Luskin is a scientist, attorney, and associate director at the Discovery Institute. Offered alongside the C.S.Lewis Fellows Program on Science and Society , the seminar provides students with an opportunity to learn about intelligent design from leading scholars and scientists in the field. Concerning the two programs, Dr. Luskin wrote in the email: “The program begins in early May, and for the first 6 weeks it is an online program where students do self-paced online learning. Then from June 21-27 there is a week of in-person lectures, discussions, and activities led by seminar faculty at the Glen Eyrie Castle & Conference Center in Colorado Springs, CO. “The program is intended for junior class undergrads and higher, or graduate students who have an interest in ID. We also sometimes accommodate recent graduates (including post-docs or junior faculty). The program has two ‘tracks’: a science track (titled the ‘Seminar on Intelligent Design in the Natural Sciences’) and a humanities track (titled the ‘C.S. Lewis Fellows Program on Science and Society’). Both tracks deal with scientific issues but the C.S. Lewis track deals also with humanities, law, and social-science related issues. “Students must apply to be accepted into the program. There are limited slots in the program, and more applications are always submitted than there are slots available, so it’s best to apply in as soon as possible. Applications opened on December 1 (2026) and are due by March 1 (2027) and there is an online application at the www.discovery.org/sem . The program is free to attend, and scholarships are available for those who need assistance with travel to Colorado.” Dr. Casey Luskin I reached out to Dr. Luskin for insight.  When asked how intelligent design and the summer session connect, Luskin kindly responded, “According to a new peer-reviewed paper by many of the faculty who teach at the Summer Seminar, ‘ The Broad Utility of the Theory of Intelligent Design to Guide Scientific Research ,’ ID is a robust scientific theory that is generating many testable predictions and successful scientific research projects.” What first drew me to intelligent design—a commitment to taking science seriously while pursuing original research—remains alive and well at Discovery Institute. My hope is—like me over thirty years ago—that students would discover the captivating world of intelligent design and work through the deep questions of life by listening to some of the finest mind",
+      "content_zh": "",
+      "image": "http://godreports.com/wp-content/uploads/2018/01/God-Reports-White-Logo-272.png",
+      "author": "Brian Nixon",
+      "tags": [
+        "全球",
+        "宣教士故事",
+        "Christian news",
+        "Featured",
+        "Most Popular"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "全球",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:58.024631",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "godreports.com"
+      },
+      "id": "d282d43b4582a947"
+    },
+    {
+      "title": "여의도순복음교회 “대성전 철거·재건축? 사실과 달라”",
+      "url": "https://www.christiantoday.co.kr/news/379400",
+      "category": "missionary",
+      "source": "크리스천투데이 · 간증（韩）",
+      "source_url": "https://www.christiantoday.co.kr/rss",
+      "published": "2026-12-17",
+      "summary": "부속 건물 장기 계획 검토만 성도 재정 부담 논의도 없어 확인도 없는 의혹 제기 경계 여의도순복음교회(담임 이영훈 목사)가 최근 일부에서 제기된 대성전 철거 및 재건축 여부에 대해 “사실과 다르다”는 공식 입장을 밝혔다. 여의도순복음교회 측은 “서울시 도시계획 변화에 대비해 일부 교회 시설의 장기적 활용 방안을 검토한 적은 있으나, 대성전 부지는 검토 대상에 포함되지도 않았다”며 “구체적 건축 계획이나 성도들의 재정적 부담 부분도 논의된 바 없다”고 전했다. 최근 서울시에서 서여의도 고도지구 개편 및 건축물 높이 제한 완화를 추진하자, 교회에서 제2교육관에서 세계선교센터에 이르는 구역의 장기적 활용 방안을 검토한 사실은 있다고 한다. 교회 측은 “한국 오순절 신앙의 역사적 상징성을 지닌 대성전은 검토 대상에 포함되지 않았다”며 “이 과정에서 교회 장로들을 배제하려 한다는 주장도 사실과 다르다”고 반박했다. 여의도순복음교회는 사업이 추진될 경우 개인적 이해관계나 사적 이권 개입을 방지",
+      "summary_zh": "汝矣岛纯福音教会（主任牧师李永勋）表示，教会仅对附属建筑的长期规划进行了审议，并未讨论信徒的经济负担，也未对相关事项进行确认，因此对近期有人提出的关于拆除和重建大圣殿的传闻，教会正式表态称“与事实不符”。汝矣岛纯福音教会方面表示：“我们曾为应对首尔市城市规划的变化，研究过部分教会设施的长期利用方案，但大圣殿的用地并不在研究范围内。”他还表示：“具体的建筑计划以及信众的经济负担等问题也从未进行过讨论。” 据称，最近首尔市政府推动西汝矣岛高地地区的改造以及建筑高度限制的放宽，因此教会确实曾研究过从第二教育馆到世界宣教中心的区域的长期利用方案。教会方面表示：“具有韩国五旬节信仰历史象征意义的大圣殿并不在审议范围内。”他还表示：“关于在此过程中试图将教会长老排除在外的说法也不符合事实。”",
+      "title_zh": "汝矣岛纯福音教会：“拆除并重建大圣殿？与事实不符。”",
+      "content": "부속 건물 장기 계획 검토만 성도 재정 부담 논의도 없어 확인도 없는 의혹 제기 경계\n\n여의도순복음교회(담임 이영훈 목사)가 최근 일부에서 제기된 대성전 철거 및 재건축 여부에 대해 “사실과 다르다”는 공식 입장을 밝혔다.\n\n여의도순복음교회 측은 “서울시 도시계획 변화에 대비해 일부 교회 시설의 장기적 활용 방안을 검토한 적은 있으나, 대성전 부지는 검토 대상에 포함되지도 않았다”며 “구체적 건축 계획이나 성도들의 재정적 부담 부분도 논의된 바 없다”고 전했다.\n\n최근 서울시에서 서여의도 고도지구 개편 및 건축물 높이 제한 완화를 추진하자, 교회에서 제2교육관에서 세계선교센터에 이르는 구역의 장기적 활용 방안을 검토한 사실은 있다고 한다.\n\n교회 측은 “한국 오순절 신앙의 역사적 상징성을 지닌 대성전은 검토 대상에 포함되지 않았다”며 “이 과정에서 교회 장로들을 배제하려 한다는 주장도 사실과 다르다”고 반박했다.\n\n여의도순복음교회는 사업이 추진될 경우 개인적 이해관계나 사적 이권 개입을 방지하고 공정성과 투명성을 확보해야 한다는 원칙을 세웠을 뿐이라는 입장이다.\n\n이들은 “향후 관련 사업이 추진될 경우 장로들로 구성된 특별위원회를 통해 계획을 수립하고, 장로들의 협력과 지도 아래 공식 의사결정 절차를 거칠 것”이라고 표명했다.\n\n허위사실 유포 관련 확정 판결\n\n교회는 이와 함께 허위사실 유포와 관련한 사법적 판단에 대해서도 입장을 밝혔다.\n\n여의도순복음교회는 의정부지방법원 남양주지원과 서울중앙지방법원, 서울남부지방법원에서의 민·형사 확정 판결을 통해 제기된 의혹들이 허위사실로 확인됐고, 형사 사건에서는 징역형이 확정돼 집행까지 이뤄졌다고 설명했다.\n\n손해배상 500만 원이 선고돼 일부 승소한 민사 재판 1심의 경우 지난 5월 항소한 상태이며, 향후 재판에서 사실 인정과 함께 법리적 판단 오류도 바로잡겠다는 입장이다.\n\n이에 대해 한 교계 관계자는 “사실관계가 객관적으로 확인되지 않은 의혹을 반복적으로 무책임하게 확산하는 행위는 개교회뿐 아니라 한국교회 전체 신뢰도에도 부정적 영향을 미칠 수 있다”며 “특정 교회나 목회자에 부정적 인상을 심는 데 집중한 나머지 사실 검증과 균형성을 소홀히 해선 안 될 것”이라고 지적했다.\n\n교회 측은 “앞으로도 공정성과 투명성을 지키고 공식 의사결정 절차를 준수하며, 성도들의 신뢰를 굳건히 하고 복음 전파와 이웃 사랑이라는 본연의 사명에 충실하겠다”고 강조했다.",
+      "content_zh": "",
+      "image": "https://images.christiantoday.co.kr/data/images/full/393016/image.jpg",
+      "author": "",
+      "tags": [
+        "亚洲",
+        "宣教士故事",
+        "非洲宣教"
+      ],
+      "language": "ko",
+      "country": "KR",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:47.968041",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 21,
+        "domain": "christiantoday.co.kr"
+      },
+      "id": "e269b80255dca030"
     },
     {
       "title": "IMB missionary sees God at work through new believer and local church",
@@ -1366,7 +1508,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.088819",
+      "fetched_at": "2026-12-17T23:22:30.654423",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -2457,7 +2599,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.300991",
+      "fetched_at": "2026-12-17T23:22:30.695143",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3082,7 +3224,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:24.881841",
+      "fetched_at": "2026-12-17T23:22:28.120046",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3120,7 +3262,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.482640",
+      "fetched_at": "2026-12-17T23:22:30.090492",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -3157,7 +3299,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:55:03.567956",
+      "fetched_at": "2026-12-17T23:22:31.360853",
       "extra": {
         "provider": "google_news",
         "query": "missionary biography life story",
@@ -3194,7 +3336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301632",
+      "fetched_at": "2026-12-17T23:22:30.695898",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3242,6 +3384,44 @@
         "story_score": 18
       },
       "id": "7012c7405eb90367"
+    },
+    {
+      "title": "Valladolid celebra el DOMUND, que cumple 100 años, agradeciendo el testimonio de fe y solidaridad de sus más de 120 misioneros",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObzJUVk13amhXOGtlRVAzM01JOGdoOEs1dV9BT2ZnXzExWnprZzBCejdqWFIzcjRYN3JHT18zdkxoVGV3bU16NlltSjFMNkxYT0MxYVNDaDVxNUJGbmNjU0lITFl5ck9UV2R4U25BSldoZHlodFBtS1l5SDVpbm9FMFlKdEwzd0NmQzJDaEk3b04yUVBnWE9BSmlEN1JZYWhtaFY1T0s4a1o4ZHJQcHZKUTN5NkpjOW9RR3VNdXV2Vl8yNmZ2al9UNU9xY2tKckFNbEo2cTNHTjJsVHI5dTVId3JLQUstZEhQbkJRUDQ2WW4weFIwZFBSdA?oc=5",
+      "category": "missionary",
+      "source": "西语拉美宣教故事",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-15",
+      "summary": "Valladolid celebra el DOMUND, que cumple 100 años, agradeciendo el testimonio de fe y solidaridad de sus más de 120 misioneros Archidiócesis de Valladolid",
+      "summary_zh": "巴利亚多利德庆祝世界传教节（DOMUND）100周年，感谢巴利亚多利德总教区120多名传教士的信仰见证和团结精神。",
+      "title_zh": "巴利亚多利德庆祝世界传教节（DOMUND）100周年，感谢其120多名传教士的信仰见证和团结精神。",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Archidiócesis de Valladolid",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "非洲宣教",
+        "见证"
+      ],
+      "language": "es",
+      "country": "MX",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:30.694968",
+      "extra": {
+        "provider": "google_news",
+        "query": "testimonio misionero historia de fe",
+        "publisher": "Archidiócesis de Valladolid",
+        "google_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObzJUVk13amhXOGtlRVAzM01JOGdoOEs1dV9BT2ZnXzExWnprZzBCejdqWFIzcjRYN3JHT18zdkxoVGV3bU16NlltSjFMNkxYT0MxYVNDaDVxNUJGbmNjU0lITFl5ck9UV2R4U25BSldoZHlodFBtS1l5SDVpbm9FMFlKdEwzd0NmQzJDaEk3b04yUVBnWE9BSmlEN1JZYWhtaFY1T0s4a1o4ZHJQcHZKUTN5NkpjOW9RR3VNdXV2Vl8yNmZ2al9UNU9xY2tKckFNbEo2cTNHTjJsVHI5dTVId3JLQUstZEhQbkJRUDQ2WW4weFIwZFBSdA?oc=5",
+        "resolved": false,
+        "story_score": 14,
+        "domain": "news.google.com"
+      },
+      "id": "dcd16af5635e6ecd"
     },
     {
       "title": "Diocese de Santo André abre Mês Missionário com convite à unidade e ao testemunho da fé",
@@ -3381,7 +3561,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301099",
+      "fetched_at": "2026-12-17T23:22:30.694741",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3493,7 +3673,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.089204",
+      "fetched_at": "2026-12-17T23:22:30.655417",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -3638,7 +3818,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.089558",
+      "fetched_at": "2026-12-17T23:22:30.655558",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -3712,7 +3892,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.481862",
+      "fetched_at": "2026-12-17T23:22:30.090037",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -3934,7 +4114,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.300874",
+      "fetched_at": "2026-12-17T23:22:30.695623",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -4120,7 +4300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.482445",
+      "fetched_at": "2026-12-17T23:22:30.090766",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -4156,7 +4336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:30.085571",
+      "fetched_at": "2026-12-17T23:22:31.362098",
       "extra": {
         "provider": "google_news",
         "query": "missionary biography life story",
@@ -4192,7 +4372,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301201",
+      "fetched_at": "2026-12-17T23:22:30.695480",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -4266,7 +4446,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.481982",
+      "fetched_at": "2026-12-17T23:22:30.090332",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -4378,7 +4558,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:23.654145",
+      "fetched_at": "2026-12-17T23:22:28.574613",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -4452,7 +4632,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568333",
+      "fetched_at": "2026-12-17T23:22:30.780898",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -4488,7 +4668,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.622882",
+      "fetched_at": "2026-12-17T23:22:30.231119",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -4525,7 +4705,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.622995",
+      "fetched_at": "2026-12-17T23:22:30.231273",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -4710,7 +4890,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:30.671570",
+      "fetched_at": "2026-12-17T23:22:31.963926",
       "extra": {
         "provider": "google_news",
         "query": "medical missionary Africa hospital story",
@@ -4823,7 +5003,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.016571",
+      "fetched_at": "2026-12-17T23:22:30.896981",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4897,7 +5077,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:26.597731",
+      "fetched_at": "2026-12-17T23:22:29.646411",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -4933,7 +5113,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568447",
+      "fetched_at": "2026-12-17T23:22:30.781191",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -5227,7 +5407,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.080550",
+      "fetched_at": "2026-12-17T23:22:29.731534",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -5274,6 +5454,43 @@
         "domain": "news.google.com"
       },
       "id": "6b5756f543565f1a"
+    },
+    {
+      "title": "George Müller: una vida de oración y de fe",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
+      "category": "missionary",
+      "source": "西语拉美宣教故事",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2025-03-10",
+      "summary": "George Müller: una vida de oración y de fe BITE Project",
+      "summary_zh": "乔治·穆勒：祈祷和信仰咬合项目的生活",
+      "title_zh": "乔治·穆勒：祈祷和信仰的生活",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "BITE Project",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "祷告"
+      ],
+      "language": "es",
+      "country": "MX",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:30.695299",
+      "extra": {
+        "provider": "google_news",
+        "query": "testimonio misionero historia de fe",
+        "publisher": "BITE Project",
+        "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
+        "resolved": false,
+        "story_score": 9,
+        "domain": "news.google.com"
+      },
+      "id": "cab3b49f97dfd09f"
     },
     {
       "title": "[은혜의 샘물] 포연 속 우크라이나에서 살다 오신 선교사 이야기",
@@ -5486,7 +5703,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301531",
+      "fetched_at": "2026-12-17T23:22:30.695761",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -5558,7 +5775,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.623349",
+      "fetched_at": "2026-12-17T23:22:30.231433",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -5595,7 +5812,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:30.297358",
+      "fetched_at": "2026-12-17T23:22:31.477244",
       "extra": {
         "provider": "google_news",
         "query": "Pacific islands missionary story testimony",
@@ -5708,7 +5925,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:44:46.243852",
+      "fetched_at": "2026-12-17T23:22:30.090634",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -5928,7 +6145,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301746",
+      "fetched_at": "2026-12-17T23:22:30.696059",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -6002,7 +6219,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:24.441832",
+      "fetched_at": "2026-12-17T23:22:30.781615",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -6152,7 +6369,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.457781",
+      "fetched_at": "2026-12-17T23:22:30.211251",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -6409,7 +6626,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:30.297776",
+      "fetched_at": "2026-12-17T23:22:31.477819",
       "extra": {
         "provider": "google_news",
         "query": "Pacific islands missionary story testimony",
@@ -6963,7 +7180,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.482199",
+      "fetched_at": "2026-12-17T23:22:30.091408",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -7146,7 +7363,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568555",
+      "fetched_at": "2026-12-17T23:22:30.781052",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7257,7 +7474,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568661",
+      "fetched_at": "2026-12-17T23:22:30.781472",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7294,7 +7511,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568878",
+      "fetched_at": "2026-12-17T23:22:30.781921",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7331,7 +7548,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568173",
+      "fetched_at": "2026-12-17T23:22:30.780714",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7342,43 +7559,6 @@
         "domain": "news.google.com"
       },
       "id": "13d5d1a5d7f207fc"
-    },
-    {
-      "title": "George Müller: una vida de oración y de fe",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
-      "category": "missionary",
-      "source": "西语拉美宣教故事",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2019-10-23",
-      "summary": "George Müller: una vida de oración y de fe BITE Project",
-      "summary_zh": "乔治·穆勒：祈祷和信仰咬合项目的生活",
-      "title_zh": "乔治·穆勒：祈祷和信仰的生活",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "BITE Project",
-      "tags": [
-        "拉美",
-        "宣教士故事",
-        "祷告"
-      ],
-      "language": "es",
-      "country": "MX",
-      "region": "拉美",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.301325",
-      "extra": {
-        "provider": "google_news",
-        "query": "testimonio misionero historia de fe",
-        "publisher": "BITE Project",
-        "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
-        "resolved": false,
-        "story_score": 9,
-        "domain": "news.google.com"
-      },
-      "id": "cab3b49f97dfd09f"
     },
     {
       "title": "Misionaris, Sejarah Keluarga, dan Pekerjaan Bait Suci",
@@ -7416,6 +7596,43 @@
         "domain": "news.google.com"
       },
       "id": "79dd177c3586ef95"
+    },
+    {
+      "title": "La Importancia De Recibir Un Testimonio Personal",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTQyM3RwM3d2MXNfQmZjOXlyR1lIR3JoZHAxVFF2d29EaVIzRDRWa1dSUTBNcTRrSkQ2NlVGSTFxMmRjOWxDZExjR18wLVFkd0pDeDlJZGRkSDBuQkJzcURrQ0hQb1BObGQ3ajY0Qnd2VGgxTHZvbnVYcjZDdEdIYi1oSlY5bWFxc0lQREVreEdKeUF5Z2duNlhucmlnTkFpRTZDS2RUdVlOV3dlcGVoMmpsemxSNmNhcUZ1Z29EUjRNc29j?oc=5",
+      "category": "missionary",
+      "source": "西语拉美宣教故事",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2019-07-09",
+      "summary": "La Importancia De Recibir Un Testimonio Personal www.churchofjesuschrist.org",
+      "summary_zh": "获得个人见证的重要性 www.churchofjesuschrist.org",
+      "title_zh": "获得个人见证的重要性",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "www.churchofjesuschrist.org",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "见证"
+      ],
+      "language": "es",
+      "country": "MX",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:22:30.696196",
+      "extra": {
+        "provider": "google_news",
+        "query": "testimonio misionero historia de fe",
+        "publisher": "www.churchofjesuschrist.org",
+        "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTQyM3RwM3d2MXNfQmZjOXlyR1lIR3JoZHAxVFF2d29EaVIzRDRWa1dSUTBNcTRrSkQ2NlVGSTFxMmRjOWxDZExjR18wLVFkd0pDeDlJZGRkSDBuQkJzcURrQ0hQb1BObGQ3ajY0Qnd2VGgxTHZvbnVYcjZDdEdIYi1oSlY5bWFxc0lQREVreEdKeUF5Z2duNlhucmlnTkFpRTZDS2RUdVlOV3dlcGVoMmpsemxSNmNhcUZ1Z29EUjRNc29j?oc=5",
+        "resolved": false,
+        "story_score": 8,
+        "domain": "news.google.com"
+      },
+      "id": "5ff52c31b547654e"
     },
     {
       "title": "Igreja no Quênia: Mês Missionário, dar testemunho da nossa fé",
@@ -7660,7 +7877,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.569168",
+      "fetched_at": "2026-12-17T23:22:30.782402",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7809,7 +8026,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:29.568774",
+      "fetched_at": "2026-12-17T23:22:30.781768",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7882,7 +8099,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.457354",
+      "fetched_at": "2026-12-17T23:22:30.210867",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -8027,7 +8244,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.623818",
+      "fetched_at": "2026-12-17T23:22:30.231583",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -8285,7 +8502,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.482541",
+      "fetched_at": "2026-12-17T23:22:30.091250",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -8545,7 +8762,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:18:28.457175",
+      "fetched_at": "2026-12-17T23:22:30.210470",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
