@@ -1,8 +1,8 @@
 {
   "category": "africa",
   "label": "非洲宣教与见证",
-  "count": 110,
-  "updated_at": "2026-12-21T07:10:15.844773+08:00",
+  "count": 111,
+  "updated_at": "2026-12-22T10:04:05.456643+08:00",
   "articles": [
     {
       "title": "IMB missionaries in place, prepared to encourage Senegal’s churches toward Youth Olympics outreach",
@@ -10,7 +10,7 @@
       "category": "africa",
       "source": "IMB Stories · 国际宣教部",
       "source_url": "https://www.imb.org/feed/",
-      "published": "2026-12-20",
+      "published": "2026-12-22",
       "summary": "As athletes and spectators from around the world fill the streets of Senegal for the Dakar 2026 Youth Olympic Games, missionaries and local believers are praying the event will leave behind more than medals and memories. For Carson West, an International Mission Board missionary serving in Senegal, the Games represent a unique opportunity not only to engage visitors with the gospel but also to mobilize local churches to take a more active role in evangelism long after the Olympic flame is exting",
       "summary_zh": "当来自世界各地的运动员和观众为2026年达喀尔青年奥林匹克运动会而填满了塞内加尔的街道时,传教士和当地信徒正在祈祷这次活动将留下比奖牌和记忆更多的东西.\n\n对在塞内加尔服务的国际传教委员会传教士卡森·韦斯特来说,奥运会是一个独特的机会,不仅可以让游客接受福音,还可以动员当地教会在奥运会火焰熄灭很久后,在福音仪式中发挥更积极的作用。",
       "title_zh": "IMB传教士到位，准备鼓励塞内加尔教会开展青年奥运会外展活动",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-20T23:05:57.037819",
+      "fetched_at": "2026-12-22T01:59:44.894056",
       "extra": {
         "feed_type": "rss20",
         "story_score": 7,
@@ -47,7 +47,7 @@
       "category": "africa",
       "source": "Doxa · Grace Record 见证库",
       "source_url": "https://doxa.app/grace/all",
-      "published": "2026-12-20",
+      "published": "2026-12-22",
       "summary": "🇸🇩El Hasahisa· 2022",
       "summary_zh": "🇸🇩哈萨希萨·2022年",
       "title_zh": "他为母亲感染的腿祈祷。然后，他的穆斯林邻居开始前来",
@@ -67,7 +67,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-20T23:05:43.974254",
+      "fetched_at": "2026-12-22T01:59:51.004535",
       "extra": {
         "story_score": 6,
         "domain": "doxa.app"
@@ -80,7 +80,7 @@
       "category": "africa",
       "source": "Persecution.org · 受逼迫教会见证",
       "source_url": "https://www.persecution.org/feed/",
-      "published": "2026-12-20",
+      "published": "2026-12-22",
       "summary": "By Pieter Vermeulen, ICC Board Member, as part of a series, “Persecuted but not Forsaken.” Throughout this series, we have walked with witnesses from another age. We have stood beside Abel, Stephen, Polycarp, Perpetua, Jan Hus, William Tyndale, the Anabaptists, Madame Guyon, Jim Elliot, and Dietrich Bonhoeffer, listening to the testimony of men and women…   The post  Baby Ruth: When Persecution Comes for the Family   first appeared on  International Christian Concern .",
       "summary_zh": "由国际商会董事会成员Pieter Vermeulen撰写,作为系列作品“Persected not Forsaken”的一部分。 在整个系列中,我们从另一个年龄开始与证人一起行走。\n\n我们站在Abel、Stephen、Polycarp、Perpetua、Jan Hus、William Tyndale、Anabaptists、Guyon夫人、Jim Elliot和Dietrich Bonhoeffer旁边,聆听男女的证词...... 当迫害降临家庭时,",
       "title_zh": "贝比·露丝：当迫害降临到家庭时",
@@ -104,7 +104,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-20T23:05:37.594035",
+      "fetched_at": "2026-12-22T01:59:45.426029",
       "extra": {
         "feed_type": "rss20",
         "story_score": 22,
@@ -113,15 +113,50 @@
       "id": "254861099c1b76f3"
     },
     {
+      "title": "Man Survives Throat Slashing Following ADF Attack in the DRC",
+      "url": "https://persecution.org/2026/12/21/man-survives-throat-slashing-following-adf-attack-in-the-drc/",
+      "category": "africa",
+      "source": "Persecution.org · 受逼迫教会见证",
+      "source_url": "https://www.persecution.org/feed/",
+      "published": "2026-12-22",
+      "summary": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there…   The post  Man Survives Throat Slashing Following ADF Attack in the DRC  first appeared on  International Christian Concern .",
+      "summary_zh": "刚果民主共和国（刚果（金））的一名基督徒男子被伊斯兰极端分子割喉，险些丧命。据报道，12月1日，在民主同盟军（ADF）发动袭击后，救援人员发现马库莫居民森格（Senge）时，他还能呼吸。\n\n至少有10人丧生，许多人仍然下落不明，而且……   这篇题为《刚果民主共和国男子在遭遇ADF袭击后喉咙被割，仍奇迹生还》的文章  最初发表在  国际基督徒关怀组织  上。",
+      "title_zh": "刚果民主共和国男子在遭遇ADF袭击、喉咙被割后幸存",
+      "content": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there was extensive property damage in Makumo. “When we started hearing Allah Akbar, we realized these Muslim killers have come to kill innocent people,” a local said. “They stormed our area at around 7 p.m. and entered a local man’s salon where several people were present. They began attacking civilians, leaving people dead and others fighting for their lives.” Alongside the civilian casualties, there were also reports of decapitations. Senge had serious throat wounds, making it difficult for him to breathe. The attackers also reportedly set four motorbikes on fire and stole pharmaceutical products. These events have compounded the community’s losses and raised concerns about the availability of medical supplies. “I heard my brothers crying out in agony as the attackers carried out their assault,” said Wivines, Senge’s sister. “It was terrifying, and we felt helpless as the violence unfolded around us. We have lost everything. I do not know where we shall begin again or what the future holds for us. My brother is at the hospital now, and we do not know who will feel sorry for us.” Ongoing Attacks The Makumo attack further underlines growing fears for civilian safety in eastern DRC. Most notably, there have been frequent reports of ADF-led attacks in both Ituri and North Kivu provinces. This most recent Makumo attack follows a series of violent ADF-related events. On Nov. 5 and 6, at least 33 people were originally reported to have been killed in a massacre in Cantine-Aloya, in North Kivu Province. Later reports, however, obtained by Human Rights Watch, indicated that 66 people, including three medical workers, had been killed. Since then, further attacks have been reported in several communities in Ituri and North Kivu, such as Mambasa and Mabalako. Extra civilian lives have also been lost as a result of these assaults. Therefore, the Makumo attack constitutes yet another worrying example of the escalating trend of anti-civilian violence by the ADF. To read more news stories, visit the ICC Newsroom . For interviews, please email us . To support ICC’s work around the world, please give to our Where Most Needed Fund . The post Man Survives Throat Slashing Following ADF Attack in the DRC first appeared on International Christian Concern .",
+      "content_zh": "刚果民主共和国的一名基督徒男子在伊斯兰极端分子割断喉咙后险些丧命。据报道，12 月 1 日民主同盟军 (ADF) 袭击后，救援人员发现圣吉 (Senge) 时，马库莫 (Makumo) 居民圣吉 (Senge) 已经可以呼吸。至少 10 人死亡，许多人仍然失踪，马库莫 (Makumo) 遭受了大面积财产损失。\n\n“当我们开始听到真主至大的声音时，我们意识到这些穆斯林杀手是来杀害无辜人民的，”一位当地人说。 “他们于晚上 7 点左右袭击了我们的地区，并进入当地一家男士沙龙，那里有几个人。他们开始袭击平民，造成人员死亡，其他人则在为生命而战。”除了平民伤亡外，还有斩首事件的报道。\n\n圣吉喉咙严重受伤，呼吸困难。据报道，袭击者还放火焚烧了四辆摩托车并偷走了药品。这些事件加剧了社区的损失，并引发了人们对医疗用品供应的担忧。 “当袭击者实施袭击时，我听到我的兄弟们痛苦地喊叫，”圣吉的妹妹威文斯说。\n\n“这太可怕了，当暴力在我们周围展开时，我们感到无助。我们失去了一切。我不知道我们该从哪里重新开始，也不知道我们的未来会怎样。我的兄弟现在在医院，我们不知道谁会为我们感到难过。”持续不断的袭击 马库莫袭击事件进一步凸显了人们对刚果民主共和国东部平民安全日益增长的担忧。\n\n最值得注意的是，经常有报道称，民主同盟军在伊图里省和北基伍省领导了袭击。最近的这起马库莫袭击事件是在一系列与民主同盟军相关的暴力事件之后发生的。 11 月 5 日至 6 日，据报道至少有 33 人在北基伍省 Cantine-Aloya 发生的屠杀中丧生。\n\n然而，人权观察随后获得的报告显示，包括三名医务人员在内的 66 人被杀。此后，伊图里和北基伍省的几个社区（例如曼巴萨和马巴拉科）报告了进一步的袭击事件。这些袭击还导致更多平民丧生。\n\n因此，马库莫袭击事件是民主同盟军反平民暴力不断升级的又一个令人担忧的例子。要阅读更多新闻报道，请访问 ICC 新闻室。如需采访，请给我们发电子邮件。为了支持 ICC 在世界各地的工作，请捐赠给我们最需要的基金。",
+      "image": "https://persecution.org/wp-content/uploads/2025/06/DRC-flag-1.jpg",
+      "author": "commsmanager",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "ICC News",
+        "News & Reports",
+        "Newsroom & Reports"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-22T01:59:41.260239",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "persecution.org"
+      },
+      "id": "49983fbaef9fa435"
+    },
+    {
       "title": "Products of His mercies",
       "url": "https://thesun.ng/products-of-his-mercies/",
       "category": "africa",
-      "source": "GDELT · 全球信主见证",
+      "source": "GDELT · 中国与华人见证",
       "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
       "published": "2026-12-19",
       "summary": "I am a living example that the Mercy of God saves. If Mercy does not save, April 16, 1972, would not have taken place in my life. God, as we know Him, judges motives. It does not matter how people pra",
-      "summary_zh": "我就是上帝的慈悲带来拯救的活生生的例子。如果慈悲不能拯救，1972年4月16日就不会发生在我的人生中。正如我们所知，上帝审判的是动机。人们如何祈祷并不重要。",
-      "title_zh": "祂慈爱的结晶",
+      "summary_zh": "",
+      "title_zh": "",
       "content": "I am a living example that the Mercy of God saves. If Mercy does not save, April 16, 1972, would not have taken place in my life. God, as we know Him, judges motives. It does not matter how people praise us, when we do great things. God may not be interested because He knows why we do what we do. That April 16, 1972, He knew my evil motive, when I left my hostel at Enugu Campus of the University of Nigeria for Christ Apostolic Church, Enugu. He knew that it was not to worship Him but to gather bullets, with which I would challenge the people, who were claiming that Dr. (Mrs.) Evelyn Whyte was ministering there, and crippled people walked, and the blind people received their sight. ‘Not possible in this modern age,’ I told myself. God would have ignored me or even punished me for daring Him. He did not. Mercy rather intervened on my behalf, and I was saved. The most annoying thing was that I even went there with my girlfriend. Imagine what would have been His anger for entering His holy Temple with an unlicensed-bed partner! Mercy, which overrides justice, interceded on my behalf and I was born-again that day. Mercy really saves! After surrendering my life that day to Jesus, for her healing prayer, Dr Whyte said that the sick people, in the congregation, should hold their ailing part of their body. I obeyed her though I did not believe in what she said. The Bible is clear that without faith, we cannot please God, and therefore, we cannot received anything from Him. Once again, Mercy pleaded on my behalf, and I was healed of stomach ulcer! Six years later, as I was driving from Enugu to Lagos, at Ijebu Ode, it appeared as if a sword was pierced in my stomach. I did not reject it and the ulcer came back. Four years later, after a vigil, I threw away my ulcer drugs and without even quoting relevant Scriptures to support my position, Mercy took over and I was healed till today! Our testimony during our Christmas crusade in our compound in Ovim was at stake one evening. Uncle Kanu, a member of a cult called, ‘Kill me you kill yourself’, had nothing to do with the Church. He took the microphone and told us to tell Jesus to bring his first son, living at Enugu, home that Christmas. His son had not visited home for many years. It was obvious to us why he did not give me the prayer topic privately but chose to do so in public. It was an open challenge to our faith since we had destroyed the idols in our compound and some people were bringing theirs from their houses for destruction. I took the earth and lifted my hand up and said, ‘Ony is standing on earth at Enugu, I want you to begin to burn his feet in such a manner that he will be uncomfortable until he packs his stuff to visit home in the name of Jesus’. We continued our crusade. The next day, we heard a great noise in our compound. Ony had returned! Praise God. We should note that, had he not returned, God would still be God. Ony’s testimony was that each year, after packing his things to visit home, something would dissuade him. ‘Last night, I had an irresistible urge to visit home,’ he said. Mercy intervened. His dad surrendered his life and idols to Jesus and on Sunday, he and his large family members worshipped and joined the Assemblies of God Church. John chapter 8 is a record of a woman caught pant in hand in adultery. The law had condemned her to death. Mercy saved her from death. Jesus could have given her life jail. Mercy pleaded for her. He could have given her ten years imprisonment, but Mercy interceded on her behalf. He could have given her five years. Mercy pleaded for forgiveness. ‘Go,’ Jesus said, ‘and sin no more’. Mercy saves. Our discussion above has been on the saving grace of God’s Mercy. We have to see the attitude of man towards Mercy. David appreciated that it was God’s Mercy that saved him from the hands of Goliath, the giant! He also knew that it was God’s Mercy that made him to be a king when he was not from a Royal family. Recognizing that, to who much ",
       "content_zh": "",
       "image": "https://cdn.thesun.ng/wp-content/uploads/2026/12/Logo-1.jpg",
@@ -130,13 +165,13 @@
         "非洲",
         "非洲宣教与见证"
       ],
-      "language": "en",
-      "country": "US",
+      "language": "zh",
+      "country": "CN",
       "region": "非洲",
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:48:22.399721",
+      "fetched_at": "2026-12-22T02:01:27.426420",
       "extra": {
         "provider": "gdelt",
         "query": "Christian testimony",
@@ -1739,7 +1774,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.203016",
+      "fetched_at": "2026-12-22T01:59:46.850086",
       "extra": {
         "provider": "google_news",
         "query": "Christian persecution Nigeria survived story",
@@ -2025,7 +2060,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.606809",
+      "fetched_at": "2026-12-22T01:59:46.834001",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2063,7 +2098,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.757314",
+      "fetched_at": "2026-12-22T01:59:47.059655",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2100,7 +2135,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.115386",
+      "fetched_at": "2026-12-22T01:59:46.232453",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2211,7 +2246,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:47:52.470450",
+      "fetched_at": "2026-12-22T02:00:45.374479",
       "extra": {
         "provider": "google_news",
         "query": "missionary Africa testimony",
@@ -2248,7 +2283,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:39.925292",
+      "fetched_at": "2026-12-22T01:59:46.015826",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2472,7 +2507,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.212193",
+      "fetched_at": "2026-12-22T01:59:46.995548",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2548,7 +2583,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:41.136714",
+      "fetched_at": "2026-12-22T01:59:47.618857",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2586,7 +2621,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:39.656833",
+      "fetched_at": "2026-12-22T01:59:44.164815",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2622,7 +2657,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.707236",
+      "fetched_at": "2026-12-22T01:59:47.227487",
       "extra": {
         "provider": "google_news",
         "query": "Christian testimony South Africa story",
@@ -2845,7 +2880,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:41.329302",
+      "fetched_at": "2026-12-22T01:59:47.924078",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2881,7 +2916,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:41.301833",
+      "fetched_at": "2026-12-22T01:59:48.075107",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2991,7 +3026,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.999197",
+      "fetched_at": "2026-12-22T01:59:47.401606",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3214,7 +3249,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:39.259659",
+      "fetched_at": "2026-12-22T01:59:44.412077",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -3251,7 +3286,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:05:40.368932",
+      "fetched_at": "2026-12-22T01:59:46.584055",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3440,7 +3475,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:47:52.470772",
+      "fetched_at": "2026-12-22T02:00:45.374923",
       "extra": {
         "provider": "google_news",
         "query": "missionary Africa testimony",
@@ -3774,7 +3809,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:47:13.851142",
+      "fetched_at": "2026-12-22T01:59:47.172945",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
