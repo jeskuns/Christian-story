@@ -1,8 +1,8 @@
 {
   "category": "africa",
   "label": "非洲宣教与见证",
-  "count": 116,
-  "updated_at": "2026-12-24T08:02:45.780189+08:00",
+  "count": 117,
+  "updated_at": "2026-12-25T07:58:03.388129+08:00",
   "articles": [
     {
       "title": "IMB missionaries in place, prepared to encourage Senegal’s churches toward Youth Olympics outreach",
@@ -10,7 +10,7 @@
       "category": "africa",
       "source": "IMB Stories · 国际宣教部",
       "source_url": "https://www.imb.org/feed/",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "summary": "As athletes and spectators from around the world fill the streets of Senegal for the Dakar 2026 Youth Olympic Games, missionaries and local believers are praying the event will leave behind more than medals and memories. For Carson West, an International Mission Board missionary serving in Senegal, the Games represent a unique opportunity not only to engage visitors with the gospel but also to mobilize local churches to take a more active role in evangelism long after the Olympic flame is exting",
       "summary_zh": "当来自世界各地的运动员和观众为2026年达喀尔青年奥林匹克运动会而填满了塞内加尔的街道时,传教士和当地信徒正在祈祷这次活动将留下比奖牌和记忆更多的东西.\n\n对在塞内加尔服务的国际传教委员会传教士卡森·韦斯特来说,奥运会是一个独特的机会,不仅可以让游客接受福音,还可以动员当地教会在奥运会火焰熄灭很久后,在福音仪式中发挥更积极的作用。",
       "title_zh": "IMB传教士到位，准备鼓励塞内加尔教会开展青年奥运会外展活动",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T23:58:34.593033",
+      "fetched_at": "2026-12-24T23:56:03.756046",
       "extra": {
         "feed_type": "rss20",
         "story_score": 7,
@@ -47,13 +47,13 @@
       "category": "africa",
       "source": "Doxa · Grace Record 见证库",
       "source_url": "https://doxa.app/grace/all",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "summary": "🇸🇩El Hasahisa· 2022",
       "summary_zh": "🇸🇩哈萨希萨·2022年",
       "title_zh": "他为母亲感染的腿祈祷。然后，他的穆斯林邻居开始前来",
       "content": "Pastor Abdalla Haron Sulieman gathered his small church in El Hasahisa, Sudan, to pray for his mother. Aisha Adam was sixty, and a leg infection had worn her down. They prayed, and she recovered. What looked like a private family mercy did not stay private for long. Word of the healing moved through the town, which is mostly Muslim. And people started showing up at the church. Not to argue. To ask if the God who healed Aisha might heal them too. When a healing becomes a door That is exactly the kind of thing that makes some people afraid. Local extremists pressed the police to arrest Sulieman, and they did, charging him under an old law with claiming to be a witch doctor, as if the love of Jesus were a kind of sorcery. Believers across Sudan shared his name and called for his release. \"This is a serious violation against Christians in Sudan,\" said one, an evangelist named Francis Ismail. But notice what the fear could not undo. A mother was well. A Muslim town had seen the name of Jesus do something real, and neighbours who had never entered a church walked in looking for Him. God still heals, and He still uses one ordinary answered prayer to open a door no one can shut. He can open one where you are too.",
       "content_zh": "Abdalla Haron Sulieman牧师在苏丹El Hasahisa聚集了他的小教堂,为其母亲祈祷。 艾莎·亚当六十岁 腿部感染使她疲惫不堪 他们祈祷,她恢复了。 看起来像一个私人家庭的怜悯 并没有长期保持私人。 关于治愈的传言传遍了大部分是穆斯林的城镇。 人们开始出现在教堂。 不为辩才.\n\n问治愈艾莎的神能否治愈他们 当治愈变成一扇门 这正是那种让人害怕的东西。 当地的极端分子逼迫警察逮捕苏利曼,他们确实如此,根据旧法指控他自称巫医,仿佛对耶稣的爱是一种巫术.\n\n苏丹各地的信徒都认同他的名字,要求释放他。 \"这是对苏丹基督徒的严重侵犯\",一位名叫弗朗西斯·伊斯梅尔的福音者说. 但请注意恐惧无法消除 一个母亲很好 一个穆斯林城镇看到了耶稣的名字做一些真实的事情,从未进入教堂的邻居走进教堂寻找他.\n\n上帝仍然痊愈,他仍然使用一个普通的应答祷告来打开一个没人能关闭的门. 他可以打开一个你的地方。",
-      "image": "https://doxa.app/api/og?title=He+prayed+for+his+mother%27s+infected+leg.+Then+his+Muslim+neighbours+started+coming&tag=Body+Healed&type=grace&v=386a188276",
+      "image": "https://doxa.app/api/og?title=He+prayed+for+his+mother%27s+infected+leg.+Then+his+Muslim+neighbours+started+coming&tag=Body+Healed&type=grace&v=c5fe70afb4",
       "author": "",
       "tags": [
         "非洲",
@@ -67,12 +67,154 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T23:58:40.868088",
+      "fetched_at": "2026-12-24T23:56:08.952155",
       "extra": {
         "story_score": 6,
         "domain": "doxa.app"
       },
       "id": "d5c7835e63ca815e"
+    },
+    {
+      "title": "Man Survives Throat Slashing Following ADF Attack in the DRC",
+      "url": "https://persecution.org/2026/12/21/man-survives-throat-slashing-following-adf-attack-in-the-drc/",
+      "category": "africa",
+      "source": "Persecution.org · 受逼迫教会见证",
+      "source_url": "https://www.persecution.org/feed/",
+      "published": "2026-12-24",
+      "summary": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there…   The post  Man Survives Throat Slashing Following ADF Attack in the DRC  first appeared on  International Christian Concern .",
+      "summary_zh": "刚果民主共和国（刚果（金））的一名基督徒男子被伊斯兰极端分子割喉，险些丧命。据报道，12月1日，在民主同盟军（ADF）发动袭击后，救援人员发现马库莫居民森格（Senge）时，他还能呼吸。\n\n至少有10人丧生，许多人仍然下落不明，而且……   这篇题为《刚果民主共和国男子在遭遇ADF袭击后喉咙被割，仍奇迹生还》的文章  最初发表在  国际基督徒关怀组织  上。",
+      "title_zh": "刚果民主共和国男子在遭遇ADF袭击、喉咙被割后幸存",
+      "content": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there was extensive property damage in Makumo. “When we started hearing Allah Akbar, we realized these Muslim killers have come to kill innocent people,” a local said. “They stormed our area at around 7 p.m. and entered a local man’s salon where several people were present. They began attacking civilians, leaving people dead and others fighting for their lives.” Alongside the civilian casualties, there were also reports of decapitations. Senge had serious throat wounds, making it difficult for him to breathe. The attackers also reportedly set four motorbikes on fire and stole pharmaceutical products. These events have compounded the community’s losses and raised concerns about the availability of medical supplies. “I heard my brothers crying out in agony as the attackers carried out their assault,” said Wivines, Senge’s sister. “It was terrifying, and we felt helpless as the violence unfolded around us. We have lost everything. I do not know where we shall begin again or what the future holds for us. My brother is at the hospital now, and we do not know who will feel sorry for us.” Ongoing Attacks The Makumo attack further underlines growing fears for civilian safety in eastern DRC. Most notably, there have been frequent reports of ADF-led attacks in both Ituri and North Kivu provinces. This most recent Makumo attack follows a series of violent ADF-related events. On Nov. 5 and 6, at least 33 people were originally reported to have been killed in a massacre in Cantine-Aloya, in North Kivu Province. Later reports, however, obtained by Human Rights Watch, indicated that 66 people, including three medical workers, had been killed. Since then, further attacks have been reported in several communities in Ituri and North Kivu, such as Mambasa and Mabalako. Extra civilian lives have also been lost as a result of these assaults. Therefore, the Makumo attack constitutes yet another worrying example of the escalating trend of anti-civilian violence by the ADF. To read more news stories, visit the ICC Newsroom . For interviews, please email us . To support ICC’s work around the world, please give to our Where Most Needed Fund . The post Man Survives Throat Slashing Following ADF Attack in the DRC first appeared on International Christian Concern .",
+      "content_zh": "刚果民主共和国的一名基督徒男子在伊斯兰极端分子割断喉咙后险些丧命。据报道，12 月 1 日民主同盟军 (ADF) 袭击后，救援人员发现圣吉 (Senge) 时，马库莫 (Makumo) 居民圣吉 (Senge) 已经可以呼吸。至少 10 人死亡，许多人仍然失踪，马库莫 (Makumo) 遭受了大面积财产损失。\n\n“当我们开始听到真主至大的声音时，我们意识到这些穆斯林杀手是来杀害无辜人民的，”一位当地人说。 “他们于晚上 7 点左右袭击了我们的地区，并进入当地一家男士沙龙，那里有几个人。他们开始袭击平民，造成人员死亡，其他人则在为生命而战。”除了平民伤亡外，还有斩首事件的报道。\n\n圣吉喉咙严重受伤，呼吸困难。据报道，袭击者还放火焚烧了四辆摩托车并偷走了药品。这些事件加剧了社区的损失，并引发了人们对医疗用品供应的担忧。 “当袭击者实施袭击时，我听到我的兄弟们痛苦地喊叫，”圣吉的妹妹威文斯说。\n\n“这太可怕了，当暴力在我们周围展开时，我们感到无助。我们失去了一切。我不知道我们该从哪里重新开始，也不知道我们的未来会怎样。我的兄弟现在在医院，我们不知道谁会为我们感到难过。”持续不断的袭击 马库莫袭击事件进一步凸显了人们对刚果民主共和国东部平民安全日益增长的担忧。\n\n最值得注意的是，经常有报道称，民主同盟军在伊图里省和北基伍省领导了袭击。最近的这起马库莫袭击事件是在一系列与民主同盟军相关的暴力事件之后发生的。 11 月 5 日至 6 日，据报道至少有 33 人在北基伍省 Cantine-Aloya 发生的屠杀中丧生。\n\n然而，人权观察随后获得的报告显示，包括三名医务人员在内的 66 人被杀。此后，伊图里和北基伍省的几个社区（例如曼巴萨和马巴拉科）报告了进一步的袭击事件。这些袭击还导致更多平民丧生。\n\n因此，马库莫袭击事件是民主同盟军反平民暴力不断升级的又一个令人担忧的例子。要阅读更多新闻报道，请访问 ICC 新闻室。如需采访，请给我们发电子邮件。为了支持 ICC 在世界各地的工作，请捐赠给我们最需要的基金。",
+      "image": "https://persecution.org/wp-content/uploads/2025/06/DRC-flag-1.jpg",
+      "author": "commsmanager",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "ICC News",
+        "News & Reports",
+        "Newsroom & Reports"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-24T23:56:01.965996",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "persecution.org"
+      },
+      "id": "49983fbaef9fa435"
+    },
+    {
+      "title": "Islamists slit his throat, somehow he survived",
+      "url": "https://www.assistnews.net/islamists-slit-his-throat-somehow-he-survived/",
+      "category": "africa",
+      "source": "Assist News Service · 宣教通讯",
+      "source_url": "https://www.assistnews.net/feed/",
+      "published": "2026-12-24",
+      "summary": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there […]",
+      "summary_zh": "刚果民主共和国（DRC）的一名基督徒男子被伊斯兰极端分子割喉，险些丧命。据报道，在12月1日民主同盟军（ADF）发动袭击后，救援人员发现马库莫居民森格时，他还能呼吸。至少有10人遇害，许多人仍然下落不明，并且……",
+      "title_zh": "伊斯兰主义者割了他的喉咙，但他不知怎么的活了下来。",
+      "content": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there was extensive property damage in Makumo. “When we started hearing Allah Akbar, we realized these Muslim killers have come to kill innocent people,” a local said. “They stormed our area at around 7 p.m. and entered a local man’s salon where several people were present. They began attacking civilians, leaving people dead and others fighting for their lives.” Alongside the civilian casualties, there were also reports of decapitations. Senge had serious throat wounds, making it difficult for him to breathe. The attackers also reportedly set four motorbikes on fire and stole pharmaceutical products. These events have compounded the community’s losses and raised concerns about the availability of medical supplies. “I heard my brothers crying out in agony as the attackers carried out their assault,” said Wivines, Senge’s sister. “It was terrifying, and we felt helpless as the violence unfolded around us. We have lost everything. I do not know where we shall begin again or what the future holds for us. My brother is at the hospital now, and we do not know who will feel sorry for us.” Ongoing Attacks The Makumo attack further underlines growing fears for civilian safety in eastern DRC. Most notably, there have been frequent reports of ADF-led attacks in both Ituri and North Kivu provinces. This most recent Makumo attack follows a series of violent ADF-related events. On Nov. 5 and 6, at least 33 people were originally reported to have been killed in a massacre in Cantine-Aloya, in North Kivu Province. Later reports, however, obtained by Human Rights Watch, indicated that 66 people, including three medical workers, had been killed. Since then, further attacks have been reported in several communities in Ituri and North Kivu, such as Mambasa and Mabalako. Extra civilian lives have also been lost as a result of these assaults. Therefore, the Makumo attack constitutes yet another worrying example of the escalating trend of anti-civilian violence by the ADF. — International Christian Concern",
+      "content_zh": "",
+      "image": "https://www.assistnews.net/wp-content/uploads/2024/02/assistnewslogo-350x92.png",
+      "author": "Mark Ellis",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "Persecution",
+        "Persecution DRC Congo",
+        "makumo attack dr congo"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-24T23:56:02.208440",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 6,
+        "domain": "assistnews.net"
+      },
+      "id": "c601c25d2029e76e"
+    },
+    {
+      "title": "Christianity Today’s Top News Stories of 2026",
+      "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+      "category": "africa",
+      "source": "Christianity Today",
+      "source_url": "https://www.christianitytoday.com/feed/",
+      "published": "2026-12-24",
+      "summary": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukraine as War Drags On Four years after  Read more...   The post  Christianity Today’s Top News Stories of 2026  appeared first on  Christianity Today .",
+      "summary_zh": "过去一年，我们的新闻团队报道了从国际足联世界杯到美国总统唐纳德·特朗普的移民打击行动等各种事件，并在从赞比亚到明尼苏达等多个地方进行了实地报道。在这里，我们对全球教会最重要的发展动态进行了排名。10. 战争旷日持久，乌克兰饱受苦难四年后……阅读更多……这篇题为《今日基督教》2026年十大新闻的文章最初发表在《今日基督教》上。",
+      "title_zh": "《今日基督教》2026年头条新闻",
+      "content": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukraine as War Drags On Four years after Read more... The post Christianity Today’s Top News Stories of 2026 appeared first on Christianity Today .",
+      "content_zh": "过去一年，我们的新闻团队报道了从国际足联世界杯到美国总统唐纳德·特朗普的移民打击行动等一系列事件，并从赞比亚到明尼苏达州等地进行了实地报道。在这里，我们对世界各地教会最重要的发展动态进行了排名。10. 随着战争的持续，乌克兰人民饱受苦难四年后……阅读更多……《今日基督教》2026年头条新闻报道一文最初发表于《今日基督教》。",
+      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
+      "author": "CT Editors",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "News",
+        "Abortion",
+        "Artificial Intelligence (AI)"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-24T23:56:01.722999",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 6,
+        "domain": "christianitytoday.com"
+      },
+      "id": "0a938aaebb7fddce"
+    },
+    {
+      "title": "Christians Worldwide Expect Persecution as They Celebrate Christmas",
+      "url": "https://persecution.org/2026/12/23/christians-worldwide-expect-persecution-as-they-celebrate-christmas/",
+      "category": "africa",
+      "source": "Persecution.org · 受逼迫教会见证",
+      "source_url": "https://www.persecution.org/feed/",
+      "published": "2026-12-24",
+      "summary": "By ICC Fellow Lisa Navarrette In the United States, Christmas is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths, and nativity scenes. Entire neighborhoods coordinate displays set to music. Churches advertise Christmas Eve services on signs, websites, and social media. Families invite friends, coworkers, and neighbors to pageants, concerts, candlelight services, and…   The post  Christians Worldwide Expect Persecution as They Celebrate Christmas  first appeared on  ",
+      "summary_zh": "文：国际基督教关怀组织（ICC）研究员丽莎·纳瓦雷特（Lisa Navarrette）在美国，圣诞节很难被错过。家家户户都挂上彩灯、充气雪人、花环和耶稣诞生场景。整个街区协调布置，并配以音乐。教堂通过标牌、网站和社交媒体宣传平安夜的礼拜活动。\n\n人们会邀请亲朋好友、同事和邻居参加游行、音乐会、烛光仪式，以及……   这篇文章《世界各地的基督徒在庆祝圣诞节时预计会遭遇迫害》最初发表于",
+      "title_zh": "世界各地的基督徒在庆祝圣诞节时预计会遭遇迫害",
+      "content": "By ICC Fellow Lisa Navarrette In the United States, Christmas is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths, and nativity scenes. Entire neighborhoods coordinate displays set to music. Churches advertise Christmas Eve services on signs, websites, and social media. Families invite friends, coworkers, and neighbors to pageants, concerts, candlelight services, and community meals. Children wear Christmas sweaters to school and put on Christmas concerts. Stores play carols all month. For most American Christians, publicly celebrating Christmas requires no thought about who might be watching. In fact, Christmas is a grandiose affair, with families maxing out credit cards and spending tens of thousands of dollars to win neighborhood home-decorating competitions. That freedom can make the experience of persecuted Christians difficult to imagine. In Iran, a Christian family may avoid decorations that look too obviously religious. In Nigeria, believers may return to a church that militants previously burned. In India, a Christmas service can attract the attention of hostile nationalist groups. In Vietnam, even printing a Christmas banner has led to police intervention. The contrast is not simply between an elaborate Christmas and a modest one. It is between celebrating openly and calculating the potential consequences of being seen celebrating at all. Iran: Christmas Behind Closed Doors In Iran, even Christmas decorations can be dangerous. Mojtaba Hosseini knows that firsthand. A Christian convert who was arrested in 2012 and later sentenced to 44 months in prison, Hosseini recalled that believers sometimes decorated their homes for Christmas but deliberately kept the decorations generic. If police raided the gathering, they could claim they were simply celebrating a birthday. He described Christmas for Iranian converts as an “inner celebration,” something carried in the heart because public expressions of faith could attract unwanted attention , according to International Christian Concern (ICC). Iran officially recognizes historic Armenian and Assyrian Christian communities, but converts from Islam face a much different reality. House churches have been raided, converts imprisoned, and Christian activity prosecuted as a national-security concern. Hosseini eventually experienced Christmas behind bars, turning a holiday normally associated with family and celebration into one marked by isolation. Still, for Iranian converts, Christmas survives even when it cannot be celebrated openly. Nigeria: Returning to the Church That Was Burned For another Christian community thousands of miles away, Christmas meant returning to a place militants had tried to destroy. In Plateau state, Nigeria, Fulani militants attacked a Christian village in 2021 during the Easter season. The assault lasted several days, displaced the community, and left its church burned and without a roof. Two years later, the congregation returned for Christmas. ICC attended the December 2023 service after paying for a new roof for the damaged church. Christians sat on stones, listened to a sermon from Matthew, and sang Christmas songs together beneath the restored structure. The pastor had lost his own home in the attack and had been forced to sleep outside. “Today, I am alive to see my church is roofed,” he told ICC. Before repairs, about 100 people attended the church each week. After the roof was restored, more than 400 people had returned . The service was more than a holiday gathering. The congregation was occupying a place where militants had tried to make Christian worship impossible. Nigeria also shows how quickly Christmas worship can turn into tragedy. ICC documented a Christmas Day service in Kaduna state where armed attackers arrived on motorcycles, killed a Christian, and abducted dozens of worshippers. A resident recalled that the church service had barely begun when gunfire erupted. For many Nigerian Christians, attending Chri",
+      "content_zh": "",
+      "image": "https://persecution.org/wp-content/uploads/2025/12/India-Christmas-attacks.jpg",
+      "author": "commsmanager",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "逼迫",
+        "家庭",
+        "ICC Fellows",
+        "ICC News",
+        "News & Reports"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 3,
+      "fetched_at": "2026-12-24T23:56:01.747220",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 4,
+        "domain": "persecution.org"
+      },
+      "id": "6ffd502e8493cab3"
     },
     {
       "title": "Baby Ruth: When Persecution Comes for the Family",
@@ -111,148 +253,6 @@
         "domain": "persecution.org"
       },
       "id": "254861099c1b76f3"
-    },
-    {
-      "title": "Man Survives Throat Slashing Following ADF Attack in the DRC",
-      "url": "https://persecution.org/2026/12/21/man-survives-throat-slashing-following-adf-attack-in-the-drc/",
-      "category": "africa",
-      "source": "Persecution.org · 受逼迫教会见证",
-      "source_url": "https://www.persecution.org/feed/",
-      "published": "2026-12-23",
-      "summary": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there…   The post  Man Survives Throat Slashing Following ADF Attack in the DRC  first appeared on  International Christian Concern .",
-      "summary_zh": "刚果民主共和国（刚果（金））的一名基督徒男子被伊斯兰极端分子割喉，险些丧命。据报道，12月1日，在民主同盟军（ADF）发动袭击后，救援人员发现马库莫居民森格（Senge）时，他还能呼吸。\n\n至少有10人丧生，许多人仍然下落不明，而且……   这篇题为《刚果民主共和国男子在遭遇ADF袭击后喉咙被割，仍奇迹生还》的文章  最初发表在  国际基督徒关怀组织  上。",
-      "title_zh": "刚果民主共和国男子在遭遇ADF袭击、喉咙被割后幸存",
-      "content": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there was extensive property damage in Makumo. “When we started hearing Allah Akbar, we realized these Muslim killers have come to kill innocent people,” a local said. “They stormed our area at around 7 p.m. and entered a local man’s salon where several people were present. They began attacking civilians, leaving people dead and others fighting for their lives.” Alongside the civilian casualties, there were also reports of decapitations. Senge had serious throat wounds, making it difficult for him to breathe. The attackers also reportedly set four motorbikes on fire and stole pharmaceutical products. These events have compounded the community’s losses and raised concerns about the availability of medical supplies. “I heard my brothers crying out in agony as the attackers carried out their assault,” said Wivines, Senge’s sister. “It was terrifying, and we felt helpless as the violence unfolded around us. We have lost everything. I do not know where we shall begin again or what the future holds for us. My brother is at the hospital now, and we do not know who will feel sorry for us.” Ongoing Attacks The Makumo attack further underlines growing fears for civilian safety in eastern DRC. Most notably, there have been frequent reports of ADF-led attacks in both Ituri and North Kivu provinces. This most recent Makumo attack follows a series of violent ADF-related events. On Nov. 5 and 6, at least 33 people were originally reported to have been killed in a massacre in Cantine-Aloya, in North Kivu Province. Later reports, however, obtained by Human Rights Watch, indicated that 66 people, including three medical workers, had been killed. Since then, further attacks have been reported in several communities in Ituri and North Kivu, such as Mambasa and Mabalako. Extra civilian lives have also been lost as a result of these assaults. Therefore, the Makumo attack constitutes yet another worrying example of the escalating trend of anti-civilian violence by the ADF. To read more news stories, visit the ICC Newsroom . For interviews, please email us . To support ICC’s work around the world, please give to our Where Most Needed Fund . The post Man Survives Throat Slashing Following ADF Attack in the DRC first appeared on International Christian Concern .",
-      "content_zh": "刚果民主共和国的一名基督徒男子在伊斯兰极端分子割断喉咙后险些丧命。据报道，12 月 1 日民主同盟军 (ADF) 袭击后，救援人员发现圣吉 (Senge) 时，马库莫 (Makumo) 居民圣吉 (Senge) 已经可以呼吸。至少 10 人死亡，许多人仍然失踪，马库莫 (Makumo) 遭受了大面积财产损失。\n\n“当我们开始听到真主至大的声音时，我们意识到这些穆斯林杀手是来杀害无辜人民的，”一位当地人说。 “他们于晚上 7 点左右袭击了我们的地区，并进入当地一家男士沙龙，那里有几个人。他们开始袭击平民，造成人员死亡，其他人则在为生命而战。”除了平民伤亡外，还有斩首事件的报道。\n\n圣吉喉咙严重受伤，呼吸困难。据报道，袭击者还放火焚烧了四辆摩托车并偷走了药品。这些事件加剧了社区的损失，并引发了人们对医疗用品供应的担忧。 “当袭击者实施袭击时，我听到我的兄弟们痛苦地喊叫，”圣吉的妹妹威文斯说。\n\n“这太可怕了，当暴力在我们周围展开时，我们感到无助。我们失去了一切。我不知道我们该从哪里重新开始，也不知道我们的未来会怎样。我的兄弟现在在医院，我们不知道谁会为我们感到难过。”持续不断的袭击 马库莫袭击事件进一步凸显了人们对刚果民主共和国东部平民安全日益增长的担忧。\n\n最值得注意的是，经常有报道称，民主同盟军在伊图里省和北基伍省领导了袭击。最近的这起马库莫袭击事件是在一系列与民主同盟军相关的暴力事件之后发生的。 11 月 5 日至 6 日，据报道至少有 33 人在北基伍省 Cantine-Aloya 发生的屠杀中丧生。\n\n然而，人权观察随后获得的报告显示，包括三名医务人员在内的 66 人被杀。此后，伊图里和北基伍省的几个社区（例如曼巴萨和马巴拉科）报告了进一步的袭击事件。这些袭击还导致更多平民丧生。\n\n因此，马库莫袭击事件是民主同盟军反平民暴力不断升级的又一个令人担忧的例子。要阅读更多新闻报道，请访问 ICC 新闻室。如需采访，请给我们发电子邮件。为了支持 ICC 在世界各地的工作，请捐赠给我们最需要的基金。",
-      "image": "https://persecution.org/wp-content/uploads/2025/06/DRC-flag-1.jpg",
-      "author": "commsmanager",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "ICC News",
-        "News & Reports",
-        "Newsroom & Reports"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-23T23:58:32.816290",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 4,
-        "domain": "persecution.org"
-      },
-      "id": "49983fbaef9fa435"
-    },
-    {
-      "title": "Islamists slit his throat, somehow he survived",
-      "url": "https://www.assistnews.net/islamists-slit-his-throat-somehow-he-survived/",
-      "category": "africa",
-      "source": "Assist News Service · 宣教通讯",
-      "source_url": "https://www.assistnews.net/feed/",
-      "published": "2026-12-23",
-      "summary": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there […]",
-      "summary_zh": "刚果民主共和国（DRC）的一名基督徒男子被伊斯兰极端分子割喉，险些丧命。据报道，在12月1日民主同盟军（ADF）发动袭击后，救援人员发现马库莫居民森格时，他还能呼吸。至少有10人遇害，许多人仍然下落不明，并且……",
-      "title_zh": "伊斯兰主义者割了他的喉咙，但他不知怎么的活了下来。",
-      "content": "A Christian man in the Democratic Republic of the Congo (DRC) was nearly killed after Islamic extremists slit his throat. Senge, a resident of Makumo, was reportedly able to breathe when rescuers discovered him following an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were killed, many remain missing, and there was extensive property damage in Makumo. “When we started hearing Allah Akbar, we realized these Muslim killers have come to kill innocent people,” a local said. “They stormed our area at around 7 p.m. and entered a local man’s salon where several people were present. They began attacking civilians, leaving people dead and others fighting for their lives.” Alongside the civilian casualties, there were also reports of decapitations. Senge had serious throat wounds, making it difficult for him to breathe. The attackers also reportedly set four motorbikes on fire and stole pharmaceutical products. These events have compounded the community’s losses and raised concerns about the availability of medical supplies. “I heard my brothers crying out in agony as the attackers carried out their assault,” said Wivines, Senge’s sister. “It was terrifying, and we felt helpless as the violence unfolded around us. We have lost everything. I do not know where we shall begin again or what the future holds for us. My brother is at the hospital now, and we do not know who will feel sorry for us.” Ongoing Attacks The Makumo attack further underlines growing fears for civilian safety in eastern DRC. Most notably, there have been frequent reports of ADF-led attacks in both Ituri and North Kivu provinces. This most recent Makumo attack follows a series of violent ADF-related events. On Nov. 5 and 6, at least 33 people were originally reported to have been killed in a massacre in Cantine-Aloya, in North Kivu Province. Later reports, however, obtained by Human Rights Watch, indicated that 66 people, including three medical workers, had been killed. Since then, further attacks have been reported in several communities in Ituri and North Kivu, such as Mambasa and Mabalako. Extra civilian lives have also been lost as a result of these assaults. Therefore, the Makumo attack constitutes yet another worrying example of the escalating trend of anti-civilian violence by the ADF. — International Christian Concern",
-      "content_zh": "",
-      "image": "https://www.assistnews.net/wp-content/uploads/2024/02/assistnewslogo-350x92.png",
-      "author": "Mark Ellis",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "Persecution",
-        "Persecution DRC Congo",
-        "makumo attack dr congo"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-23T23:58:32.588551",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 6,
-        "domain": "assistnews.net"
-      },
-      "id": "c601c25d2029e76e"
-    },
-    {
-      "title": "Christianity Today’s Top News Stories of 2026",
-      "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-      "category": "africa",
-      "source": "Christianity Today",
-      "source_url": "https://www.christianitytoday.com/feed/",
-      "published": "2026-12-23",
-      "summary": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukraine as War Drags On Four years after  Read more...   The post  Christianity Today’s Top News Stories of 2026  appeared first on  Christianity Today .",
-      "summary_zh": "过去一年，我们的新闻团队报道了从国际足联世界杯到美国总统唐纳德·特朗普的移民打击行动等各种事件，并在从赞比亚到明尼苏达等多个地方进行了实地报道。在这里，我们对全球教会最重要的发展动态进行了排名。10. 战争旷日持久，乌克兰饱受苦难四年后……阅读更多……这篇题为《今日基督教》2026年十大新闻的文章最初发表在《今日基督教》上。",
-      "title_zh": "《今日基督教》2026年头条新闻",
-      "content": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukraine as War Drags On Four years after Read more... The post Christianity Today’s Top News Stories of 2026 appeared first on Christianity Today .",
-      "content_zh": "过去一年，我们的新闻团队报道了从国际足联世界杯到美国总统唐纳德·特朗普的移民打击行动等一系列事件，并从赞比亚到明尼苏达州等地进行了实地报道。在这里，我们对世界各地教会最重要的发展动态进行了排名。10. 随着战争的持续，乌克兰人民饱受苦难四年后……阅读更多……《今日基督教》2026年头条新闻报道一文最初发表于《今日基督教》。",
-      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-      "author": "CT Editors",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "News",
-        "Abortion",
-        "Artificial Intelligence (AI)"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-23T23:58:31.596737",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 6,
-        "domain": "christianitytoday.com"
-      },
-      "id": "0a938aaebb7fddce"
-    },
-    {
-      "title": "Christians Worldwide Expect Persecution as They Celebrate Christmas",
-      "url": "https://persecution.org/2026/12/23/christians-worldwide-expect-persecution-as-they-celebrate-christmas/",
-      "category": "africa",
-      "source": "Persecution.org · 受逼迫教会见证",
-      "source_url": "https://www.persecution.org/feed/",
-      "published": "2026-12-23",
-      "summary": "By ICC Fellow Lisa Navarrette In the United States, Christmas is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths, and nativity scenes. Entire neighborhoods coordinate displays set to music. Churches advertise Christmas Eve services on signs, websites, and social media. Families invite friends, coworkers, and neighbors to pageants, concerts, candlelight services, and…   The post  Christians Worldwide Expect Persecution as They Celebrate Christmas  first appeared on  ",
-      "summary_zh": "文：国际基督教关怀组织（ICC）研究员丽莎·纳瓦雷特（Lisa Navarrette）在美国，圣诞节很难被错过。家家户户都挂上彩灯、充气雪人、花环和耶稣诞生场景。整个街区协调布置，并配以音乐。教堂通过标牌、网站和社交媒体宣传平安夜的礼拜活动。\n\n人们会邀请亲朋好友、同事和邻居参加游行、音乐会、烛光仪式，以及……   这篇文章《世界各地的基督徒在庆祝圣诞节时预计会遭遇迫害》最初发表于",
-      "title_zh": "世界各地的基督徒在庆祝圣诞节时预计会遭遇迫害",
-      "content": "By ICC Fellow Lisa Navarrette In the United States, Christmas is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths, and nativity scenes. Entire neighborhoods coordinate displays set to music. Churches advertise Christmas Eve services on signs, websites, and social media. Families invite friends, coworkers, and neighbors to pageants, concerts, candlelight services, and community meals. Children wear Christmas sweaters to school and put on Christmas concerts. Stores play carols all month. For most American Christians, publicly celebrating Christmas requires no thought about who might be watching. In fact, Christmas is a grandiose affair, with families maxing out credit cards and spending tens of thousands of dollars to win neighborhood home-decorating competitions. That freedom can make the experience of persecuted Christians difficult to imagine. In Iran, a Christian family may avoid decorations that look too obviously religious. In Nigeria, believers may return to a church that militants previously burned. In India, a Christmas service can attract the attention of hostile nationalist groups. In Vietnam, even printing a Christmas banner has led to police intervention. The contrast is not simply between an elaborate Christmas and a modest one. It is between celebrating openly and calculating the potential consequences of being seen celebrating at all. Iran: Christmas Behind Closed Doors In Iran, even Christmas decorations can be dangerous. Mojtaba Hosseini knows that firsthand. A Christian convert who was arrested in 2012 and later sentenced to 44 months in prison, Hosseini recalled that believers sometimes decorated their homes for Christmas but deliberately kept the decorations generic. If police raided the gathering, they could claim they were simply celebrating a birthday. He described Christmas for Iranian converts as an “inner celebration,” something carried in the heart because public expressions of faith could attract unwanted attention , according to International Christian Concern (ICC). Iran officially recognizes historic Armenian and Assyrian Christian communities, but converts from Islam face a much different reality. House churches have been raided, converts imprisoned, and Christian activity prosecuted as a national-security concern. Hosseini eventually experienced Christmas behind bars, turning a holiday normally associated with family and celebration into one marked by isolation. Still, for Iranian converts, Christmas survives even when it cannot be celebrated openly. Nigeria: Returning to the Church That Was Burned For another Christian community thousands of miles away, Christmas meant returning to a place militants had tried to destroy. In Plateau state, Nigeria, Fulani militants attacked a Christian village in 2021 during the Easter season. The assault lasted several days, displaced the community, and left its church burned and without a roof. Two years later, the congregation returned for Christmas. ICC attended the December 2023 service after paying for a new roof for the damaged church. Christians sat on stones, listened to a sermon from Matthew, and sang Christmas songs together beneath the restored structure. The pastor had lost his own home in the attack and had been forced to sleep outside. “Today, I am alive to see my church is roofed,” he told ICC. Before repairs, about 100 people attended the church each week. After the roof was restored, more than 400 people had returned . The service was more than a holiday gathering. The congregation was occupying a place where militants had tried to make Christian worship impossible. Nigeria also shows how quickly Christmas worship can turn into tragedy. ICC documented a Christmas Day service in Kaduna state where armed attackers arrived on motorcycles, killed a Christian, and abducted dozens of worshippers. A resident recalled that the church service had barely begun when gunfire erupted. For many Nigerian Christians, attending Chri",
-      "content_zh": "",
-      "image": "https://persecution.org/wp-content/uploads/2025/12/India-Christmas-attacks.jpg",
-      "author": "commsmanager",
-      "tags": [
-        "非洲",
-        "非洲宣教与见证",
-        "逼迫",
-        "家庭",
-        "ICC Fellows",
-        "ICC News",
-        "News & Reports"
-      ],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 3,
-      "fetched_at": "2026-12-23T23:58:32.504085",
-      "extra": {
-        "feed_type": "rss20",
-        "story_score": 4,
-        "domain": "persecution.org"
-      },
-      "id": "6ffd502e8493cab3"
     },
     {
       "title": "在紅土之上，種下盼望｜烏干達南蘇丹難民營宣教紀實短片｜中華宣教聯盟",
@@ -2241,7 +2241,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.037190",
+      "fetched_at": "2026-12-24T23:56:05.547087",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2352,7 +2352,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-23T00:36:53.418054",
+      "fetched_at": "2026-12-24T23:56:05.833250",
       "extra": {
         "provider": "google_news",
         "query": "Christian testimony South Africa story",
@@ -2426,7 +2426,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:35.571015",
+      "fetched_at": "2026-12-24T23:56:04.302665",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -2463,7 +2463,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.205028",
+      "fetched_at": "2026-12-24T23:56:06.012761",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2650,7 +2650,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.397666",
+      "fetched_at": "2026-12-24T23:56:05.883239",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -2661,6 +2661,44 @@
         "domain": "news.google.com"
       },
       "id": "ef7436cce0121f30"
+    },
+    {
+      "title": "Le centenaire d’une paroisse catholique sud-soudanaise salué comme un témoignage de foi et sacrifice",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMXp6X2JKRU1ubzdpclhGNmRxdHNWSi0tT2paSTBvS0Y1ZnJaTzZkVFlJRW9PTTR0WmlvZzY5TWJuV2pXcllFeW8wbXdpc2Q5M3JuRHhMU0JrSVc3dUtTZDRTd05uZnlDZkpKenBRaHRBakdVTXgwTnpWVHlFSzVDdjBrZVZ1Yzk3Wks1SHI4LUJ0MGRmaGdNTWZxSkpIMHFFc3NKby1oRWJoUHluYldGYi16eGtrUTlRVkJwWkNJYlk2ampWQjRNd2NqdGJPeXQtOExF0gHYAUFVX3lxTFBNV3gzMm9wclc3aDlPN0EzckR1UjY5V1hMZEd4ZEI2X2FBNHptNW81cWc5S0RIbzBFTkYySVhvSVo0dndiczlqclVOWDhVMVlnOUU4VnVBMjFaUklMakl0eEd4Zko1TzNnSGZjdUVnLUdEQkhWVzJWQU9rS1VHVjJvSVJFVGszNFptOC1oSlhXS1ExQUhqSldpOHM1SS1Oc1RRcGJMV0RwcGJPa1JHbzh2N0Y4T3QtczdoNDZQVTZDUF9iOUtuZ2llSlRCWmYwdUgtV2MwYUZ4SQ?oc=5",
+      "category": "africa",
+      "source": "法语非洲见证",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-02-17",
+      "summary": "Le centenaire d’une paroisse catholique sud-soudanaise salué comme un témoignage de foi et sacrifice ACI Afrique",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "ACI Afrique",
+      "tags": [
+        "非洲",
+        "非洲宣教与见证",
+        "非洲宣教",
+        "见证"
+      ],
+      "language": "fr",
+      "country": "SN",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:56:05.170953",
+      "extra": {
+        "provider": "google_news",
+        "query": "témoignage missionnaire Afrique histoire",
+        "publisher": "ACI Afrique",
+        "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMXp6X2JKRU1ubzdpclhGNmRxdHNWSi0tT2paSTBvS0Y1ZnJaTzZkVFlJRW9PTTR0WmlvZzY5TWJuV2pXcllFeW8wbXdpc2Q5M3JuRHhMU0JrSVc3dUtTZDRTd05uZnlDZkpKenBRaHRBakdVTXgwTnpWVHlFSzVDdjBrZVZ1Yzk3Wks1SHI4LUJ0MGRmaGdNTWZxSkpIMHFFc3NKby1oRWJoUHluYldGYi16eGtrUTlRVkJwWkNJYlk2ampWQjRNd2NqdGJPeXQtOExF0gHYAUFVX3lxTFBNV3gzMm9wclc3aDlPN0EzckR1UjY5V1hMZEd4ZEI2X2FBNHptNW81cWc5S0RIbzBFTkYySVhvSVo0dndiczlqclVOWDhVMVlnOUU4VnVBMjFaUklMakl0eEd4Zko1TzNnSGZjdUVnLUdEQkhWVzJWQU9rS1VHVjJvSVJFVGszNFptOC1oSlhXS1ExQUhqSldpOHM1SS1Oc1RRcGJMV0RwcGJPa1JHbzh2N0Y4T3QtczdoNDZQVTZDUF9iOUtuZ2llSlRCWmYwdUgtV2MwYUZ4SQ?oc=5",
+        "resolved": false,
+        "story_score": 7,
+        "domain": "news.google.com"
+      },
+      "id": "06bf4979d7b907c2"
     },
     {
       "title": "Cristãos perseguidos na África dão testemunho de uma fé inabalável",
@@ -2764,7 +2802,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:34.659389",
+      "fetched_at": "2026-12-24T23:56:04.433210",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -2800,7 +2838,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.030298",
+      "fetched_at": "2026-12-24T23:56:05.705506",
       "extra": {
         "provider": "google_news",
         "query": "Christian testimony South Africa story",
@@ -3023,7 +3061,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.401466",
+      "fetched_at": "2026-12-24T23:56:06.131569",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3060,7 +3098,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:38.071061",
+      "fetched_at": "2026-12-24T23:56:06.312861",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3206,7 +3244,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T01:59:47.401606",
+      "fetched_at": "2026-12-24T23:56:06.313219",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3355,7 +3393,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:38.549985",
+      "fetched_at": "2026-12-24T23:56:06.873415",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -3429,7 +3467,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:34.875380",
+      "fetched_at": "2026-12-24T23:56:04.607648",
       "extra": {
         "provider": "google_news",
         "query": "missionary Nigeria testimony story",
@@ -3466,7 +3504,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T23:58:37.611383",
+      "fetched_at": "2026-12-24T23:56:05.595967",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
