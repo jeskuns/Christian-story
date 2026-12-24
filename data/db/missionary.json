@@ -1,8 +1,8 @@
 {
   "category": "missionary",
   "label": "宣教士故事",
-  "count": 258,
-  "updated_at": "2026-12-23T08:15:49.369384+08:00",
+  "count": 260,
+  "updated_at": "2026-12-24T08:02:45.761893+08:00",
   "articles": [
     {
       "title": "Living Out a Legacy of Stewardship and Faith",
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:30.239960",
+      "fetched_at": "2026-12-23T23:58:35.688290",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -69,7 +69,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:31.843110",
+      "fetched_at": "2026-12-23T23:58:37.864623",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -105,7 +105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:32.101931",
+      "fetched_at": "2026-12-23T23:58:38.138958",
       "extra": {
         "feed_type": "rss20",
         "story_score": 10,
@@ -138,7 +138,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:33.448329",
+      "fetched_at": "2026-12-23T23:58:40.867710",
       "extra": {
         "story_score": 13,
         "domain": "doxa.app"
@@ -206,7 +206,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:26.685287",
+      "fetched_at": "2026-12-23T23:58:34.050153",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -243,7 +243,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:26.391526",
+      "fetched_at": "2026-12-23T23:58:33.844283",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -281,7 +281,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:26.382292",
+      "fetched_at": "2026-12-23T23:58:34.150604",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -317,7 +317,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:26.214506",
+      "fetched_at": "2026-12-23T23:58:33.598730",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -353,7 +353,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:25.993925",
+      "fetched_at": "2026-12-23T23:58:33.324017",
       "extra": {
         "feed_type": "rss20",
         "story_score": 14,
@@ -389,7 +389,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:25.783630",
+      "fetched_at": "2026-12-23T23:58:33.154392",
       "extra": {
         "feed_type": "rss20",
         "story_score": 12,
@@ -425,7 +425,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:25.612444",
+      "fetched_at": "2026-12-23T23:58:32.859976",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -461,7 +461,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:12:17.617965",
+      "fetched_at": "2026-12-23T23:59:32.407433",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -496,7 +496,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:12:12.938347",
+      "fetched_at": "2026-12-23T23:59:25.035587",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -532,7 +532,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:12:06.638950",
+      "fetched_at": "2026-12-23T23:59:19.798902",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -567,7 +567,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:12:03.724611",
+      "fetched_at": "2026-12-23T23:59:17.185258",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -604,7 +604,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:25.212325",
+      "fetched_at": "2026-12-23T23:58:32.319366",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -639,7 +639,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:12:01.458643",
+      "fetched_at": "2026-12-23T23:59:14.959603",
       "extra": {
         "feed_type": "rss20",
         "story_score": 6,
@@ -676,7 +676,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:24.760786",
+      "fetched_at": "2026-12-23T23:58:31.991440",
       "extra": {
         "feed_type": "rss20",
         "story_score": 7,
@@ -711,7 +711,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:59.397344",
+      "fetched_at": "2026-12-23T23:59:13.735597",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -749,7 +749,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:24.504372",
+      "fetched_at": "2026-12-23T23:58:31.679937",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -823,7 +823,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:53.388591",
+      "fetched_at": "2026-12-23T23:59:06.091834",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -858,7 +858,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:55.269179",
+      "fetched_at": "2026-12-23T23:59:08.216527",
       "extra": {
         "feed_type": "rss20",
         "story_score": 8,
@@ -1006,6 +1006,43 @@
         "domain": "news.google.com"
       },
       "id": "f0fef3a27acddf42"
+    },
+    {
+      "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa3lHX3NtQkhhMGRLSVRZeGh3TnZMUlhITHFfWU1xT0JXSHJ6QTBDaDI5aHRkeFZBdk1DVUVPVk8tSkkyMUFIcUxLSlcxaVVhRDVsQWZ5eFpxN2czUzgzR1FBbkpwN3lZVVJKeVE0OEFmXzdWUXJ1RmczWTRhZ25GM1NxejBwdndwcW9tSE5QNEtQZlFTbFM2U3g4elJKSWZNUjcxcExMSWV2MzV0d3kzaUVnam5EdkdfWHh1emFlaUlOSTBrbG1zWEFaQU9mVzBRUm42TzRpYkE4ZWFyMm4xd1BTRWxtbDluVFFXN3VJdC1lZUt2amxHRFVnYW84SURmVkxTVkg1YzHSAZcCQVVfeXFMTXVUQWdCT0lsUUJhU1QyZlowX0R1RmdmZzk1YWp2Y3M4SWV3ajlWN0IxdDlhb2UwaFpEUTNBYVV4VkY0MVpOcWVDRm0xeFIxRHR3QVBfbDN4Q0ktTi1LMWY3NjducHVlcmZ1OTZYNHUwbjNqNUN3al91TlE2a2NJTVBxVlUxMVk3ZzdLblJfdTdsdm1fdjJuQ25uNGozTHdFSnlWSEhoU3ZsMGlBYTlnUmpKYnJWMjRVYzlZT1ExcGpCcFp0LTlRa3dkM2I4a2o1VkdMQnZPSHVfUzNIUWJuVVlMX0hDMDJkdDFmbDJiX200WWJiV3ZDeDk3RFZ4eDI3ZVpQM3c4NmJ4V2JhNm1UZzc2ZG9Eb3B3?oc=5",
+      "category": "missionary",
+      "source": "亚马逊部落宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-22",
+      "summary": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem G1",
+      "summary_zh": "这位传教士在与巴西原住民生活后成为无神论者，并对G1语言的历史有了令人惊讶的“发现”",
+      "title_zh": "这位传教士在与巴西原住民生活在一起后变成了无神论者，并对语言的历史有了令人惊讶的“发现”",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "G1",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "非洲宣教"
+      ],
+      "language": "pt",
+      "country": "BR",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-23T23:58:38.939999",
+      "extra": {
+        "provider": "google_news",
+        "query": "missionário tribo Amazônia história",
+        "publisher": "G1",
+        "google_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa3lHX3NtQkhhMGRLSVRZeGh3TnZMUlhITHFfWU1xT0JXSHJ6QTBDaDI5aHRkeFZBdk1DVUVPVk8tSkkyMUFIcUxLSlcxaVVhRDVsQWZ5eFpxN2czUzgzR1FBbkpwN3lZVVJKeVE0OEFmXzdWUXJ1RmczWTRhZ25GM1NxejBwdndwcW9tSE5QNEtQZlFTbFM2U3g4elJKSWZNUjcxcExMSWV2MzV0d3kzaUVnam5EdkdfWHh1emFlaUlOSTBrbG1zWEFaQU9mVzBRUm42TzRpYkE4ZWFyMm4xd1BTRWxtbDluVFFXN3VJdC1lZUt2amxHRFVnYW84SURmVkxTVkg1YzHSAZcCQVVfeXFMTXVUQWdCT0lsUUJhU1QyZlowX0R1RmdmZzk1YWp2Y3M4SWV3ajlWN0IxdDlhb2UwaFpEUTNBYVV4VkY0MVpOcWVDRm0xeFIxRHR3QVBfbDN4Q0ktTi1LMWY3NjducHVlcmZ1OTZYNHUwbjNqNUN3al91TlE2a2NJTVBxVlUxMVk3ZzdLblJfdTdsdm1fdjJuQ25uNGozTHdFSnlWSEhoU3ZsMGlBYTlnUmpKYnJWMjRVYzlZT1ExcGpCcFp0LTlRa3dkM2I4a2o1VkdMQnZPSHVfUzNIUWJuVVlMX0hDMDJkdDFmbDJiX200WWJiV3ZDeDk3RFZ4eDI3ZVpQM3c4NmJ4V2JhNm1UZzc2ZG9Eb3B3?oc=5",
+        "resolved": false,
+        "story_score": 6,
+        "domain": "news.google.com"
+      },
+      "id": "3d139562e8cbedd3"
     },
     {
       "title": "Amy Carmichael: Times of Refreshing and Times of Trial",
@@ -1762,7 +1799,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.694589",
+      "fetched_at": "2026-12-23T23:58:39.091568",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -2853,7 +2890,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.879054",
+      "fetched_at": "2026-12-23T23:58:39.022020",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3478,7 +3515,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:29.156712",
+      "fetched_at": "2026-12-23T23:58:36.112052",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -3516,7 +3553,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.306593",
+      "fetched_at": "2026-12-23T23:58:38.404610",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -3553,7 +3590,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:32.487123",
+      "fetched_at": "2026-12-23T23:58:39.607519",
       "extra": {
         "provider": "google_news",
         "query": "missionary biography life story",
@@ -3628,7 +3665,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:29.105064",
+      "fetched_at": "2026-12-23T23:58:37.001677",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -3702,7 +3739,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.879588",
+      "fetched_at": "2026-12-23T23:58:39.022613",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3890,7 +3927,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.878917",
+      "fetched_at": "2026-12-23T23:58:39.021901",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -3928,7 +3965,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:45.374253",
+      "fetched_at": "2026-12-23T23:59:14.786620",
       "extra": {
         "provider": "google_news",
         "query": "missionary Africa testimony",
@@ -3965,7 +4002,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.305673",
+      "fetched_at": "2026-12-23T23:58:38.403901",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -4002,7 +4039,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.695696",
+      "fetched_at": "2026-12-23T23:58:39.092428",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -4147,7 +4184,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.695823",
+      "fetched_at": "2026-12-23T23:58:39.092678",
       "extra": {
         "provider": "google_news",
         "query": "Philippines missionary testimony story",
@@ -4221,7 +4258,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.305997",
+      "fetched_at": "2026-12-23T23:58:38.404146",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -4443,7 +4480,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.879466",
+      "fetched_at": "2026-12-23T23:58:39.022247",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -4592,7 +4629,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.763449",
+      "fetched_at": "2026-12-23T23:58:38.978490",
       "extra": {
         "provider": "google_news",
         "query": "testemunho missionário Brasil história de fé",
@@ -4665,7 +4702,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T01:59:49.709890",
+      "fetched_at": "2026-12-23T23:58:39.608147",
       "extra": {
         "provider": "google_news",
         "query": "missionary biography life story",
@@ -4701,7 +4738,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T01:59:49.197546",
+      "fetched_at": "2026-12-23T23:58:39.022710",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -4775,7 +4812,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.306311",
+      "fetched_at": "2026-12-23T23:58:38.404398",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -4866,7 +4903,7 @@
       "title": "Leandro de Souza’s journey of faith and transformation: from most tattooed man in Brazil to missionary",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFdraEJiMWdYN21hc0Zqd3lOQTl0ejROUDhSaXg0VkRiMEN1bUM5MkZWaHZtMWdCa0hDYS1Td1Q2OEVmQlUyWXg0VktHOVdaQWw5MGtBTzBiQTJfQkl1cm5DTHNST2dWa1p5emVYUFJiekU3WGxrZjlmQW10SlFuUlBfZmhpVzNXWDJsem9JOHROSWFHTG9MOFFWc0VLR2NDTFdMclpZZHlWWU41Wmpfc2JmY25iX1ZaSnNmY0xtU3hiRGtaMFBiLV9kNEtYN2hDN3c?oc=5",
       "category": "missionary",
-      "source": "北美信主见证",
+      "source": "非洲宣教故事（尼日利亚）",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-02-15",
       "summary": "Leandro de Souza’s journey of faith and transformation: from most tattooed man in Brazil to missionary www.christiandaily.com",
@@ -4877,20 +4914,20 @@
       "image": "",
       "author": "www.christiandaily.com",
       "tags": [
-        "拉美",
+        "非洲",
         "宣教士故事",
         "非洲宣教"
       ],
       "language": "en",
-      "country": "US",
-      "region": "拉美",
+      "country": "NG",
+      "region": "非洲",
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T01:59:49.610233",
+      "fetched_at": "2026-12-23T23:58:36.388293",
       "extra": {
         "provider": "google_news",
-        "query": "Christian conversion testimony story",
+        "query": "missionary Nigeria testimony story",
         "publisher": "www.christiandaily.com",
         "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFdraEJiMWdYN21hc0Zqd3lOQTl0ejROUDhSaXg0VkRiMEN1bUM5MkZWaHZtMWdCa0hDYS1Td1Q2OEVmQlUyWXg0VktHOVdaQWw5MGtBTzBiQTJfQkl1cm5DTHNST2dWa1p5emVYUFJiekU3WGxrZjlmQW10SlFuUlBfZmhpVzNXWDJsem9JOHROSWFHTG9MOFFWc0VLR2NDTFdMclpZZHlWWU41Wmpfc2JmY25iX1ZaSnNmY0xtU3hiRGtaMFBiLV9kNEtYN2hDN3c?oc=5",
         "resolved": false,
@@ -4961,7 +4998,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.790585",
+      "fetched_at": "2026-12-23T23:58:38.940133",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -4997,7 +5034,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.392560",
+      "fetched_at": "2026-12-23T23:58:38.549377",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -5034,7 +5071,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.392705",
+      "fetched_at": "2026-12-23T23:58:38.549494",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -5256,7 +5293,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:32.992043",
+      "fetched_at": "2026-12-23T23:58:40.071294",
       "extra": {
         "provider": "google_news",
         "query": "medical missionary Africa hospital story",
@@ -5443,7 +5480,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:30.114499",
+      "fetched_at": "2026-12-23T23:58:37.232036",
       "extra": {
         "provider": "google_news",
         "query": "témoignage missionnaire Afrique histoire",
@@ -5479,7 +5516,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.790856",
+      "fetched_at": "2026-12-23T23:58:38.940370",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -5822,43 +5859,6 @@
       "id": "6b5756f543565f1a"
     },
     {
-      "title": "George Müller: una vida de oración y de fe",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
-      "category": "missionary",
-      "source": "西语拉美宣教故事",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2025-03-10",
-      "summary": "George Müller: una vida de oración y de fe BITE Project",
-      "summary_zh": "乔治·穆勒：祈祷和信仰咬合项目的生活",
-      "title_zh": "乔治·穆勒：祈祷和信仰的生活",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "BITE Project",
-      "tags": [
-        "拉美",
-        "宣教士故事",
-        "祷告"
-      ],
-      "language": "es",
-      "country": "MX",
-      "region": "拉美",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.879200",
-      "extra": {
-        "provider": "google_news",
-        "query": "testimonio misionero historia de fe",
-        "publisher": "BITE Project",
-        "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
-        "resolved": false,
-        "story_score": 9,
-        "domain": "news.google.com"
-      },
-      "id": "cab3b49f97dfd09f"
-    },
-    {
       "title": "[은혜의 샘물] 포연 속 우크라이나에서 살다 오신 선교사 이야기",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11aWc0TXU4NWw5WFZuVlg4RGM1OEVNeUpuWWc1N3F2ekNmTlU1Tnp2LThlTE5LUW56N2x1WWUtcE9ZcFlkdDQzVGI2NHB3S1d1aVdWMzZpTjZvLVJ6Q1Nxd0NkeURyRldpMndn?oc=5",
       "category": "missionary",
@@ -6069,7 +6069,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.879728",
+      "fetched_at": "2026-12-23T23:58:39.022508",
       "extra": {
         "provider": "google_news",
         "query": "testimonio misionero historia de fe",
@@ -6141,7 +6141,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.392838",
+      "fetched_at": "2026-12-23T23:58:38.549598",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
@@ -6178,7 +6178,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:32.312433",
+      "fetched_at": "2026-12-23T23:58:39.577170",
       "extra": {
         "provider": "google_news",
         "query": "Pacific islands missionary story testimony",
@@ -6291,7 +6291,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.306723",
+      "fetched_at": "2026-12-23T23:58:38.404706",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -6585,7 +6585,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.791113",
+      "fetched_at": "2026-12-23T23:58:38.940574",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -6735,7 +6735,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.201111",
+      "fetched_at": "2026-12-23T23:58:38.452615",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -7176,7 +7176,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:30.235305",
+      "fetched_at": "2026-12-23T23:58:38.070933",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -7766,7 +7766,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.790725",
+      "fetched_at": "2026-12-23T23:58:38.940248",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7877,7 +7877,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.790985",
+      "fetched_at": "2026-12-23T23:58:38.940475",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7914,7 +7914,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.791669",
+      "fetched_at": "2026-12-23T23:58:38.940786",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -7999,6 +7999,43 @@
         "domain": "news.google.com"
       },
       "id": "68837301f4a61be4"
+    },
+    {
+      "title": "George Müller: una vida de oración y de fe",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
+      "category": "missionary",
+      "source": "西语拉美宣教故事",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2019-10-23",
+      "summary": "George Müller: una vida de oración y de fe BITE Project",
+      "summary_zh": "乔治·穆勒：祈祷和信仰咬合项目的生活",
+      "title_zh": "乔治·穆勒：祈祷和信仰的生活",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "BITE Project",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "祷告"
+      ],
+      "language": "es",
+      "country": "MX",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-23T23:58:39.022368",
+      "extra": {
+        "provider": "google_news",
+        "query": "testimonio misionero historia de fe",
+        "publisher": "BITE Project",
+        "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBySFBmSnkyNVlfdzkta1o1QXdvUDNNa1h3aDBDRUVLOXVKYnhMNmhXRTlCcDZoV1pnMG4zR2tyT2dFaVNkbENSV18zUzRjY0E?oc=5",
+        "resolved": false,
+        "story_score": 9,
+        "domain": "news.google.com"
+      },
+      "id": "cab3b49f97dfd09f"
     },
     {
       "title": "Misionaris, Sejarah Keluarga, dan Pekerjaan Bait Suci",
@@ -8148,6 +8185,43 @@
         "domain": "news.google.com"
       },
       "id": "6626e6e0e03f2c38"
+    },
+    {
+      "title": "Missionários aprendem até a pilotar avião para evangelizar índios na Amazônia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFajdkVGtlTkh2TzRDbHpqLXo3cTk4SUltYkg1Z01WNnpMS01vcW1LU1owSzRpeDdTTnRiZVdIZEJfeVB1UXJKZGQ3cWZHdk9OUnZSOTNSazk1UdIBX0FVX3lxTE5mNWVlNHFWZVBFdWtNamVobEtjVTFENVZGUloxcG9tN3ptX0VqT3otSmJaa01ZTGYwS3ZSOXpNUzFRckowbER5T29YOVNSMnExeEVQNmQtQnhfeVh3aVFB?oc=5",
+      "category": "missionary",
+      "source": "亚马逊部落宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2018-12-18",
+      "summary": "Missionários aprendem até a pilotar avião para evangelizar índios na Amazônia BBC",
+      "summary_zh": "传教士甚至学会驾驶飞机，以便在亚马逊地区向印第安人传福音（英国广播公司）",
+      "title_zh": "传教士甚至学会驾驶飞机，以便向亚马逊地区的印第安人传福音",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "BBC",
+      "tags": [
+        "拉美",
+        "宣教士故事",
+        "非洲宣教"
+      ],
+      "language": "pt",
+      "country": "BR",
+      "region": "拉美",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-23T23:58:38.940981",
+      "extra": {
+        "provider": "google_news",
+        "query": "missionário tribo Amazônia história",
+        "publisher": "BBC",
+        "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFajdkVGtlTkh2TzRDbHpqLXo3cTk4SUltYkg1Z01WNnpMS01vcW1LU1owSzRpeDdTTnRiZVdIZEJfeVB1UXJKZGQ3cWZHdk9OUnZSOTNSazk1UdIBX0FVX3lxTE5mNWVlNHFWZVBFdWtNamVobEtjVTFENVZGUloxcG9tN3ptX0VqT3otSmJaa01ZTGYwS3ZSOXpNUzFRckowbER5T29YOVNSMnExeEVQNmQtQnhfeVh3aVFB?oc=5",
+        "resolved": false,
+        "story_score": 10,
+        "domain": "news.google.com"
+      },
+      "id": "ec4ab27d909fa40a"
     },
     {
       "title": "Br Roberto Mancini SX : Misionaris Sampai ke Tulang Sumsum",
@@ -8353,7 +8427,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.791472",
+      "fetched_at": "2026-12-23T23:58:38.940884",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -8502,7 +8576,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.791321",
+      "fetched_at": "2026-12-23T23:58:38.940684",
       "extra": {
         "provider": "google_news",
         "query": "missionário tribo Amazônia história",
@@ -8575,7 +8649,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.200600",
+      "fetched_at": "2026-12-23T23:58:38.452321",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",
@@ -8904,7 +8978,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.306969",
+      "fetched_at": "2026-12-23T23:58:38.404888",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -8978,7 +9052,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.306455",
+      "fetched_at": "2026-12-23T23:58:38.404508",
       "extra": {
         "provider": "google_news",
         "query": "선교사 간증 이야기",
@@ -9200,7 +9274,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:26:44.057632",
+      "fetched_at": "2026-12-23T23:58:38.071171",
       "extra": {
         "provider": "google_news",
         "query": "missionário África testemunho história",
@@ -9276,7 +9350,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.201247",
+      "fetched_at": "2026-12-23T23:58:38.452712",
       "extra": {
         "provider": "google_news",
         "query": "宣教師 証し",

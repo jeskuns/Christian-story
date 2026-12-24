@@ -2,7 +2,7 @@
   "category": "china",
   "label": "中国故事",
   "count": 35,
-  "updated_at": "2026-12-23T08:15:49.420626+08:00",
+  "updated_at": "2026-12-24T08:02:45.803236+08:00",
   "articles": [
     {
       "title": "Postal Parents: The Experience of a Missionary Child",
@@ -31,7 +31,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:31.377756",
+      "fetched_at": "2026-12-23T23:58:40.130877",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -66,7 +66,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:25.690738",
+      "fetched_at": "2026-12-23T23:58:33.986660",
       "extra": {
         "feed_type": "rss20",
         "story_score": 11,
@@ -135,7 +135,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-23T00:11:29.987966",
+      "fetched_at": "2026-12-23T23:58:38.909983",
       "extra": {
         "feed_type": "rss20",
         "story_score": 4,
@@ -204,7 +204,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:11:31.392371",
+      "fetched_at": "2026-12-23T23:58:38.549225",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
