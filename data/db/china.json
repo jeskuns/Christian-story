@@ -2,7 +2,7 @@
   "category": "china",
   "label": "中国故事",
   "count": 35,
-  "updated_at": "2026-12-25T07:58:03.409417+08:00",
+  "updated_at": "2026-12-26T07:46:03.124210+08:00",
   "articles": [
     {
       "title": "Postal Parents: The Experience of a Missionary Child",
@@ -10,7 +10,7 @@
       "category": "china",
       "source": "Banner of Truth · 教会历史",
       "source_url": "https://www.banneroftruth.org/us/feed/",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "summary": "Faith Cook’s Troubled Journey narrates her early experiences as the daughter of OMF missionaries to China. Honouring the faith, courage, and self-sacrifice of her parents, she also shines a compassionate light on the family deprivations brought about by long periods of separation from them. The excerpt below is Chapter 11 of the book in question, which […]   The post  Postal Parents: The Experience of a Missionary Child  appeared first on  Banner of Truth USA .",
       "summary_zh": "费丝·库克（ Faith Cook ）的《麻烦之旅》（ Troubled Journey ）讲述了她作为OMF中国传教士的女儿的早期经历。为了表彰父母的信仰、勇气和自我牺牲，她还富有同情心地揭示了与父母长期分离所带来的家庭剥夺。下面的摘录是该书的第11章，其中[…]邮政父母：传教士儿童的经历首先出现在美国真理旗帜上。",
       "title_zh": "邮政父母：传教士儿童的经历",
@@ -31,7 +31,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-24T23:56:10.956792",
+      "fetched_at": "2026-12-25T23:42:29.528027",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -204,7 +204,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:56:06.873154",
+      "fetched_at": "2026-12-25T23:42:31.100146",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
