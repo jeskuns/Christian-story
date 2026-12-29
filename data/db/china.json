@@ -1,8 +1,8 @@
 {
   "category": "china",
   "label": "中国故事",
-  "count": 35,
-  "updated_at": "2026-12-28T07:33:18.347257+08:00",
+  "count": 36,
+  "updated_at": "2026-12-29T10:50:41.437951+08:00",
   "articles": [
     {
       "title": "Postal Parents: The Experience of a Missionary Child",
@@ -10,7 +10,7 @@
       "category": "china",
       "source": "Banner of Truth · 教会历史",
       "source_url": "https://www.banneroftruth.org/us/feed/",
-      "published": "2026-12-27",
+      "published": "2026-12-29",
       "summary": "Faith Cook’s Troubled Journey narrates her early experiences as the daughter of OMF missionaries to China. Honouring the faith, courage, and self-sacrifice of her parents, she also shines a compassionate light on the family deprivations brought about by long periods of separation from them. The excerpt below is Chapter 11 of the book in question, which […]   The post  Postal Parents: The Experience of a Missionary Child  appeared first on  Banner of Truth USA .",
       "summary_zh": "费丝·库克（ Faith Cook ）的《麻烦之旅》（ Troubled Journey ）讲述了她作为OMF中国传教士的女儿的早期经历。为了表彰父母的信仰、勇气和自我牺牲，她还富有同情心地揭示了与父母长期分离所带来的家庭剥夺。下面的摘录是该书的第11章，其中[…]邮政父母：传教士儿童的经历首先出现在美国真理旗帜上。",
       "title_zh": "邮政父母：传教士儿童的经历",
@@ -31,13 +31,49 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-27T23:29:44.072198",
+      "fetched_at": "2026-12-29T02:46:58.274534",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
         "domain": "banneroftruth.org"
       },
       "id": "0d2df85f695a0c13"
+    },
+    {
+      "title": "Jailed Chinese pastor prayed, inmate was healed",
+      "url": "https://www.godreports.com/2026/12/jailed-chinese-pastor-prayed-and-inmate-was-healed/",
+      "category": "china",
+      "source": "GodReports · 宣教故事（国际）",
+      "source_url": "https://godreports.com/feed/",
+      "published": "2026-12-29",
+      "summary": "By Michael Ashcraft — The detention center staff was working overtime to make sure Pastor Ezra Jin Mingri wouldn’t evangelize anybody. But used him to heal an injured inmate anyway. “One night this person with a horrible back injury said, ‘Pastor Jin, can you just pray for me?” he recalled on Fox News. “I said a […]  The post  Jailed Chinese pastor prayed, inmate was healed  first appeared on  God Reports .",
+      "summary_zh": "文：迈克尔·阿什克拉夫特（Michael Ashcraft）——拘留中心的工作人员加班加点，以确保金明里牧师不会向任何人传福音。但他们还是让他为一名受伤的囚犯祷告医治。他在福克斯新闻中回忆道：“有一天晚上，一个背部严重受伤的人说：‘金牧师，你能为我祷告吗？’” “我说了…… […]  这篇文章《被监禁的中国牧师祷告，囚犯得到医治》最初发表在《上帝报道》上。",
+      "title_zh": "被监禁的中国牧师祷告，囚犯得到医治",
+      "content": "By Michael Ashcraft — The detention center staff was working overtime to make sure Pastor Ezra Jin Mingri wouldn’t evangelize anybody. But used him to heal an injured inmate anyway. “One night this person with a horrible back injury said, ‘Pastor Jin, can you just pray for me?” he recalled on Fox News. “I said a very short prayer: Dear God, help him because he’s asking for it,” he added. “Suddenly he was able to jump up and feel all the way better.” After leading a network of small groups at 100 locations in 40 cities in China, Pastor Jin was arrested on Oct. 9, 2025 along with 30 other ministries from the so-called Zion Church network. Charged with of illegally using information networks and conducting illegal business activities, he was thrown into a Beihai, Guangxi province, jail. Trump intervened, and he is now free in America. While in jail, Jin and his associates evangelized a man of death row, who converted. “We were saying amongst ourselves, maybe for him we were put into prison,” Jin says. “We have so many testimonies about our time in prison,” he says. Eight Zion church leaders remain in prison: – Pastor Wang Lin, co-leader of Zion Church – Pastor Yin Huibin – Pastor Lin Shucheng – Pastor Gao Yingjia – Pastor Liu Zhenbin – Pastor Wang Cong – Elder Wang Zhong – Church worker Wu Qiuyu China’s crackdown on Christianity probably has in mind the fall of the Soviet Union after Pope John Paul II visited Poland (part of the Soviet Bloc) in 1979. It sparked events that led to the dissolution of the Soviet Union in 1991. If you want to know more about a personal relationship with God, go here The post Jailed Chinese pastor prayed, inmate was healed first appeared on God Reports .",
+      "content_zh": "",
+      "image": "http://godreports.com/wp-content/uploads/2018/01/God-Reports-White-Logo-272.png",
+      "author": "Michael Ashcraft",
+      "tags": [
+        "中国",
+        "中国故事",
+        "祷告",
+        "Christian news",
+        "persecution",
+        "Beihai"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "中国",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-29T02:47:28.068400",
+      "extra": {
+        "feed_type": "rss20",
+        "story_score": 15,
+        "domain": "godreports.com"
+      },
+      "id": "f346be85e482cf7f"
     },
     {
       "title": "Chinese pastor sentenced to over 6 years for distributing Bible audio players",
@@ -204,7 +240,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-27T23:29:45.995065",
+      "fetched_at": "2026-12-29T02:46:55.590683",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
