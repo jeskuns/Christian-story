@@ -2,7 +2,7 @@
   "category": "china",
   "label": "中国故事",
   "count": 36,
-  "updated_at": "2026-12-30T09:16:22.504895+08:00",
+  "updated_at": "2026-12-31T08:58:53.796868+08:00",
   "articles": [
     {
       "title": "Postal Parents: The Experience of a Missionary Child",
@@ -10,7 +10,7 @@
       "category": "china",
       "source": "Banner of Truth · 教会历史",
       "source_url": "https://www.banneroftruth.org/us/feed/",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "summary": "Faith Cook’s Troubled Journey narrates her early experiences as the daughter of OMF missionaries to China. Honouring the faith, courage, and self-sacrifice of her parents, she also shines a compassionate light on the family deprivations brought about by long periods of separation from them. The excerpt below is Chapter 11 of the book in question, which […]   The post  Postal Parents: The Experience of a Missionary Child  appeared first on  Banner of Truth USA .",
       "summary_zh": "费丝·库克（ Faith Cook ）的《麻烦之旅》（ Troubled Journey ）讲述了她作为OMF中国传教士的女儿的早期经历。为了表彰父母的信仰、勇气和自我牺牲，她还富有同情心地揭示了与父母长期分离所带来的家庭剥夺。下面的摘录是该书的第11章，其中[…]邮政父母：传教士儿童的经历首先出现在美国真理旗帜上。",
       "title_zh": "邮政父母：传教士儿童的经历",
@@ -31,7 +31,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 3,
-      "fetched_at": "2026-12-30T01:13:01.425525",
+      "fetched_at": "2026-12-31T00:54:40.219386",
       "extra": {
         "feed_type": "rss20",
         "story_score": 5,
@@ -45,7 +45,7 @@
       "category": "china",
       "source": "GodReports · 宣教故事（国际）",
       "source_url": "https://godreports.com/feed/",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "summary": "By Michael Ashcraft — The detention center staff was working overtime to make sure Pastor Ezra Jin Mingri wouldn’t evangelize anybody. But used him to heal an injured inmate anyway. “One night this person with a horrible back injury said, ‘Pastor Jin, can you just pray for me?” he recalled on Fox News. “I said a […]  The post  Jailed Chinese pastor prayed, inmate was healed  first appeared on  God Reports .",
       "summary_zh": "文：迈克尔·阿什克拉夫特（Michael Ashcraft）——拘留中心的工作人员加班加点，以确保金明里牧师不会向任何人传福音。但他们还是让他为一名受伤的囚犯祷告医治。他在福克斯新闻中回忆道：“有一天晚上，一个背部严重受伤的人说：‘金牧师，你能为我祷告吗？’” “我说了…… […]  这篇文章《被监禁的中国牧师祷告，囚犯得到医治》最初发表在《上帝报道》上。",
       "title_zh": "被监禁的中国牧师祷告，囚犯得到医治",
@@ -67,7 +67,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:13:29.701915",
+      "fetched_at": "2026-12-31T00:55:10.307258",
       "extra": {
         "feed_type": "rss20",
         "story_score": 15,
@@ -240,7 +240,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:12:58.747731",
+      "fetched_at": "2026-12-31T00:54:39.446397",
       "extra": {
         "provider": "google_news",
         "query": "kesaksian misionaris kisah",
